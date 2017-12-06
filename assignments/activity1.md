@@ -1,0 +1,22 @@
+# Activity 1
+
+Due: January 15, 8:00pm
+
+Credit: participation
+
+## Your mission:
+Read the news and find a recent-ish (past few years or so) news article or reputably blog post, **that you find interesting**, about software testing. This could be about a software failure, about a company's software testing process, or anything else related to software testing. 
+
+The goal of this assignment is to communicate to your instructor and your classmates two things. First, what you find interesting about software testing. Second, how software testing can have a deep impact on the world in a variety of ways. 
+
+A secondary goal of this assignment is to make sure you can access the course git repo and learn how to issue pull requests; we may be using these as the semester progresses. Again - this is an experimental course. :)
+
+## To submit:
+- Fork the [Course-Information](https://github.ncsu.edu/CSC495-software-testing-spring2018/Course-Information) repository
+- Create a branch for your local edits
+- Add a line to the table below. Use proper markup to link the article from the title.
+- Issue a pull request to submit your article
+
+Name | Title (with link) | Product and/or company and/or testing topic
+----|-----|-----
+Katie Stolee | [How Volkswagen’s ‘Defeat Devices’ Worked](https://www.nytimes.com/interactive/2015/business/international/vw-diesel-emissions-scandal-explained.html) | Volkswagen TDI model cars
