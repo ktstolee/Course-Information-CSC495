@@ -12,9 +12,9 @@ Course Information | CSC495: Software Testing, Spring 2018, 3 credits
 **Office Location** | 3268 EB2
 **Office Phone** | 919-515-3305
 -- | --
-**TA** | TBD
-**TA Office Hours** | TBD
-**TA Office Hours Location** | TBD
+**TA** | Shrikanth N C
+**TA Office Hours** | 3:00pm - 4:00pm Tuesday
+**TA Office Hours Location** | EB2-1229B
 
 ## General Course Information
 All software must be tested. Part of a well-rounded software engineering education involves understanding why we test, how to test, and the tools available to assist with testing. Course material is grounded in recent research and applied using modern software testing tools. Students will gain hands-on experience with advanced software testing concepts, including test case prioritization, automated test generation, mobile testing, mutation testing, and fairness testing.
