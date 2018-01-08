@@ -9,10 +9,12 @@ Course Information | CSC495: Software Testing, Spring 2018, 3 credits
 -- | --
 **Instructor** | Dr. Kathryn Stolee
 **Office Hours** | 1:30pm - 2:30pm Monday and Wednesday, or by appointment. 
+**Email** | ktstolee@ncsu.edu
 **Office Location** | 3268 EB2
 **Office Phone** | 919-515-3305
 -- | --
 **TA** | Shrikanth N C
+**Email** | snaraya7@ncsu.edu
 **TA Office Hours** | 3:00pm - 4:00pm Tuesday
 **TA Office Hours Location** | EB2-1229B
 
