@@ -5,7 +5,7 @@ Due: January 15, 8:00pm
 Credit: participation
 
 ## Your mission:
-Read the news and find a recent-ish (past few years or so) news article or reputably blog post, **that you find interesting**, about software testing. This could be about a software failure, about a company's software testing process, or anything else related to software testing. 
+Read the news and find a recent-ish (past few years or so) news article or reputable blog post, **that you find interesting**, about software testing. This could be about a software failure, about a company's software testing process, or anything else related to software testing. 
 
 The goal of this assignment is to communicate to your instructor and your classmates two things. First, what you find interesting about software testing. Second, how software testing can have a deep impact on the world in a variety of ways. 
 
