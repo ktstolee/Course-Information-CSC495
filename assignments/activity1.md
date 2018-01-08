@@ -22,3 +22,4 @@ Name | Title (with link) | Product and/or company and/or testing topic
 Katie Stolee | [How Volkswagen’s ‘Defeat Devices’ Worked](https://www.nytimes.com/interactive/2015/business/international/vw-diesel-emissions-scandal-explained.html) | Volkswagen TDI model cars
 Shrikanth N C | [The Rise of Test Impact Analysis](https://martinfowler.com/articles/rise-test-impact-analysis.html) | Test Impact Analysis (TIA)
 Anthony Pappas | [The Netflix Simian Army](https://medium.com/netflix-techblog/the-netflix-simian-army-16e57fbab116) | Netflix
+Michelle Lemons | [Apple's had a shockingly bad week of software problems](https://www.theverge.com/2017/12/2/16727238/apple-macos-ios-software-problems-updates) | Apple
