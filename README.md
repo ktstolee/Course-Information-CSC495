@@ -9,8 +9,8 @@ The schedule is subject to change. Check often.
 
 Date | Topic | Details | Due
 -----|-------|-------|----
-Jan 8 | Course overview | [slides](slides/1_intro.pptx) | 
-Jan 10 | Terminology | <ul><li>[Warm-up exercise](https://docs.google.com/forms/d/e/1FAIpQLSdPMPRZ2U-rOpmTMWmdM1kgANMde2FwP2YF-hKPqKakL8KKjg/viewform?usp=sf_link)</li> <li>[slides](slides/2_basics.pptx)</li></ul> | Text: Chapter 1, Chapter 2
+Jan 8 | Course overview | [slides 1](slides/1_intro.pptx) [slides 2](slides/2_basics.pptx) | 
+Jan 10 | Terminology |  | <ul><li>Text: [Chapter 1](readings/ch01.pdf), [Chapter 2](readings/ch02.pdf)</li> <li>[Warm-up exercise](https://docs.google.com/forms/d/e/1FAIpQLSdPMPRZ2U-rOpmTMWmdM1kgANMde2FwP2YF-hKPqKakL8KKjg/viewform?usp=sf_link)</li></ul>
 Jan 15 | MLK Day, no class :disappointed: | | [Assignment 1](assignments/activity1.md)
 Jan 17 | Faults, failures, and errors | Workshop #1 | 
 Jan 22 | Coverage, properties of a test suite | | 
