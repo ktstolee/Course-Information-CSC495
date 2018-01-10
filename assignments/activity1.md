@@ -25,3 +25,4 @@ Anthony Pappas | [The Netflix Simian Army](https://medium.com/netflix-techblog/t
 Michelle Lemons | [Apple's had a shockingly bad week of software problems](https://www.theverge.com/2017/12/2/16727238/apple-macos-ios-software-problems-updates) | Apple
 Nicholas Gardocki |  [System Failue Behind Latest Blue Cross Woes](http://abc11.com/health/system-failure-blamed-for-latest-blue-cross-woes/1158471/) | Blue Cross
 Aaron Hiller | [Facebook shares own tools to trap bugs before they break code](https://www.theregister.co.uk/2017/05/24/facebook_frees_internal_dev_tools/) | Facebook
+Janne Ave | [How Artificial Intelligence is Changing the Dynamics of Software Testing](http://www.tothenew.com/blog/artificial-intelligence-in-software-testing/) | Artificial Intelligence
