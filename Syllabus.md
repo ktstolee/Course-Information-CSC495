@@ -8,7 +8,7 @@ Course Information | CSC495: Software Testing, Spring 2018, 3 credits
 **Submission, Grades** | [Moodle](https://moodle-courses1718.wolfware.ncsu.edu/course/view.php?id=5179)
 -- | --
 **Instructor** | Dr. Kathryn Stolee
-**Office Hours** | 1:30pm - 2:30pm Monday and Wednesday, or by appointment. 
+**Office Hours** | 1:30pm - 2:30pm Mondays, or by appointment. 
 **Email** | ktstolee@ncsu.edu
 **Office Location** | 3268 EB2
 **Office Phone** | 919-515-3305

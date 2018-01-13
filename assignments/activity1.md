@@ -23,3 +23,9 @@ Katie Stolee | [How Volkswagen’s ‘Defeat Devices’ Worked](https://www.nyti
 Shrikanth N C | [The Rise of Test Impact Analysis](https://martinfowler.com/articles/rise-test-impact-analysis.html) | Test Impact Analysis (TIA)
 Anthony Pappas | [The Netflix Simian Army](https://medium.com/netflix-techblog/the-netflix-simian-army-16e57fbab116) | Netflix
 Michelle Lemons | [Apple's had a shockingly bad week of software problems](https://www.theverge.com/2017/12/2/16727238/apple-macos-ios-software-problems-updates) | Apple
+Megan O'Connor | [How tech giants test software: There's no one way for QA](https://techbeacon.com/how-tech-giants-test-software-theres-no-one-way-qa) | Google, Facebook, Amazon, Spotify, Microsoft
+Sriya M. Vasudevan | [Google Researchers Tricked an A.I. Into Thinking a Banana Was a Toaster. So I Tried It, Too.](http://www.slate.com/blogs/future_tense/2018/01/04/google_researchers_tricked_an_a_i_into_thinking_a_banana_was_a_toaster.html) | Google
+Nicholas Gardocki |  [System Failue Behind Latest Blue Cross Woes](http://abc11.com/health/system-failure-blamed-for-latest-blue-cross-woes/1158471/) | Blue Cross
+Aaron Hiller | [Facebook shares own tools to trap bugs before they break code](https://www.theregister.co.uk/2017/05/24/facebook_frees_internal_dev_tools/) | Facebook
+Meg Boehlert | [AUTOMATION VS MANUAL TESTING: WHY OLD-SCHOOL MANUAL TESTING IS VITAL FOR BUSINESS? (EVEN IN THE AUTOMATION ERA).](https://testfort.com/articles/automation-vs-manual-testing-why-old-school-manual-testing-vital-business-even-automation) | Automation versus Manual Testing
+Janne Ave | [How Artificial Intelligence is Changing the Dynamics of Software Testing](http://www.tothenew.com/blog/artificial-intelligence-in-software-testing/) | Artificial Intelligence
