@@ -29,3 +29,4 @@ Nicholas Gardocki |  [System Failue Behind Latest Blue Cross Woes](http://abc11.
 Aaron Hiller | [Facebook shares own tools to trap bugs before they break code](https://www.theregister.co.uk/2017/05/24/facebook_frees_internal_dev_tools/) | Facebook
 Meg Boehlert | [AUTOMATION VS MANUAL TESTING: WHY OLD-SCHOOL MANUAL TESTING IS VITAL FOR BUSINESS? (EVEN IN THE AUTOMATION ERA).](https://testfort.com/articles/automation-vs-manual-testing-why-old-school-manual-testing-vital-business-even-automation) | Automation versus Manual Testing
 Janne Ave | [How Artificial Intelligence is Changing the Dynamics of Software Testing](http://www.tothenew.com/blog/artificial-intelligence-in-software-testing/) | Artificial Intelligence
+Christian Drotor | [Hackers breach dozens of voting machines brought to conference](http://thehill.com/policy/cybersecurity/344488-hackers-break-into-voting-machines-in-minutes-at-hacking-competition) | Ballot Security
