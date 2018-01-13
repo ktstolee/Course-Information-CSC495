@@ -29,3 +29,4 @@ Nicholas Gardocki |  [System Failue Behind Latest Blue Cross Woes](http://abc11.
 Aaron Hiller | [Facebook shares own tools to trap bugs before they break code](https://www.theregister.co.uk/2017/05/24/facebook_frees_internal_dev_tools/) | Facebook
 Meg Boehlert | [AUTOMATION VS MANUAL TESTING: WHY OLD-SCHOOL MANUAL TESTING IS VITAL FOR BUSINESS? (EVEN IN THE AUTOMATION ERA).](https://testfort.com/articles/automation-vs-manual-testing-why-old-school-manual-testing-vital-business-even-automation) | Automation versus Manual Testing
 Janne Ave | [How Artificial Intelligence is Changing the Dynamics of Software Testing](http://www.tothenew.com/blog/artificial-intelligence-in-software-testing/) | Artificial Intelligence
+Paige Rubendall |  [LTA blames train collision on “software logic issue” and “confluence of failure conditions”](http://www.theindependent.sg/lta-blames-train-collision-on-software-logic-issue-and-confluence-of-failure-conditions/) | LTA Train
