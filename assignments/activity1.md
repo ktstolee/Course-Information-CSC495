@@ -29,3 +29,4 @@ Nicholas Gardocki |  [System Failue Behind Latest Blue Cross Woes](http://abc11.
 Aaron Hiller | [Facebook shares own tools to trap bugs before they break code](https://www.theregister.co.uk/2017/05/24/facebook_frees_internal_dev_tools/) | Facebook
 Meg Boehlert | [AUTOMATION VS MANUAL TESTING: WHY OLD-SCHOOL MANUAL TESTING IS VITAL FOR BUSINESS? (EVEN IN THE AUTOMATION ERA).](https://testfort.com/articles/automation-vs-manual-testing-why-old-school-manual-testing-vital-business-even-automation) | Automation versus Manual Testing
 Janne Ave | [How Artificial Intelligence is Changing the Dynamics of Software Testing](http://www.tothenew.com/blog/artificial-intelligence-in-software-testing/) | Artificial Intelligence
+Caroline Law | [Hey, Hawaii: The Telecom Industry Lobbied Against Testing for Emergency Alert System](https://motherboard.vice.com/en_us/article/kznxde/hawaii-ballistic-missile-warning-no-testing-system) | Emergency Alert Testing System
