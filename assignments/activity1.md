@@ -34,3 +34,5 @@ Elizabeth Alberto | [Up to 300,000 heart patients may have been given wrong drug
 Brian Hogan | [GPS error caused '12 hours of problems' for companies](http://www.bbc.com/news/technology-35491962) | GPS/Telecom Companies
 Noah Unger | [How an External Testing Company Can be Pivotal to Your Project's Success](https://www.business2community.com/brandviews/upwork/external-testing-company-can-pivotal-projects-success-01980889) | External Testing
 Caroline Law | [Hey, Hawaii: The Telecom Industry Lobbied Against Testing for Emergency Alert System](https://motherboard.vice.com/en_us/article/kznxde/hawaii-ballistic-missile-warning-no-testing-system) | Emergency Alert Testing System
+Paige Rubendall |  [LTA blames train collision on “software logic issue” and “confluence of failure conditions”](http://www.theindependent.sg/lta-blames-train-collision-on-software-logic-issue-and-confluence-of-failure-conditions/) | LTA Train
+
