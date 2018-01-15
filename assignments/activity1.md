@@ -38,3 +38,4 @@ Noah Unger | [How an External Testing Company Can be Pivotal to Your Project's S
 Brian Hogan | [GPS error caused '12 hours of problems' for companies](http://www.bbc.com/news/technology-35491962) | GPS/Telecom Companies
 Elizabeth Alberto | [Up to 300,000 heart patients may have been given wrong drugs or advice due to major NHS IT blunder](http://www.dailymail.co.uk/health/article-3585149/Up-300-000-heart-patients-given-wrong-drugs-advice-major-NHS-blunder.html)| National Health Service
 Ahmad Husein | [How to Amplify the Impact of Virtual Reality with a Robust Test Strategy?](http://www.cigniti.com/blog/how-to-amplify-the-impact-of-virtual-reality-with-a-robust-test-strategy-2/) | Virtual Reality Testing
+James Gilkey | [The Revolution of AI in Software Testing](https://www.utest.com/articles/the-revolution-of-ai-in-software-testing-top-7-takeaways) | Automated Testing
