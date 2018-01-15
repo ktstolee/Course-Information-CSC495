@@ -30,4 +30,5 @@ Aaron Hiller | [Facebook shares own tools to trap bugs before they break code](h
 Meg Boehlert | [AUTOMATION VS MANUAL TESTING: WHY OLD-SCHOOL MANUAL TESTING IS VITAL FOR BUSINESS? (EVEN IN THE AUTOMATION ERA).](https://testfort.com/articles/automation-vs-manual-testing-why-old-school-manual-testing-vital-business-even-automation) | Automation versus Manual Testing
 Janne Ave | [How Artificial Intelligence is Changing the Dynamics of Software Testing](http://www.tothenew.com/blog/artificial-intelligence-in-software-testing/) | Artificial Intelligence
 Ahmad Husein | [How to Amplify the Impact of Virtual Reality with a Robust Test Strategy?](http://www.cigniti.com/blog/how-to-amplify-the-impact-of-virtual-reality-with-a-robust-test-strategy-2/) | Virtual Reality Testing
- 
+Elizabeth Alberto | [Up to 300,000 heart patients may have been given wrong drugs or advice due to major NHS IT blunder](http://www.dailymail.co.uk/health/article-3585149/Up-300-000-heart-patients-given-wrong-drugs-advice-major-NHS-blunder.html)| National Health Service
+
