@@ -19,7 +19,7 @@ A secondary goal of this assignment is to make sure you can access the course gi
 
 Name | Title (with link) | Product and/or company and/or testing topic
 ----|-----|-----
-Katie Stolee | [How Volkswagen’s ‘Defeat Devices’ Worked](https://www.nytimes.com/interactive/2015/business/international/vw-diesel-emissions-scandal-explained.html) | Volkswagen TDI model cars
+Katie Stolee | [How Volkswagenâ€™s â€˜Defeat Devicesâ€™ Worked](https://www.nytimes.com/interactive/2015/business/international/vw-diesel-emissions-scandal-explained.html) | Volkswagen TDI model cars
 Shrikanth N C | [The Rise of Test Impact Analysis](https://martinfowler.com/articles/rise-test-impact-analysis.html) | Test Impact Analysis (TIA)
 Anthony Pappas | [The Netflix Simian Army](https://medium.com/netflix-techblog/the-netflix-simian-army-16e57fbab116) | Netflix
 Michelle Lemons | [Apple's had a shockingly bad week of software problems](https://www.theverge.com/2017/12/2/16727238/apple-macos-ios-software-problems-updates) | Apple
@@ -30,9 +30,9 @@ Aaron Hiller | [Facebook shares own tools to trap bugs before they break code](h
 Meg Boehlert | [AUTOMATION VS MANUAL TESTING: WHY OLD-SCHOOL MANUAL TESTING IS VITAL FOR BUSINESS? (EVEN IN THE AUTOMATION ERA).](https://testfort.com/articles/automation-vs-manual-testing-why-old-school-manual-testing-vital-business-even-automation) | Automation versus Manual Testing
 Janne Ave | [How Artificial Intelligence is Changing the Dynamics of Software Testing](http://www.tothenew.com/blog/artificial-intelligence-in-software-testing/) | Artificial Intelligence
 Christian Drotor | [Hackers breach dozens of voting machines brought to conference](http://thehill.com/policy/cybersecurity/344488-hackers-break-into-voting-machines-in-minutes-at-hacking-competition) | Ballot Security
-Kevin Li | [Google’s Driverless Cars Run Into Problem: Cars With Drivers](https://www.nytimes.com/2015/09/02/technology/personaltech/google-says-its-not-the-driverless-cars-fault-its-other-drivers.html) | Google
+Kevin Li | [Googleâ€™s Driverless Cars Run Into Problem: Cars With Drivers](https://www.nytimes.com/2015/09/02/technology/personaltech/google-says-its-not-the-driverless-cars-fault-its-other-drivers.html) | Google
 Xin Rao | [Nissan Recalls 990,000 Vehicles for Air Bag Malfunction](https://www.nytimes.com/2014/03/27/automobiles/nissan-recalls-990000-cars-and-trucks-for-air-bag-malfunction.html)| Defect in software
-Paige Rubendall |  [LTA blames train collision on “software logic issue” and “confluence of failure conditions”](http://www.theindependent.sg/lta-blames-train-collision-on-software-logic-issue-and-confluence-of-failure-conditions/) | LTA Train
+Paige Rubendall |  [LTA blames train collision on â€œsoftware logic issueâ€� and â€œconfluence of failure conditionsâ€�](http://www.theindependent.sg/lta-blames-train-collision-on-software-logic-issue-and-confluence-of-failure-conditions/) | LTA Train
 Caroline Law | [Hey, Hawaii: The Telecom Industry Lobbied Against Testing for Emergency Alert System](https://motherboard.vice.com/en_us/article/kznxde/hawaii-ballistic-missile-warning-no-testing-system) | Emergency Alert Testing System
 Noah Unger | [How an External Testing Company Can be Pivotal to Your Project's Success](https://www.business2community.com/brandviews/upwork/external-testing-company-can-pivotal-projects-success-01980889) | External Testing
 Brian Hogan | [GPS error caused '12 hours of problems' for companies](http://www.bbc.com/news/technology-35491962) | GPS/Telecom Companies
@@ -42,3 +42,4 @@ Nathan Crist | [Software Testing Problems Continue to Plague F-35 Joint Strike F
 James Gilkey | [The Revolution of AI in Software Testing](https://www.utest.com/articles/the-revolution-of-ai-in-software-testing-top-7-takeaways) | Automated Testing
 Jacob Lantz  | [Why you should get on board with software testing trends](http://searchsoftwarequality.techtarget.com/opinion/Why-you-should-get-on-board-with-software-testing-trends) | Testing Trends
 Jared Maclean | [Wary Businesses Test Fixes for Chip Flaws Before Installing](https://www.insurancejournal.com/news/national/2018/01/08/476556.htm) | Microchip Testing and Tradeoffs
+Anthony Burns | [Software testing using Artificial Intelligence] (https://appdevelopermagazine.com/5771/2018/1/2/software-testing-using-artificial-intelligence/) | Artificial Intelligence
