@@ -42,3 +42,4 @@ Nathan Crist | [Software Testing Problems Continue to Plague F-35 Joint Strike F
 James Gilkey | [The Revolution of AI in Software Testing](https://www.utest.com/articles/the-revolution-of-ai-in-software-testing-top-7-takeaways) | Automated Testing
 Jacob Lantz  | [Why you should get on board with software testing trends](http://searchsoftwarequality.techtarget.com/opinion/Why-you-should-get-on-board-with-software-testing-trends) | Testing Trends
 Jared Maclean | [Wary Businesses Test Fixes for Chip Flaws Before Installing](https://www.insurancejournal.com/news/national/2018/01/08/476556.htm) | Microchip Testing and Tradeoffs
+Allison Fisher | [Flights disrupted after conputer failure at UK control centre](http://www.bbc.com/news/uk-30454240) |National Air Traffic Services
