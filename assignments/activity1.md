@@ -39,3 +39,6 @@ Brian Hogan | [GPS error caused '12 hours of problems' for companies](http://www
 Elizabeth Alberto | [Up to 300,000 heart patients may have been given wrong drugs or advice due to major NHS IT blunder](http://www.dailymail.co.uk/health/article-3585149/Up-300-000-heart-patients-given-wrong-drugs-advice-major-NHS-blunder.html)| National Health Service
 Ahmad Husein | [How to Amplify the Impact of Virtual Reality with a Robust Test Strategy?](http://www.cigniti.com/blog/how-to-amplify-the-impact-of-virtual-reality-with-a-robust-test-strategy-2/) | Virtual Reality Testing
 Nathan Crist | [Software Testing Problems Continue to Plague F-35 Joint Strike Fighter Program](https://spectrum.ieee.org/riskfactor/aerospace/aviation/software-testing-problems-continue-to-plague-f35-joint-strike-fighter-program) | F-35 Fighter Jet
+James Gilkey | [The Revolution of AI in Software Testing](https://www.utest.com/articles/the-revolution-of-ai-in-software-testing-top-7-takeaways) | Automated Testing
+Jacob Lantz  | [Why you should get on board with software testing trends](http://searchsoftwarequality.techtarget.com/opinion/Why-you-should-get-on-board-with-software-testing-trends) | Testing Trends
+Jared Maclean | [Wary Businesses Test Fixes for Chip Flaws Before Installing](https://www.insurancejournal.com/news/national/2018/01/08/476556.htm) | Microchip Testing and Tradeoffs
