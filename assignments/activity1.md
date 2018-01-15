@@ -36,4 +36,5 @@ Noah Unger | [How an External Testing Company Can be Pivotal to Your Project's S
 Caroline Law | [Hey, Hawaii: The Telecom Industry Lobbied Against Testing for Emergency Alert System](https://motherboard.vice.com/en_us/article/kznxde/hawaii-ballistic-missile-warning-no-testing-system) | Emergency Alert Testing System
 Paige Rubendall |  [LTA blames train collision on “software logic issue” and “confluence of failure conditions”](http://www.theindependent.sg/lta-blames-train-collision-on-software-logic-issue-and-confluence-of-failure-conditions/) | LTA Train
 Xin Rao | [Nissan Recalls 990,000 Vehicles for Air Bag Malfunction](https://www.nytimes.com/2014/03/27/automobiles/nissan-recalls-990000-cars-and-trucks-for-air-bag-malfunction.html)| Defect in software
+Kevin Li | [Google’s Driverless Cars Run Into Problem: Cars With Drivers](https://www.nytimes.com/2015/09/02/technology/personaltech/google-says-its-not-the-driverless-cars-fault-its-other-drivers.html) | Google
 
