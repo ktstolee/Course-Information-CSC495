@@ -39,3 +39,5 @@ Brian Hogan | [GPS error caused '12 hours of problems' for companies](http://www
 Elizabeth Alberto | [Up to 300,000 heart patients may have been given wrong drugs or advice due to major NHS IT blunder](http://www.dailymail.co.uk/health/article-3585149/Up-300-000-heart-patients-given-wrong-drugs-advice-major-NHS-blunder.html)| National Health Service
 Ahmad Husein | [How to Amplify the Impact of Virtual Reality with a Robust Test Strategy?](http://www.cigniti.com/blog/how-to-amplify-the-impact-of-virtual-reality-with-a-robust-test-strategy-2/) | Virtual Reality Testing
 Jacob Lantz  | [Why you should get on board with software testing trends](http://searchsoftwarequality.techtarget.com/opinion/Why-you-should-get-on-board-with-software-testing-trends) | Testing Trends
+Jared Maclean | [Wary Businesses Test Fixes for Chip Flaws Before Installing](https://www.insurancejournal.com/news/national/2018/01/08/476556.htm) | Microchip Testing and Tradeoffs
+
