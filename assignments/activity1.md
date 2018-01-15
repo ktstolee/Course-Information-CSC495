@@ -32,3 +32,5 @@ Janne Ave | [How Artificial Intelligence is Changing the Dynamics of Software Te
 Ahmad Husein | [How to Amplify the Impact of Virtual Reality with a Robust Test Strategy?](http://www.cigniti.com/blog/how-to-amplify-the-impact-of-virtual-reality-with-a-robust-test-strategy-2/) | Virtual Reality Testing
 Elizabeth Alberto | [Up to 300,000 heart patients may have been given wrong drugs or advice due to major NHS IT blunder](http://www.dailymail.co.uk/health/article-3585149/Up-300-000-heart-patients-given-wrong-drugs-advice-major-NHS-blunder.html)| National Health Service
 Brian Hogan | [GPS error caused '12 hours of problems' for companies](http://www.bbc.com/news/technology-35491962) | GPS/Telecom Companies
+Noah Unger | [How an External Testing Company Can be Pivotal to Your Project's Success](https://www.business2community.com/brandviews/upwork/external-testing-company-can-pivotal-projects-success-01980889) | External Testing
+
