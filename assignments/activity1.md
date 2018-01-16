@@ -42,6 +42,7 @@ Nathan Crist | [Software Testing Problems Continue to Plague F-35 Joint Strike F
 James Gilkey | [The Revolution of AI in Software Testing](https://www.utest.com/articles/the-revolution-of-ai-in-software-testing-top-7-takeaways) | Automated Testing
 Jacob Lantz  | [Why you should get on board with software testing trends](http://searchsoftwarequality.techtarget.com/opinion/Why-you-should-get-on-board-with-software-testing-trends) | Testing Trends
 Jared Maclean | [Wary Businesses Test Fixes for Chip Flaws Before Installing](https://www.insurancejournal.com/news/national/2018/01/08/476556.htm) | Microchip Testing and Tradeoffs
+Sal Camassa | [American Airlines' Computer Glitch Leaves it Without Pilots Over Christmas](https://www.wired.com/story/american-airlines-computer-glitch-leaves-it-without-pilots-over-christmas/) | Airline scheduling system error
 Matthew Lilly | [Testing, for people who hate testing] (https://eev.ee/blog/2016/08/22/testing-for-people-who-hate-testing/) | Actually Writing Tests
 Adish Thapa | [Software testing using Artificial Intelligence](https://appdevelopermagazine.com/5771/2018/1/2/software-testing-using-artificial-intelligence/) | Artificial Intelligence
 Anthony Burns | [Software testing using Artificial Intelligence] (https://appdevelopermagazine.com/5771/2018/1/2/software-testing-using-artificial-intelligence/) | Artificial Intelligence
