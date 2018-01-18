@@ -12,11 +12,11 @@ Date | Topic | Details | Due
 Jan 8 | Course overview | [slides 1](slides/1_intro.pptx) [slides 2](slides/2_basics.pptx) | 
 Jan 10 | Terminology | <ul><li>[slides 3](slides/3_basics2.pptx)</li><li>[RIPR Exercise 1](https://docs.google.com/forms/d/e/1FAIpQLSfasnbn1krDNM2YfwjuAGxTbs4iryoNRvzzkO5JUlRLPsHhOA/viewform?usp=sf_link)</li><li>[RIPR Exercise 2](https://docs.google.com/forms/d/e/1FAIpQLSdpIyRWq9L1-SgcG8YTOdMb0ez0NWf1iT1gGbHUo8hrQkMgow/viewform?usp=sf_link)</li></ul> | <ul><li>Text: [Chapter 1](readings/ch01.pdf), [Chapter 2](readings/ch02.pdf)</li> <li>[Warm-up exercise](https://docs.google.com/forms/d/e/1FAIpQLSdPMPRZ2U-rOpmTMWmdM1kgANMde2FwP2YF-hKPqKakL8KKjg/viewform?usp=sf_link)</li></ul>
 Jan 15 | MLK Day, no class :disappointed: | | [Assignment 1](assignments/activity1.md)
-Jan 17 | Faults, failures, and errors | | 
-Jan 22 | Coverage, properties of a test suite | Workshop #1  | 
-Jan 24 | Testing in the news | Discussion day  | tbd
-Jan 29 | Testing Processes | | Text: Chapter 3, Chapter 4
-Jan 31 | Input space partitioning | | Text: 6.1-6.3
+Jan 17 | SNOW DAY :snowflake: | | 
+Jan 22 | Faults, failures, and errors  | 
+Jan 24 | Coverage, properties of a test suite | Workshop #1  | tbd
+Jan 29 | Testing in the news | <ul><li>Discussion day</li><li>Modified office hours today: 1:00-1:30</li></ul>  | Text: Chapter 3, Chapter 4
+Jan 31 | Testing Processes, Input space partitioning | | Text: 6.1-6.3
 Feb 5 | Input space partitioning | Workshop #2| 
 Feb 7 | Testing at scale | Discussion day | Engineering Career Fair
 Feb 12 | Midterm 1 | | 
