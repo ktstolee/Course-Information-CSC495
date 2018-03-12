@@ -34,7 +34,7 @@ At a high level, you will be applying three types of coverage to an open source 
 
 ## Subject identification
 
-"Subject" refers to your test subject, also knowsn as the system under test (SUT). You are to select a test subject that is open source. One possible place to look is HFOSS, which keeps a list of humanitarian open source projects. 
+"Subject" refers to your test subject, also known as the system under test (SUT). You are to select a test subject that is open source. One possible place to look is HFOSS, which keeps a list of humanitarian open source projects. 
 
 - [Humanitarian Free Open Source Software (HFOSS)](http://foss2serve.org/index.php/HFOSS_Projects)
 
@@ -67,7 +67,7 @@ There are three sections to this. For each type of test requirements, you are to
 Select at least 5 characteristics for which you will partition the input space. These 5 characteristics are subject to the following constraints:
 
   - The characteristics are applied at no fewer than two and no more than three program points. That is, for some part of the program, there must be at least two defined characteristics. There must be at least two points in the program covered by your partitioning. 
-  - At least two characteristcs must have three or more blocks. 
+  - At least two characteristics must have three or more blocks. 
 
 Design a test suite that achieves pairwise coverage (PWC). If there is a program part that has just one characteristic, PWC is equivalent to every choice coverage (ECC). 
 
@@ -94,7 +94,7 @@ You are to create test requirements as follows:
   - _Graph 3_: All-uses Coverage (AUC)
 
 
-### 2. Logic Coverage
+### 3. Logic Coverage
 Use restricted active clause coverage (RACC) to cover a complex predicate in the source code. If, given an active clause, it is infeasible to achieve RACC, then resort to GACC. If it's still infeasible, be sure to state that in the wiki. 
 
 You must use a predicate with at least 5 clauses. If none exist, you may choose two predicates with four clauses each. If those do not exist, then you may choose three predicates with three clauses each. If those do not exist, then you may choose four predicates with two clauses each. The point is to derive sufficiently challenging combinations of clauses. 
@@ -147,7 +147,7 @@ You will sign up for a 5-minute time slot to demonstrate your project to a membe
 - All team members must be present for the demonstration
 - The demonstration must be live, not a screen cast
 - The project must be ready to go at the start of the demonstration time slot (e.g., we will not wait for you to load Eclipse)
-- You are to show your test classes, explain the beahvior being tested, and demonstrate that tests fail when the code is broken. The teaching staff will insert a fault into the system under test and explore whether your test suite catches it. If it does not, you should be prepared to explain why not. As an aside, faults will be single-line and inserted in the methods being tested by the suites for graph, logic, or ISP coverage. 
+- You are to show your test classes, explain the behavior being tested, and demonstrate that tests fail when the code is broken. The teaching staff will insert a fault into the system under test and explore whether your test suite catches it. If it does not, you should be prepared to explain why not. As an aside, faults will be single-line and inserted in the methods being tested by the suites for graph, logic, or ISP coverage. 
 
 ## Presentation
 
@@ -156,7 +156,7 @@ Presentation length: 8-10 minutes
 Required components:
 - [ ] Description of the project being tested. What languages and tools are being used? Were there requirements you could reference? Describe any existing tests. 
 - [ ] Demonstration of the functionality in the test subject being tested. This could be live or a screencast. 
-- [ ]  ISP: Explain the feature under test, characteristics, and partitions. Idenfify any sources of infeasibility. If your intial design didn't work, explain why and the changes you made. 
+- [ ]  ISP: Explain the feature under test, characteristics, and partitions. Identify any sources of infeasibility. If your initial design didn't work, explain why and the changes you made. 
 - [ ]  Graphs: Explain the feature under test, show the graph, and identify any sources of infeasibility
 - [ ]  Results: Did you uncover any unexpected behavior? Did you file any bug reports?
 - [ ]  Lessons learned
