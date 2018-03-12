@@ -12,7 +12,7 @@ Due Date | Deliverable  | Percent of project grade |  Submission Link
 March 23 | [Subject Identification](README.md#subject-identification) | 5% | [Submission form](https://goo.gl/forms/Jekd8BGMvaZFTj7l1) (one per team)
 April 6 | [Test Plans](README.md#test-requirements) | 45% |
 April 20 | [Final Report](README.md#code-and-final-report)  | 10\% | [Submission form]() (one per team)
-April 20 | [Demo to Teaching Staff and Implementation](#demo) |  15\% | Scheduling information TBD.
+April 20 | [Demo to Teaching Staff](#demo) |  15\% | Scheduling information TBD.
 April 23/25 | [Presentation](#presentation) |  15\% | [Submission form]() (one per team)
 April 27 | Peer Evaluation |  10\% | [Submission form]() (one per person)
 
