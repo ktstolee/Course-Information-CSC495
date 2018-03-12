@@ -11,10 +11,10 @@ Due Date | Deliverable  | Percent of project grade |  Submission Link
 ------------|-----------|----------|----------------
 March 23 | [Subject Identification](README.md#subject-identification) | 5% | [Submission form](https://goo.gl/forms/Jekd8BGMvaZFTj7l1) (one per team)
 April 6 | [Test Plans](README.md#test-requirements) | 45% |
-April 20 | [Final Report](README.md#code-and-final-report)  | 10\% | [Submission form]() (one per team)
+April 20 | [Final Report](README.md#code-and-final-report)  | 10\% | [Submission form TBD]() (one per team)
 April 20 | [Demo to Teaching Staff](#demo) |  15\% | Scheduling information TBD.
-April 23/25 | [Presentation](#presentation) |  15\% | [Submission form]() (one per team)
-April 27 | Peer Evaluation |  10\% | [Submission form]() (one per person)
+April 23/25 | [Presentation](#presentation) |  15\% | [Submission form TBD]() (one per team)
+April 27 | Peer Evaluation |  10\% | [Submission form TBD]() (one per person)
 
 
 ## Recommended Progress Schedule
@@ -112,6 +112,7 @@ You will have five pages (at minimum):
     - Descriptions of where your found the oracles for the code behavior, as well as any unexpected behavior you encountered
     - Links to bug reports you filed, if any
     - Links to the rest of the pages below
+    - Link to your presentation
 - **Graph Coverage**: This page contains:
     - Description of the part of the system being tested using graphs
     - Links to the part of the system under test and to your test class(es)
@@ -160,3 +161,4 @@ Required components:
 - [ ]  Graphs: Explain the feature under test, show the graph, and identify any sources of infeasibility
 - [ ]  Results: Did you uncover any unexpected behavior? Did you file any bug reports?
 - [ ]  Lessons learned
+- [ ] A copy of your presentation must be in your repo. If you use Google slides, just add a link. 
