@@ -1,0 +1,28 @@
+\section{Conclusions}{
+
+    Our work has promising implications for automated testing of web applications using
+    Selenium.  We have evaluated four of the leading WebDrivers and four
+    different approaches for waiting on elements to appear on a page.  We have
+    demonstrated that there are differences between the studied WebDrivers:
+    PhantomJS, which was once considered one of the leading WebDrivers due
+    to the extra features it offers over HtmlUnit, is too slow in comparason to the other
+    drivers to be useful in any scenario.  The HtmlUnit driver gives the most compelling
+    results where system resources are heavily constrained and the browsers must
+    be run in their default configuration, while Chrome works best in cases where
+    system resources are more abundant or configuration can be tweaked.  We
+    have demonstrated that hardware has a significant impact upon not just the
+    performance of but also the reliability of a test suite and that a faster continuous
+    integration environment makes a meaningful difference.
+
+    We have also demonstrated the value of trying novel approaches for Selenium
+    configuration.  From our investigation, it appears that developers and testers
+    rarely consider using the same Selenium driver instance across an entire suite
+    of tests.  However, we demonstrated that by doing so, we can give considerably
+    better test performance, and that rather than coming at the cost of reliability
+    it in fact produces a more stable test suite.  We believe the only reason
+    not to use this approach is when the suite cannot be refactored or the tests
+    somehow leak state.  We have demonstrated that the result is particularly
+    great on Windows, showing that the operating system has a sizeable impact,
+    despite that Java is itself platform-independent.
+
+}

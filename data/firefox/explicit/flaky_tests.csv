@@ -1,0 +1,27 @@
+classname,name,num_failing
+"Scenario: Add my demographics","When I fill in new, updated demographics",28
+"Scenario: Add my demographics","When I fill in new, updated personnel demographics",28
+"Scenario: Add my demographics","When I log in as a patient",1
+"Scenario: Document an Office Visit","Scenario: Document an Office Visit",1
+"Scenario: Document an Office Visit","When I log in to iTrust2 as a HCP",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...","Then The office visit is not documented",5
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...",5
+"| Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |","| Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |",3
+"| Jim | Bean | 98765 |","And Dr Shelly Vang has logged in and chosen to edit a patient",1
+"| Jim | Bean | 98765 |","| Jim | Bean | 98765 |",1
+"| Jim | Bean | abc | 12345 |","Given the required users exist",1
+"| Jim | Bean | abc | 12345 |","| Jim | Bean | abc | 12345 |",2
+"| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...","When I fill in information on the office visit with date: 10/17/20...",1
+"| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...","| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...",1
+"| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...","And The 10/17/2017, hcp, Pneumonia, and Patient should avoid conta...",1
+"| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...","| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...",1
+"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90, name Test Product, and...",28
+"| fakeName | 111111 | 6 |","| fakeName | 111111 | 6 |",3
+"| jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |","| jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |",3
+"| lockoutUser | 111111 | 123456 |","| lockoutUser | 111111 | 123456 |",3
+"| lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |","| lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |",3
+"| lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...","| lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...",3
+"| pwtestuser1 | 123456 | 654321 |","| pwtestuser1 | 123456 | 654321 |",3
+"| pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...","| pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...",3
+"| pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...","| pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...",3
+"| svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...","| svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...",3

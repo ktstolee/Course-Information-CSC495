@@ -1,0 +1,53 @@
+execution,classname,name,time
+"2018-04-15T14:43:51.239477","| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.07
+"2018-04-15T14:43:51.239477","| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.08
+"2018-04-15T18:10:52.956844","Scenario: Add new hospital","When I navigate to the Add Hospital page",0.058
+"2018-04-15T18:10:52.956844","Scenario: Add new hospital","Scenario: Add new hospital",0.069
+"2018-04-15T18:10:52.956844","Scenario: Add new user","When I navigate to the Add User page",0.018
+"2018-04-15T18:10:52.956844","Scenario: Add new user","Scenario: Add new user",0.023
+"2018-04-15T18:10:52.956844","Scenario: Valid appointment requested","When I navigate to the Request Appointment page",0.007
+"2018-04-15T18:10:52.956844","Scenario: Valid appointment requested","Scenario: Valid appointment requested",0.024
+"2018-04-15T18:10:52.956844","Scenario: Approve appointment request","And I navigate to the View Requests page",0.012
+"2018-04-15T18:10:52.956844","Scenario: Approve appointment request","Scenario: Approve appointment request",0.022
+"2018-04-15T18:10:52.956844","| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.004
+"2018-04-15T18:10:52.956844","| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.008
+"2018-04-15T18:40:05.319218","Scenario: Add new hospital","When I navigate to the Add Hospital page",0.038
+"2018-04-15T18:40:05.319218","Scenario: Add new hospital","Scenario: Add new hospital",0.052
+"2018-04-15T18:40:05.319218","Scenario: Add new user","When I navigate to the Add User page",0.008
+"2018-04-15T18:40:05.319218","Scenario: Add new user","Scenario: Add new user",0.013
+"2018-04-15T18:40:05.319218","Scenario: Valid appointment requested","When I navigate to the Request Appointment page",0.007
+"2018-04-15T18:40:05.319218","Scenario: Valid appointment requested","Scenario: Valid appointment requested",0.022
+"2018-04-15T18:40:05.319218","Scenario: Approve appointment request","And I navigate to the View Requests page",0.022
+"2018-04-15T18:40:05.319218","Scenario: Approve appointment request","Scenario: Approve appointment request",0.029
+"2018-04-15T18:40:05.319218","| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...","Given The required diagnosis facilities exist",0.005
+"2018-04-15T18:40:05.319218","| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...","| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...",0.028
+"2018-04-15T18:40:05.319218","| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...","And The 10/17/2017, hcp, Pneumonia, and Patient should avoid conta...",0.006
+"2018-04-15T18:40:05.319218","| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...","| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...",0.009
+"2018-04-15T22:05:08.594580","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...","When I fill in information on the office visit for patients of age...",0.079
+"2018-04-15T22:05:08.594580","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...",0.092
+"2018-04-15T22:05:08.594580","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","When I fill in information on the office visit for patients of age...",0.006
+"2018-04-15T22:05:08.594580","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...",0.009
+"2018-04-15T22:05:08.594580","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","When I fill in information on the office visit for patients of age...",0.005
+"2018-04-15T22:05:08.594580","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...",0.011
+"2018-04-15T22:05:08.594580","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...","When I fill in information on the office visit for patients of age...",0.004
+"2018-04-15T22:05:08.594580","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...",0.009
+"2018-04-15T23:03:29.870770","| Al | Minister | K35 | Acute Appendicitis |","And The diagnosis info is correct",0.067
+"2018-04-15T23:03:29.870770","| Al | Minister | K35 | Acute Appendicitis |","| Al | Minister | K35 | Acute Appendicitis |",0.07
+"2018-04-15T23:32:46.526703","| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.037
+"2018-04-15T23:32:46.526703","| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.041
+"2018-04-16T01:01:43.727670","| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.098
+"2018-04-16T01:01:43.727670","| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.107
+"2018-04-16T03:28:40.329091","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...","When I fill in information on the office visit for patients of age...",0.052
+"2018-04-16T03:28:40.329091","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...",0.062
+"2018-04-16T03:28:40.329091","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...","When I fill in information on the office visit for patients of age...",0.021
+"2018-04-16T03:28:40.329091","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...",0.03
+"2018-04-16T03:28:40.329091","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","When I fill in information on the office visit for patients of age...",0.011
+"2018-04-16T03:28:40.329091","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...",0.014
+"2018-04-16T03:28:40.329091","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","When I fill in information on the office visit for patients of age...",0.008
+"2018-04-16T03:28:40.329091","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...",0.015
+"2018-04-16T03:57:12.284477","| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...","When I fill in information on the office visit for an infant with ...",0.102
+"2018-04-16T03:57:12.284477","| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...","| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...",0.112
+"2018-04-16T03:57:12.284477","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...","When I fill in information on the office visit for an infant with ...",0.014
+"2018-04-16T03:57:12.284477","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...",0.018
+"2018-04-16T03:57:12.284477","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...","When I fill in information on the office visit for an infant with ...",0.004
+"2018-04-16T03:57:12.284477","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...",0.01

@@ -1,0 +1,73 @@
+classname,name,num_failing
+"| Al | Minister | K | Acute Appendicitis |","When I navigate to the list of diagnoses",1
+"| Al | Minister | K | Acute Appendicitis |","| Al | Minister | K | Acute Appendicitis |",1
+"| Al | Minister | K35 | 123456789012345678901234567890123456789012...","When I navigate to the list of diagnoses",1
+"| Al | Minister | K35 | 123456789012345678901234567890123456789012...","Al | Minister | K35 | 123456789012345678901234567890123456789012...",1
+"| Al | Minister | K35.55555 | Acute Appendicitis |","When I navigate to the list of diagnoses",1
+"| Al | Minister | K35.55555 | Acute Appendicitis |","| Al | Minister | K35.55555 | Acute Appendicitis |",1
+"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...","When I navigate to the Document Office Visit page",1
+"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...","Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...",1
+"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...","When I navigate to the Document Office Visit page",1
+"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...","Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...",1
+"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...","When I navigate to the Document Office Visit page",1
+"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...","Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...",1
+"| Brynn | McClain | 05/01/2017 | 10/28/2017 | 8.2 | 24.7 | 15.4 | ...","When I navigate to the Document Office Visit page",1
+"| Brynn | McClain | 05/01/2017 | 10/28/2017 | 8.2 | 24.7 | 15.4 | ...","Brynn | McClain | 05/01/2017 | 10/28/2017 | 8.2 | 24.7 | 15.4 | ...",1
+"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...","When I navigate to the Document Office Visit page",1
+"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...","Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...",1
+"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...","When I navigate to the Document Office Visit page",1
+"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...","Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...",1
+"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...","When I navigate to the Document Office Visit page",1
+"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...","Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...",1
+"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...","When I navigate to the Document Office Visit page",1
+"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...","Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...","When I navigate to the Document Office Visit page",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...","Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...","When I navigate to the Document Office Visit page",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...","Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","When I navigate to the Document Office Visit page",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","When I navigate to the Document Office Visit page",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","When I navigate to the Document Office Visit page",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","When I navigate to the Document Office Visit page",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","When I navigate to the Document Office Visit page",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","When I navigate to the Document Office Visit page",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","When I navigate to the Document Office Visit page",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...","When I navigate to the Document Office Visit page",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...","Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...",1
+"| Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...","When I navigate to the Document Office Visit page",1
+"| Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...","Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | -37.9 | 42.9 | 95 | 65...","When I navigate to the Document Office Visit page",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | -37.9 | 42.9 | 95 | 65...","Fulton | Gray | 10/10/2012 | 10/13/2017 | -37.9 | 42.9 | 95 | 65...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 12345 | 42.9 | 95 | 65...","When I navigate to the Document Office Visit page",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 12345 | 42.9 | 95 | 65...","Fulton | Gray | 10/10/2012 | 10/13/2017 | 12345 | 42.9 | 95 | 65...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | -42.9 | 95 | 65...","When I navigate to the Document Office Visit page",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | -42.9 | 95 | 65...","Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | -42.9 | 95 | 65...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...","When I navigate to the Document Office Visit page",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...","Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...","When I navigate to the Document Office Visit page",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...","Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","When I navigate to the Document Office Visit page",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","When I navigate to the Document Office Visit page",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","When I navigate to the Document Office Visit page",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...","When I navigate to the Document Office Visit page",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...","Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.95 | 95 | 65...","When I navigate to the Document Office Visit page",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.95 | 95 | 65...","Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.95 | 95 | 65...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.91 | 42.9 | 95 | 65...","When I navigate to the Document Office Visit page",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.91 | 42.9 | 95 | 65...","Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.91 | 42.9 | 95 | 65...",1
+"| Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...","When I navigate to the Document Office Visit page",1
+"| Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...","Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...",1
+"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","When I navigate to the Document Office Visit page",1
+"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...",1
+"| Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...","When I navigate to the Document Office Visit page",1
+"| Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...","Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...",1

@@ -1,0 +1,126 @@
+2018-04-16 04:55:25,524 Found 461 total test cases
+2018-04-16 04:55:29,653 Build Stats:
+                           id            time
+0  2018-04-15T14:13:08.715452 00:28:52.198303
+0  2018-04-15T14:43:51.239477 00:27:56.862579
+0  2018-04-15T15:13:28.205693 00:28:14.353200
+0  2018-04-15T15:43:24.417891 00:27:28.920638
+0  2018-04-15T16:12:35.404898 00:28:06.103895
+0  2018-04-15T16:42:23.172824 00:27:40.073923
+0  2018-04-15T17:11:44.150283 00:27:37.832677
+0  2018-04-15T17:41:02.674018 00:28:08.073601
+0  2018-04-15T18:10:52.956844 00:27:30.196707
+0  2018-04-15T18:40:05.319218 00:26:58.861732
+0  2018-04-15T19:08:46.289254 00:27:39.963437
+0  2018-04-15T19:38:07.390331 00:27:28.437149
+0  2018-04-15T20:07:16.952880 00:28:03.217979
+0  2018-04-15T20:37:02.359891 00:28:09.652979
+0  2018-04-15T21:06:53.814015 00:27:40.082006
+0  2018-04-15T21:36:14.293491 00:27:11.817046
+0  2018-04-15T22:05:08.594580 00:26:45.100613
+0  2018-04-15T22:33:37.155610 00:28:13.846647
+0  2018-04-15T23:03:29.870770 00:27:34.471967
+0  2018-04-15T23:32:46.526703 00:27:56.890013
+0  2018-04-16T00:02:22.379115 00:28:05.511619
+0  2018-04-16T00:32:09.465623 00:27:52.298860
+0  2018-04-16T01:01:43.727670 00:28:31.159826
+0  2018-04-16T01:31:55.812930 00:27:30.269668
+0  2018-04-16T02:01:07.820831 00:26:59.033068
+0  2018-04-16T02:29:46.305459 00:27:33.854500
+0  2018-04-16T02:59:01.653512 00:27:58.122036
+0  2018-04-16T03:28:40.329091 00:26:48.628517
+0  2018-04-16T03:57:12.284477 00:27:14.037979
+0  2018-04-16T04:26:07.513551 00:27:35.519497
+
+2018-04-16 04:55:29,684 Average Build Time: 0 days 00:27:42.846422
+2018-04-16 04:55:29,687 Build Time Standard Deviation: 0 days 00:00:29.672299
+
+2018-04-16 04:55:29,744 Failing Test Cases:
+                      execution                                                              classname                                                                   name   time
+459  2018-04-15T14:43:51.239477            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.07
+460  2018-04-15T14:43:51.239477            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.08
+2    2018-04-15T18:10:52.956844                                             Scenario: Add new hospital                               When I navigate to the Add Hospital page  0.058
+3    2018-04-15T18:10:52.956844                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.069
+8    2018-04-15T18:10:52.956844                                                 Scenario: Add new user                                   When I navigate to the Add User page  0.018
+9    2018-04-15T18:10:52.956844                                                 Scenario: Add new user                                                 Scenario: Add new user  0.023
+15   2018-04-15T18:10:52.956844                                  Scenario: Valid appointment requested                        When I navigate to the Request Appointment page  0.007
+16   2018-04-15T18:10:52.956844                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested  0.024
+22   2018-04-15T18:10:52.956844                                  Scenario: Approve appointment request                               And I navigate to the View Requests page  0.012
+23   2018-04-15T18:10:52.956844                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request  0.022
+459  2018-04-15T18:10:52.956844            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system  0.004
+460  2018-04-15T18:10:52.956844            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.008
+2    2018-04-15T18:40:05.319218                                             Scenario: Add new hospital                               When I navigate to the Add Hospital page  0.038
+3    2018-04-15T18:40:05.319218                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.052
+8    2018-04-15T18:40:05.319218                                                 Scenario: Add new user                                   When I navigate to the Add User page  0.008
+9    2018-04-15T18:40:05.319218                                                 Scenario: Add new user                                                 Scenario: Add new user  0.013
+15   2018-04-15T18:40:05.319218                                  Scenario: Valid appointment requested                        When I navigate to the Request Appointment page  0.007
+16   2018-04-15T18:40:05.319218                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested  0.022
+22   2018-04-15T18:40:05.319218                                  Scenario: Approve appointment request                               And I navigate to the View Requests page  0.022
+23   2018-04-15T18:40:05.319218                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request  0.029
+27   2018-04-15T18:40:05.319218  | Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...                          Given The required diagnosis facilities exist  0.005
+28   2018-04-15T18:40:05.319218  | Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...  | Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...  0.028
+39   2018-04-15T18:40:05.319218  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  And The 10/17/2017, hcp, Pneumonia, and Patient should avoid conta...  0.006
+40   2018-04-15T18:40:05.319218  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  0.009
+276  2018-04-15T22:05:08.594580  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...  When I fill in information on the office visit for patients of age...  0.079
+277  2018-04-15T22:05:08.594580  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...  0.092
+283  2018-04-15T22:05:08.594580  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  When I fill in information on the office visit for patients of age...  0.006
+284  2018-04-15T22:05:08.594580  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  0.009
+290  2018-04-15T22:05:08.594580  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  When I fill in information on the office visit for patients of age...  0.005
+291  2018-04-15T22:05:08.594580  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  0.011
+297  2018-04-15T22:05:08.594580  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...  When I fill in information on the office visit for patients of age...  0.004
+298  2018-04-15T22:05:08.594580  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...  0.009
+46   2018-04-15T23:03:29.870770                           | Al | Minister | K35 | Acute Appendicitis |                                      And The diagnosis info is correct  0.067
+47   2018-04-15T23:03:29.870770                           | Al | Minister | K35 | Acute Appendicitis |                           | Al | Minister | K35 | Acute Appendicitis |   0.07
+459  2018-04-15T23:32:46.526703            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system  0.037
+460  2018-04-15T23:32:46.526703            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.041
+459  2018-04-16T01:01:43.727670            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system  0.098
+460  2018-04-16T01:01:43.727670            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.107
+269  2018-04-16T03:28:40.329091  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...  When I fill in information on the office visit for patients of age...  0.052
+270  2018-04-16T03:28:40.329091  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...  0.062
+276  2018-04-16T03:28:40.329091  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...  When I fill in information on the office visit for patients of age...  0.021
+277  2018-04-16T03:28:40.329091  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...   0.03
+283  2018-04-16T03:28:40.329091  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  When I fill in information on the office visit for patients of age...  0.011
+284  2018-04-16T03:28:40.329091  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  0.014
+290  2018-04-16T03:28:40.329091  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  When I fill in information on the office visit for patients of age...  0.008
+291  2018-04-16T03:28:40.329091  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  0.015
+84   2018-04-16T03:57:12.284477  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...  When I fill in information on the office visit for an infant with ...  0.102
+85   2018-04-16T03:57:12.284477  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...  0.112
+92   2018-04-16T03:57:12.284477  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...  When I fill in information on the office visit for an infant with ...  0.014
+93   2018-04-16T03:57:12.284477  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...  0.018
+100  2018-04-16T03:57:12.284477  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...  When I fill in information on the office visit for an infant with ...  0.004
+101  2018-04-16T03:57:12.284477  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...   0.01
+
+2018-04-16 04:55:29,775 Flaky Test Cases:
+                                                                 classname                                                                   name  num_failing
+14                                              Scenario: Add new hospital                                             Scenario: Add new hospital            2
+18                                              Scenario: Add new hospital                               When I navigate to the Add Hospital page            2
+21                                                  Scenario: Add new user                                                 Scenario: Add new user            2
+25                                                  Scenario: Add new user                                   When I navigate to the Add User page            2
+27                                   Scenario: Approve appointment request                               And I navigate to the View Requests page            2
+30                                   Scenario: Approve appointment request                                  Scenario: Approve appointment request            2
+41                                   Scenario: Valid appointment requested                                  Scenario: Valid appointment requested            2
+45                                   Scenario: Valid appointment requested                        When I navigate to the Request Appointment page            2
+70                            | Al | Minister | K35 | Acute Appendicitis |                                      And The diagnosis info is correct            1
+78                            | Al | Minister | K35 | Acute Appendicitis |                           | Al | Minister | K35 | Acute Appendicitis |            1
+89   | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...  When I fill in information on the office visit for an infant with ...            1
+92   | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...            1
+119  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...  When I fill in information on the office visit for an infant with ...            1
+122  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...            1
+141  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...  When I fill in information on the office visit for an infant with ...            1
+144  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...            1
+262  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...  When I fill in information on the office visit for patients of age...            1
+265  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...            1
+269  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...  When I fill in information on the office visit for patients of age...            2
+272  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...            2
+276  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  When I fill in information on the office visit for patients of age...            2
+279  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...            2
+291  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  When I fill in information on the office visit for patients of age...            2
+294  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...            2
+298  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...  When I fill in information on the office visit for patients of age...            1
+301  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...            1
+352  | Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...                          Given The required diagnosis facilities exist            1
+357  | Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...  | Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...            1
+359  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  And The 10/17/2017, hcp, Pneumonia, and Patient should avoid conta...            1
+364  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...            1
+383            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system            4
+385            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            4

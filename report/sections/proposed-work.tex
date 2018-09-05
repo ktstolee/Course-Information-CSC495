@@ -1,0 +1,77 @@
+\section{Proposed Work}{
+
+    The Selenium WebDriver is a front-end testing framework designed for automated UI testing of
+    web applications. Tests utilizing Selenium can load a webpage in the web browser of choice,
+    and interact with the page in the same manner as a user would.  Selenium is regularly used for
+    front-end tests as is gives the closest resemblance to actually using the application itself.
+
+    Selenium tests often capture expectations about the results of concrete actions~\cite{huntSeleniumIntro}.
+    One such action is clicking on a button or link, and verifying that an expected event
+    happens. In this case, the expected event can be nearly anything, from displaying data
+    to loading a new page.
+
+    Verifying that an expected event has occurred is one of the most common sources of
+    Selenium test flakiness~\cite{hammoudiRecordReplay}. This is because Selenium itself cannot
+    determine what the expected outcome of an action is~\cite{vilaFrameworks}, it must be
+    codified by the developer. Developers often forget to account for the time a page will take to
+    load when writing their Selenium tests~\cite{pujariWaits}. Further, it is undecidable how long
+    to wait for, as the system has no way of knowing if the UI will finish~\cite{percivalSeleniumWait}.
+
+    We ask the following questions about Selenium Test Flakiness
+
+    \begin{description}
+        \item[RQ1] Does WebDriver choice impact flakiness?
+        \item[RQ2] Which wait methods are the most stable?
+        \item[RQ3] What impact does hardware, in particular CPU and RAM, have upon stability?
+        \item[RQ4] What effect does the host OS have on flakiness or performance?
+    \end{description}
+
+    A discussion by Vila, Novakova, and Todorova~\cite{vilaFrameworks} highlights the need for
+    automated testing frameworks for web applications. They explain that the proliferation of such
+    applications in recent years has created new challenges because of different testing
+    requirements, and that manual testing is entirely insufficient for ensuring robustness and
+    stability of such applications. They discuss, however, that Selenium tests can be flaky and
+    that the resources consumed (time and memory) can constrain execution.  We have anecdotal
+    evidence that test flakiness correlates with system load.
+
+    Hammoudi studies why Selenium tests cases break over time, finding that nearly $73\%$ of test
+    failures were caused by failure to locate an element~\cite{hammoudiRecordReplay}. In some cases,
+    breakage is due to stale element locators. Leotta et al. focus on repairing Selenium tests when
+    element localization fails~\cite{leottaRepairing}.
+
+    Kuutila, M{\"a}ntyl{\"a}, and Raulamo-Jurvanen further explore Selenium tests, even evaluating
+    against multiple WebDriver implementations. Experimental results indicate that there is a
+    performance difference between WebDriver/browser implementation used~\cite{kuutilaBenchmarking}.
+
+    However, no study focuses on test flakiness, assuming that failures are caused by an intended
+    change. The study by M{\"a}ntyl{\"a}, and Raulamo-Jurvanen even uses different combinations of
+    waiting strategies and browsers to guarantee test correctness. Therefore, we believe that
+    answering these research questions will lead to the following new knowledge.
+
+    \begin{enumerate}
+        \item A survey of available WebDrivers for Selenium and Java and the
+              characteristics and merits of each.
+        \item A thorough comparison of several headless Selenium WebDrivers for Java,
+              focusing on their performance (as measured in execution time) and
+              stability (as measured in the percentage of tests that consistently pass
+              on a known-functional subject application).
+        \item Merits of different methods of waiting for elements in today's dynamic
+              web applications.
+        \item An understanding of the runtime tradeoffs from different methods of
+              waiting for elements.
+        \item An understanding of the reliability of different methods of waiting for
+              elements.
+        \item A contribution to CSC326 of a more stable teaching application and better approach
+              to writing Selenium tests for future semesters.
+    \end{enumerate}
+
+    If this research question leads to a positive outcome, the overall result will be
+    an understanding of the ``best'' WebDriver and wait method for a scenario.
+
+    Under a negative result, we will at least learn that choice of WebDriver does not overtly
+    affect test stability or performance, implying developer time is better spent elsewhere.
+    Further, our baseline results will still grant us an understanding of how regularly tests fail
+    because of failing to find elements that ought to be present on the page, but which haven't
+    appeared by the time the WebDriver checks for them in the DOM.
+
+}

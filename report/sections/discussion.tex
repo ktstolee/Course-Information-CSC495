@@ -1,0 +1,106 @@
+\section{Discussion and Future Work}{
+
+    % TODO Discussion (4 points): Explain the significance of the work you did, but remain
+    % cognizant of the limitations of your approach when drawing conclusions. Be sure
+    % to include next steps and future work.
+
+    Our work provides the first investigation of which we are aware into the effect of
+    Selenium configuration on both performance and reliability. We end our investigation
+    with an optimal configuration for our use case: running a large Selenium test suite in
+    continuous integration for an undergraduate software engineering class. We expect that
+    knowledge of this configuration will prove a valuable resource for the class.
+
+    We caution the reader that our results may not generalize to all use cases. Experiments
+    were run on a single test artifact with specific properties. For example, we would not
+    expect Angular waits to perform well on an application which does not use Angular.
+    Additionally, replication is needed to reach statistical significance, as time constraints
+    prevented us from repeating experiments.
+
+    We now discuss tangential questions which remain open avenues for future work.
+
+    \paragraph{Additional Artifacts and Tests}{
+
+        Wait Wait focuses solely on \itrust{}, a teaching application at North Carolina State
+        University built with Spring Framework and Angular. Future work could consider artifacts
+        which also use Spring and Angular to increase the certainty that our results generalize
+        to applications similar to \itrust{}. In addition, artifacts not written with Spring,
+        Angular, or Java are required to determine if our results hold for vastly different design.
+
+        Results from Figure~\ref{fig:chrome-vs-htmlunit} found thread waits to have more flaky
+        tests than explicit waits on Chrome. This is surprising. An explicit wait never waits
+        longer than a thread wait, so the expectation is that all elements that show up in a
+        time limit imposed by an explicit wait will also show up under a thread wait. We also
+        see in Figure~\ref{fig:failures-by-memory} that the number of test failures increases
+        when going from 8GB to 16GB. Every other memory increase for Chrome, and all but one
+        for HtmlUnit, resulted in a decrease in number of failing tests.
+
+        One possible explanation for these results is that they are due to random variation.
+        We do not have a sufficient number of evaluations to determine that this result is not
+        the expected case.  Another possibility is that the extra memory lets the tests run 
+        so fast that they again start outrunning the actual application itself.  More testing
+        with different hardware configurations would allow a more conclusive explanation.
+
+        We have attempted some generalization, applying our fix to a student project that was 
+        developed in the software engineering course in parallel to ours.  The results suggest our 
+        fix generalizes well, as it resulted in better performance and drastically reduced flakiness
+        on these tests too.
+
+
+    }
+
+    \paragraph{Implicit Waits}{
+
+        Selenium has an implicit waiting strategy that, on failing to find an element,
+        continues to check for the element until it appears or the operation meets a user
+        configured timeout. We exclude implicit waits from our study under the rational that
+        their behavior is nearly identical to thread waits. However, thread waits must be
+        explicitly placed by the developer, whereas implicit waits always apply once they
+        have been configured. Further investigation into how often developers forget to use
+        waits may motivate using implicit waits over thread waits.
+
+    }
+
+    \paragraph{Waiting on Collections}{
+
+        Selenium's implicit waits cannot wait on a collection of elements. When a locator is used
+        to find many elements, Selenium will wait for at least one to be found and then return.
+        This could create a subtle trap for developers who are unaware of this fact.
+        However, it is unknown how common it is to wait on a collection of elements. If this
+        is rare, then the opportunity for flakiness will be low.
+
+    }
+
+    \paragraph{Explicit Conditions}{
+
+        Explicit waits can accept a wide range of conditions on which to wait. Wait Wait focuses
+        on the presence of elements, as that is the most common condition used within \itrust{}.
+        However, it remains open as to how well explicit waits compare to other waiting strategies
+        when all possible conditions are employed, or what the development time and effort of
+        doing so is. In the context of an undergraduate software engineering class, we are also
+        interested in how frequently developers make mistakes in choosing a sufficient waiting
+        condition to guarantee a test will not be flaky.
+
+    }
+
+    \paragraph{Hardware and Operating System}{
+
+        Figure~\ref{fig:restart-or-no} shows a huge difference in average build time
+        on HP-Windows vs HP-Linux. These operating systems were backed by the same
+        physical hardware, and it is not clear why there is such a large difference.  Further
+        analysis on other Unix-based operating systems or different Linux/Windows pairs
+        could confirm if this was a fluke or expected.  We would also like to further study
+        the impact of multiple CPU cores to understand the scaling independent of clockspeed.
+
+    }
+
+    \paragraph{WebDrivers}{
+
+        We limited our search to WebDriver implementations which run on all major operating
+        systems. It remains open as to whether an untested driver perfroms better on any
+        of the operating systems included in the study. If this is the case, future applications
+        may benefit by detecting and using the best driver for the hardware on which they are
+        running.
+
+    }
+
+}

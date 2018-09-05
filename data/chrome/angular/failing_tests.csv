@@ -1,0 +1,123 @@
+execution,classname,name,time
+2018-04-03T18:21:01.296001,"| Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...","| Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...",20.069
+2018-04-03T18:21:01.296001,"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...",20.027
+2018-04-03T18:21:01.296001,"| lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |","| lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |",20.014
+2018-04-03T18:21:01.296001,"| lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...","| lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...",20.021
+2018-04-03T18:21:01.296001,"| fakeName | 111111 | 6 |","| fakeName | 111111 | 6 |",20.021
+2018-04-03T18:57:15.221608,"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...","| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...",20.083
+2018-04-03T18:57:15.221608,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",20.025
+2018-04-03T19:34:14.407510,"| Al | Minister | K | Acute Appendicitis |","Then The diagnosis is not added",0.032
+2018-04-03T19:34:14.407510,"| Al | Minister | K | Acute Appendicitis |","| Al | Minister | K | Acute Appendicitis |",0.032
+2018-04-03T19:34:14.407510,"| Brynn | McClain | 05/01/2017 | 10/28/2017 | 8.2 | 24.7 | 15.4 | ...","Then The office visit is documented successfully",0.005
+2018-04-03T19:34:14.407510,"| Brynn | McClain | 05/01/2017 | 10/28/2017 | 8.2 | 24.7 | 15.4 | ...","| Brynn | McClain | 05/01/2017 | 10/28/2017 | 8.2 | 24.7 | 15.4 | ...",0.008
+2018-04-03T20:11:00.352628,"| Al | Minister | K35 | 123456789012345678901234567890123456789012...","Then The diagnosis is not added",0.038
+2018-04-03T20:11:00.352628,"| Al | Minister | K35 | 123456789012345678901234567890123456789012...","| Al | Minister | K35 | 123456789012345678901234567890123456789012...",0.039
+2018-04-03T20:11:00.352628,"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...","Then The office visit is documented successfully",0.005
+2018-04-03T20:11:00.352628,"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...",0.009
+2018-04-03T20:47:43.164890,"| Al | Minister | K | Acute Appendicitis |","| Al | Minister | K | Acute Appendicitis |",20.093
+2018-04-03T20:47:43.164890,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",20.021
+2018-04-03T20:47:43.164890,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",20.023
+2018-04-03T20:47:43.164890,"Scenario: Add my demographics","Scenario: Add my demographics",0.011
+2018-04-03T20:47:43.164890,"Scenario: Add my demographics","When I navigate to the Personnel Edit My Demographics page",0.007
+2018-04-03T21:24:33.505613,"| svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...","| svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...",20.123
+2018-04-03T21:24:33.505613,"| jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |","Then I see a prescription for Quetiane Fumarate with a dosage of 1...",0.007
+2018-04-03T21:24:33.505613,"| jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |","| jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |",0.017
+2018-04-03T22:01:30.504272,"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...","| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...",20.081
+2018-04-03T22:01:30.504272,"| Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...","Then The office visit is documented successfully",0.004
+2018-04-03T22:01:30.504272,"| Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...","| Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...",0.007
+2018-04-03T22:01:30.504272,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.004
+2018-04-03T22:01:30.504272,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.009
+2018-04-03T22:38:25.231823,"| Al | Minister | K35 | Acute Appendicitis |","And The diagnosis info is correct",0.036
+2018-04-03T22:38:25.231823,"| Al | Minister | K35 | Acute Appendicitis |","| Al | Minister | K35 | Acute Appendicitis |",0.039
+2018-04-03T22:38:25.231823,"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","Then The office visit is documented successfully",0.006
+2018-04-03T22:38:25.231823,"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...",0.012
+2018-04-03T22:38:25.231823,"Scenario: Add my demographics","Scenario: Add my demographics",2.095
+2018-04-03T23:14:38.678871,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...","When I fill in information on the office visit for people 12 and o...",0.033
+2018-04-03T23:14:38.678871,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...",0.037
+2018-04-03T23:14:38.678871,"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.95 | 95 | 65...","When I fill in information on the office visit for patients of age...",0.005
+2018-04-03T23:14:38.678871,"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.95 | 95 | 65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.95 | 95 | 65...",0.006
+2018-04-03T23:14:38.678871,"Scenario: Add my demographics","Scenario: Add my demographics",0.074
+2018-04-03T23:14:38.678871,"Scenario: Add my demographics","When I navigate to the Personnel Edit My Demographics page",0.055
+2018-04-03T23:14:38.678871,"| jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |","| jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |",20.038
+2018-04-03T23:51:46.214583,"| Al | Minister | K3 | Acute Appendicitis |","Then The diagnosis is not added",0.041
+2018-04-03T23:51:46.214583,"| Al | Minister | K3 | Acute Appendicitis |","| Al | Minister | K3 | Acute Appendicitis |",0.041
+2018-04-03T23:51:46.214583,"| Al | Minister | K35.55555 | Acute Appendicitis |","Then The diagnosis is not added",0.005
+2018-04-03T23:51:46.214583,"| Al | Minister | K35.55555 | Acute Appendicitis |","| Al | Minister | K35.55555 | Acute Appendicitis |",0.008
+2018-04-03T23:51:46.214583,"| lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |","| lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |",20.032
+2018-04-04T00:28:10.307265,"| Al | Minister | K35.55555 | Acute Appendicitis |","Then The diagnosis is not added",0.053
+2018-04-04T00:28:10.307265,"| Al | Minister | K35.55555 | Acute Appendicitis |","| Al | Minister | K35.55555 | Acute Appendicitis |",0.054
+2018-04-04T00:28:10.307265,"Scenario: Add my demographics","Scenario: Add my demographics",0.089
+2018-04-04T00:28:10.307265,"Scenario: Add my demographics","Scenario: Add my demographics",0.013
+2018-04-04T00:28:10.307265,"Scenario: Add my demographics","And The admin can view new demographics",0.007
+2018-04-04T00:28:10.307265,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.004
+2018-04-04T00:28:10.307265,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.006
+2018-04-04T01:05:06.169624,"| Al | Minister | K35 | Acute Appendicitis |","And The diagnosis info is correct",0.038
+2018-04-04T01:05:06.169624,"| Al | Minister | K35 | Acute Appendicitis |","| Al | Minister | K35 | Acute Appendicitis |",0.039
+2018-04-04T01:05:06.169624,"| Al | Minister | K | Acute Appendicitis |","Then The diagnosis is not added",0.005
+2018-04-04T01:05:06.169624,"| Al | Minister | K | Acute Appendicitis |","| Al | Minister | K | Acute Appendicitis |",0.005
+2018-04-04T01:05:06.169624,"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","Then The office visit is documented successfully",0
+2018-04-04T01:05:06.169624,"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...",0.02
+2018-04-04T01:41:52.606490,"| Al | Minister | K35 | Acute Appendicitis |","Then The code is deleted",0.014
+2018-04-04T01:41:52.606490,"| Al | Minister | K35 | Acute Appendicitis |","| Al | Minister | K35 | Acute Appendicitis |",0.015
+2018-04-04T01:41:52.606490,"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","Then The office visit is documented successfully",0.005
+2018-04-04T01:41:52.606490,"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...",0.009
+2018-04-04T01:41:52.606490,"Scenario: Add my demographics","Scenario: Add my demographics",0.016
+2018-04-04T01:41:52.606490,"Scenario: Add my demographics","When I navigate to the Personnel Edit My Demographics page",0.01
+2018-04-04T02:18:21.974482,"| Al | Minister | K35 | 123456789012345678901234567890123456789012...","Then The diagnosis is not added",0.036
+2018-04-04T02:18:21.974482,"| Al | Minister | K35 | 123456789012345678901234567890123456789012...","| Al | Minister | K35 | 123456789012345678901234567890123456789012...",0.039
+2018-04-04T02:18:21.974482,"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...","Then The office visit is documented successfully",0.006
+2018-04-04T02:18:21.974482,"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...","| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...",0.018
+2018-04-04T02:18:21.974482,"Scenario: Add my demographics","Scenario: Add my demographics",0.017
+2018-04-04T02:18:21.974482,"| Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |","| Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |",20.02
+2018-04-04T02:18:21.974482,"Scenario: Add my demographics","When I navigate to the Personnel Edit My Demographics page",0.006
+2018-04-04T03:31:43.769561,"| Al | Minister | 35A | Acute Appendicitis |","Then The diagnosis is not added",0.058
+2018-04-04T03:31:43.769561,"| Al | Minister | 35A | Acute Appendicitis |","| Al | Minister | 35A | Acute Appendicitis |",0.059
+2018-04-04T03:31:43.769561,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.016
+2018-04-04T03:31:43.769561,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.019
+2018-04-04T04:09:56.502275,"| jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |","| jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |",20.154
+2018-04-04T04:47:43.735964,"| Al | Minister | K35 | Acute Appendicitis |","| Al | Minister | K35 | Acute Appendicitis |",20.072
+2018-04-04T04:47:43.735964,"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...",20.03
+2018-04-04T04:47:43.735964,"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 12345 | 42.9 | 95 | 65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 12345 | 42.9 | 95 | 65...",20.018
+2018-04-04T04:47:43.735964,"Scenario: Add my demographics","Scenario: Add my demographics",0.012
+2018-04-04T04:47:43.735964,"| pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...","| pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...",20.011
+2018-04-04T04:47:43.735964,"Scenario: Add my demographics","And The admin can view new demographics",0.007
+2018-04-04T06:01:19.999920,"| Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...","| Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...",20.1
+2018-04-04T06:01:19.999920,"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.95 | 95 | 65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.95 | 95 | 65...",20.059
+2018-04-04T06:01:19.999920,"Scenario: Add my demographics","Scenario: Add my demographics",0.05
+2018-04-04T06:01:19.999920,"Scenario: Add my demographics","When I navigate to the Personnel Edit My Demographics page",0.045
+2018-04-04T06:40:23.786814,"Scenario: Add my demographics","Scenario: Add my demographics",0.087
+2018-04-04T06:40:23.786814,"Scenario: Add my demographics","And The admin can view new demographics",0.083
+2018-04-04T07:16:44.888288,"| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...","Given The required diagnosis facilities exist",0.033
+2018-04-04T07:16:44.888288,"| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...","| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...",0.034
+2018-04-04T07:16:44.888288,"| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...","Then I see the list of my diagnoses",0.007
+2018-04-04T07:16:44.888288,"| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...","| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...",0.019
+2018-04-04T07:16:44.888288,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.018
+2018-04-04T07:16:44.888288,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.029
+2018-04-04T07:53:22.943146,"| Al | Minister | K35 | 123456789012345678901234567890123456789012...","Then The diagnosis is not added",0.033
+2018-04-04T07:53:22.943146,"| Al | Minister | K35 | 123456789012345678901234567890123456789012...","| Al | Minister | K35 | 123456789012345678901234567890123456789012...",0.038
+2018-04-04T07:53:22.943146,"| lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...","| lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...",20.027
+2018-04-04T08:29:16.812837,"| Al | Minister | K3 | Acute Appendicitis |","Then The diagnosis is not added",0.031
+2018-04-04T08:29:16.812837,"| Al | Minister | K3 | Acute Appendicitis |","| Al | Minister | K3 | Acute Appendicitis |",0.032
+2018-04-04T08:29:16.812837,"| Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...","Then The office visit is documented successfully",0.008
+2018-04-04T08:29:16.812837,"| Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...","| Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...",0.008
+2018-04-04T08:29:16.812837,"Scenario: Add my demographics","Scenario: Add my demographics",0.01
+2018-04-04T08:29:16.812837,"Scenario: Add my demographics","And The admin can view new demographics",0.001
+2018-04-04T09:05:45.088620,"| Al | Minister | K35 | 123456789012345678901234567890123456789012...","Then The diagnosis is not added",0.059
+2018-04-04T09:05:45.088620,"| Al | Minister | K35 | 123456789012345678901234567890123456789012...","| Al | Minister | K35 | 123456789012345678901234567890123456789012...",0.059
+2018-04-04T09:42:05.746976,"| Al | Minister | K35 | 123456789012345678901234567890123456789012...","Then The diagnosis is not added",0.032
+2018-04-04T09:42:05.746976,"| Al | Minister | K35 | 123456789012345678901234567890123456789012...","| Al | Minister | K35 | 123456789012345678901234567890123456789012...",0.035
+2018-04-04T09:42:05.746976,"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...","Then The office visit is documented successfully",0.006
+2018-04-04T09:42:05.746976,"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...",0.012
+2018-04-04T09:42:05.746976,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",20.027
+2018-04-04T09:42:05.746976,"Scenario: Add my demographics","Scenario: Add my demographics",0.022
+2018-04-04T09:42:05.746976,"Scenario: Add my demographics","And The admin can view new demographics",0.017
+2018-04-04T09:42:05.746976,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.003
+2018-04-04T09:42:05.746976,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.006
+2018-04-04T10:18:41.305401,"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...",20.061
+2018-04-04T10:18:41.305401,"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...","Then The office visit is documented successfully",0.001
+2018-04-04T10:18:41.305401,"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...",0.002
+2018-04-04T10:55:25.893423,"| Al | Minister | K3 | Acute Appendicitis |","Then The diagnosis is not added",0.032
+2018-04-04T10:55:25.893423,"| Al | Minister | K3 | Acute Appendicitis |","| Al | Minister | K3 | Acute Appendicitis |",0.034
+2018-04-04T10:55:25.893423,"| Al | Minister | K35.55555 | Acute Appendicitis |","Then The diagnosis is not added",0.003
+2018-04-04T10:55:25.893423,"| Al | Minister | K35.55555 | Acute Appendicitis |","| Al | Minister | K35.55555 | Acute Appendicitis |",0.005
+2018-04-04T11:32:18.077435,"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...",20.091

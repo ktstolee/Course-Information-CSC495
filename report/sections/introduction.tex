@@ -1,0 +1,63 @@
+\section{Introduction}{
+
+    % TODO Introduction (2 points): Explain the problem you are exploring and why it is important.
+    % Contributions (3 points): At the end of the introduction, in a bulleted list,
+    % clearly list your research contributions. These must match with the rest of the document.
+
+    Selenium WebDriver is a tool designed to automate interaction with web browsers, and supports
+    directly controlling many popular browsers through a plug-and-play architecture. Its primary
+    use case is for developing robust and repeatable suites of integration and regression tests
+    for user interfaces (UI) in web development.
+
+    Tests use Selenium to interact with a web page as if there were a user driving the UI. They
+    then verify expectations about the results of the actions performed~\cite{huntSeleniumIntro}.
+    For example, a test might click a link and then search for a particular element to verify
+    that the link sent the web browser to the correct page.
+
+    A major issue is that Selenium tests are often non-deterministic (flaky). There are several
+    potental sources of flakines, but the most common situation involves attempting to verify
+    the UI is in a correct and expected state due to the result of some
+    action~\cite{hammoudiRecordReplay}. A WebDriver may check for an expected condition prior
+    to the browser finishing with some task, leading to an incorrect failure. To prevent
+    such errors, Selenium offers several waiting strategies to allow the browser to finish
+    processing.
+
+    Test flakiness wastes developer time, as effort must be spent determining if the tested action
+    has actually failed and needs to be addressed~\cite{herzigARM}. In industry, wasted
+    time has a direct impact on expenditures and profits. In an academic setting where
+    test cases are used to verify the correctness of student implementations, students
+    are often frustrated when test cases they have inherited from the instructor or
+    previous students fail, as such a failure may impact their course grade without fault
+    of their own.
+
+    Wait Wait studies Selenium tests in the context of the undergraduate software engineering
+    class project \itrust{} at North Carolina State University (NCSU) with the goal of
+    increasing overall performance and stability experienced by students.
+
+    We start by analyzing the effect of WebDriver and waiting strategy. We consider the
+    drivers for Chrome, Firefox, PhantomJS, and HtmlUnit using no waits, thread waits,
+    explicit waits, and Angular waits.
+
+    Our performance results narrow the playing field down to Chrome and HtmlUnit, and then
+    expand to testing both drivers on different hardware and operating systems.  We also demonstrate
+    that test flakiness generally improves on faster hardware and that performance universally does.
+
+    Finally, motivated by our performance results across all hardware
+    and OS configurations, we investigate best practices for creating and managing WebDriver
+    instances within test suites.  Our results indicate that reusing a single Chrome instance
+    across an entire test suite, when also paired with Angular waits, gives universally better
+    performance and lower flakiness regardless of the hardware and software environment.  The improvement is
+    sufficient to compensate for considerable deficiencies in the hardware used to execute the tests.
+
+    In summary, our analysis provides the following contributions:
+
+    \begin{enumerate}
+        \item A survey of available WebDrivers for Selenium.
+        \item A comparison of four methods of waiting while verifying expected conditions.
+        \item A comparison of test performance and stability on three very different hardware and operating system configurations.
+        \item A more stable teaching application for NCSU's undergraduate software engineering class.
+        \item A recommendation on the optimal configuration of Selenium for applications similar
+              to \itrust{}.
+    \end{enumerate}
+
+}

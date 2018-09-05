@@ -1,0 +1,75 @@
+execution,classname,name,time
+2018-03-26T20:39:08.213359,"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...","When I navigate to the Document Office Visit page",0.041
+2018-03-26T20:39:08.213359,"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...",0.043
+2018-03-26T20:39:08.213359,"Scenario: Document an Office Visit","When I navigate to the Document Office Visit page",0.004
+2018-03-26T20:39:08.213359,"Scenario: Document an Office Visit","Scenario: Document an Office Visit",0.01
+2018-03-26T20:39:08.213359,"Scenario: Add my demographics","When I navigate to the Edit My Demographics page",0.008
+2018-03-26T20:39:08.213359,"Scenario: Add my demographics","Scenario: Add my demographics",0.013
+2018-03-26T20:39:08.213359,"| Jim | Bean | 98765 |","And Dr Shelly Vang has logged in and chosen to edit a patient",0
+2018-03-26T20:39:08.213359,"| Jim | Bean | 98765 |","| Jim | Bean | 98765 |",0.002
+2018-03-26T20:39:08.213359,"| Jim | Bean | abc | 12345 |","And Dr Shelly Vang has logged in and chosen to edit a patient",0.008
+2018-03-26T20:39:08.213359,"| Jim | Bean | abc | 12345 |","| Jim | Bean | abc | 12345 |",0.011
+2018-03-26T20:39:08.213359,"| Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |","And Dr Shelly Vang has logged in and chosen to edit a patient",0
+2018-03-26T20:39:08.213359,"| Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |","| Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |",0.001
+2018-03-26T20:39:08.213359,"| lockoutUser | 111111 | 123456 |","Given The user lockoutUser with password 123456 and the current ma...",0.005
+2018-03-26T20:39:08.213359,"| lockoutUser | 111111 | 123456 |","| lockoutUser | 111111 | 123456 |",0.008
+2018-03-26T21:11:30.647446,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.055
+2018-03-26T21:11:30.647446,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.069
+2018-03-26T21:45:15.823515,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.068
+2018-03-26T21:45:15.823515,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.092
+2018-03-26T22:51:44.891045,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.114
+2018-03-26T22:51:44.891045,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.114
+2018-03-26T23:24:50.176815,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.041
+2018-03-26T23:24:50.176815,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.062
+2018-03-26T23:57:25.114859,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.102
+2018-03-26T23:57:25.114859,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.12
+2018-03-27T00:30:40.937861,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.044
+2018-03-27T00:30:40.937861,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.049
+2018-03-27T01:04:08.864075,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.073
+2018-03-27T01:04:08.864075,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.077
+2018-03-27T02:45:11.585723,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.094
+2018-03-27T02:45:11.585723,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.126
+2018-03-27T04:25:25.712681,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...","When I fill in information on the office visit for people 12 and o...",0.068
+2018-03-27T04:25:25.712681,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...",0.077
+2018-03-27T04:25:25.712681,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...","When I fill in information on the office visit for people 12 and o...",0.003
+2018-03-27T04:25:25.712681,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...",0.007
+2018-03-27T04:25:25.712681,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...","When I fill in information on the office visit for people 12 and o...",0
+2018-03-27T04:25:25.712681,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...",0.004
+2018-03-27T04:25:25.712681,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","When I fill in information on the office visit for people 12 and o...",0.008
+2018-03-27T04:25:25.712681,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",0.013
+2018-03-27T04:25:25.712681,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.009
+2018-03-27T04:25:25.712681,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.015
+2018-03-27T04:57:31.716601,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.089
+2018-03-27T04:57:31.716601,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.095
+2018-03-27T06:05:25.160645,"| Al | Minister | K3 | Acute Appendicitis |","Then The diagnosis is not added",0.058
+2018-03-27T06:05:25.160645,"| Al | Minister | K3 | Acute Appendicitis |","| Al | Minister | K3 | Acute Appendicitis |",0.061
+2018-03-27T06:05:25.160645,"| Al | Minister | K | Acute Appendicitis |","Then The diagnosis is not added",0.007
+2018-03-27T06:05:25.160645,"| Al | Minister | K | Acute Appendicitis |","| Al | Minister | K | Acute Appendicitis |",0.009
+2018-03-27T06:05:25.160645,"| Al | Minister | K35.55555 | Acute Appendicitis |","Then The diagnosis is not added",0
+2018-03-27T06:05:25.160645,"| Al | Minister | K35.55555 | Acute Appendicitis |","| Al | Minister | K35.55555 | Acute Appendicitis |",0.014
+2018-03-27T06:41:41.832590,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.082
+2018-03-27T06:41:41.832590,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.089
+2018-03-27T07:16:18.238356,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.077
+2018-03-27T07:16:18.238356,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.093
+2018-03-27T07:49:56.674461,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.078
+2018-03-27T07:49:56.674461,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.094
+2018-03-27T08:22:52.460432,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.061
+2018-03-27T08:22:52.460432,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.065
+2018-03-27T08:55:44.644850,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.048
+2018-03-27T08:55:44.644850,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.064
+2018-03-27T09:29:18.029787,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.077
+2018-03-27T09:29:18.029787,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.095
+2018-03-27T10:35:21.309320,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.057
+2018-03-27T10:35:21.309320,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.062
+2018-03-27T11:09:39.887997,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.046
+2018-03-27T11:09:39.887997,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.05
+2018-03-27T11:43:16.794383,"| Al | Minister | K35 | Acute Appendicitis |","Then The diagnosis is added sucessfully",0.083
+2018-03-27T11:43:16.794383,"| Al | Minister | K35 | Acute Appendicitis |","| Al | Minister | K35 | Acute Appendicitis |",0.087
+2018-03-27T11:43:16.794383,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...","When I fill in information on the office visit for people 12 and o...",0.006
+2018-03-27T11:43:16.794383,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...",0.016
+2018-03-27T11:43:16.794383,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","When I fill in information on the office visit for people 12 and o...",0.005
+2018-03-27T11:43:16.794383,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",0.009
+2018-03-27T11:43:16.794383,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.007
+2018-03-27T11:43:16.794383,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.019
+2018-03-27T12:50:04.225229,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",0.048
+2018-03-27T12:50:04.225229,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.054

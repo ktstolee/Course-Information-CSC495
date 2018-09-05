@@ -1,0 +1,40 @@
+\section{Related Work}{
+
+    % TODO Related Work (4 points): Relate your work to other related research discussed in
+    % class and not discussed in class. Compare your research question to related work and
+    % explain its novelty. This should include references to at least 5 papers not read in
+    % class. It is not enough to just cite the work. The relationship of the prior work to
+    % your work must be explained.
+
+
+    Vila et al. ~\cite{vilaFrameworks} highlight the need for automated testing frameworks
+    for web applications. They explain that the proliferation of such applications in recent
+    years has created new challenges because of different testing requirements, and that manual
+    testing is entirely insufficient for ensuring robustness and stability of such applications.
+
+    Hammoudi studies why Selenium test cases break over time, finding that nearly
+    $73\%$ of test failures were caused by failing to locate an element. They present a taxonomy
+    describing test execution failures, but do not directly consider flakiness as a cause of breakage.
+    Additional work has focused on generating robust element locators ~\cite{leottaReducing} and repairing test cases when
+    localization fails~\cite{leottaRepairing}.
+
+    Kuutila et al. thoroughly benchmark the effect of programming language and WebDriver choice on 
+    overall performance. Their experimental results indicate that both the choice of WebDriver and 
+    language bindings have an impact on mean execution time of Selenium tests as well as test results.
+    Their results agree broadly with ours that Chrome is both the fastest and the most stable 
+    of the drivers that we consider.
+
+    Further research by Herzig and Nagappan \cite{herzigARM} supplies concrete evidence that flakiness can be
+    particularly troublesome in large continuous integration environments. To aid with assessing
+    correctness, the authors use a machine learning approach to characterize test failures as
+    a result of either a genuine software bug and needing followup by a software engineer, or merely
+    an unreliable execution.
+
+    However, no study we are aware of focuses on removing test flakiness in Selenium. Most studies
+    do not mention flakiness at all, instead focusing on regression tests and assuming that failures
+    happen because of changes to a codebase. Others, such as Kuutila et al \cite{kuutilaBenchmarking}, specifically
+    skirt the issue of flakiness by using different combinations of waits for each browser under test
+    in an attempt to guarantee correctness. Doing so prevents their results from generalizing to the
+    consideration of the effect of configuration options on test stability.
+
+}

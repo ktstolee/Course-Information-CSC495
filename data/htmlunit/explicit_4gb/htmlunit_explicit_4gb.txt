@@ -1,0 +1,179 @@
+2018-04-08 18:40:12,998 Found 461 total test cases
+2018-04-08 18:40:13,479 Build Stats:
+                           id            time
+0  2018-04-08T16:05:44.766440 00:04:41.761458
+0  2018-04-08T16:10:36.588369 00:04:41.671880
+0  2018-04-08T16:15:27.669906 00:04:40.784556
+0  2018-04-08T16:20:17.757853 00:04:59.781897
+0  2018-04-08T16:25:27.004582 00:07:22.390525
+0  2018-04-08T16:32:58.472745 00:07:38.450378
+0  2018-04-08T16:40:46.537563 00:07:20.181044
+0  2018-04-08T16:48:15.836928 00:04:39.801539
+0  2018-04-08T16:53:04.926818 00:04:41.846218
+0  2018-04-08T16:57:55.976194 00:04:43.290769
+0  2018-04-08T17:02:48.626956 00:04:41.330936
+0  2018-04-08T17:07:39.487848 00:04:37.770878
+0  2018-04-08T17:12:26.551997 00:04:41.428221
+0  2018-04-08T17:17:17.283793 00:04:39.337737
+0  2018-04-08T17:22:05.688041 00:04:57.585128
+0  2018-04-08T17:27:12.745008 00:03:47.969918
+0  2018-04-08T17:31:10.013492 00:04:41.073688
+0  2018-04-08T17:36:00.589264 00:04:40.726966
+0  2018-04-08T17:40:50.180684 00:04:39.827192
+0  2018-04-08T17:45:39.233420 00:04:39.416728
+0  2018-04-08T17:50:27.792862 00:04:39.835706
+0  2018-04-08T17:55:16.546599 00:04:59.679965
+0  2018-04-08T18:00:25.390124 00:04:38.082570
+0  2018-04-08T18:05:12.893610 00:04:54.029359
+0  2018-04-08T18:10:16.050226 00:04:44.683466
+0  2018-04-08T18:15:10.168130 00:04:43.597813
+0  2018-04-08T18:20:02.843590 00:04:37.933158
+0  2018-04-08T18:24:50.282856 00:04:52.513855
+0  2018-04-08T18:29:51.908069 00:05:01.930180
+0  2018-04-08T18:35:03.172707 00:05:00.322405
+
+2018-04-08 18:40:13,482 Average Build Time: 0 days 00:04:59.634537
+2018-04-08 18:40:13,482 Build Time Standard Deviation: 0 days 00:00:51.670371
+
+2018-04-08 18:40:13,494 Failing Test Cases:
+                      execution                                                              classname                                                                   name   time
+458  2018-04-08T16:05:44.766440            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.009
+459  2018-04-08T16:05:44.766440            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T16:10:36.588369            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.009
+459  2018-04-08T16:10:36.588369            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T16:15:27.669906            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.009
+459  2018-04-08T16:15:27.669906            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T16:20:17.757853            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.011
+459  2018-04-08T16:20:17.757853            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.011
+458  2018-04-08T16:25:27.004582            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.011
+459  2018-04-08T16:25:27.004582            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.011
+458  2018-04-08T16:32:58.472745            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.009
+459  2018-04-08T16:32:58.472745            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T16:40:46.537563            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.007
+459  2018-04-08T16:40:46.537563            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.007
+458  2018-04-08T16:48:15.836928            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.009
+459  2018-04-08T16:48:15.836928            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T16:53:04.926818            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.008
+459  2018-04-08T16:53:04.926818            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.008
+458  2018-04-08T16:57:55.976194            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.008
+459  2018-04-08T16:57:55.976194            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.008
+458  2018-04-08T17:02:48.626956            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.011
+459  2018-04-08T17:02:48.626956            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.011
+458  2018-04-08T17:07:39.487848            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.01
+459  2018-04-08T17:07:39.487848            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.01
+458  2018-04-08T17:12:26.551997            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.008
+459  2018-04-08T17:12:26.551997            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.008
+458  2018-04-08T17:17:17.283793            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.011
+459  2018-04-08T17:17:17.283793            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.011
+458  2018-04-08T17:22:05.688041            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.01
+459  2018-04-08T17:22:05.688041            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.01
+64   2018-04-08T17:27:12.745008                             | Al | Minister | K | Acute Appendicitis |                               When I navigate to the list of diagnoses  0.005
+65   2018-04-08T17:27:12.745008                             | Al | Minister | K | Acute Appendicitis |                             | Al | Minister | K | Acute Appendicitis |  0.005
+70   2018-04-08T17:27:12.745008                     | Al | Minister | K35.55555 | Acute Appendicitis |                               When I navigate to the list of diagnoses  0.001
+71   2018-04-08T17:27:12.745008                     | Al | Minister | K35.55555 | Acute Appendicitis |                     | Al | Minister | K35.55555 | Acute Appendicitis |  0.001
+76   2018-04-08T17:27:12.745008  | Al | Minister | K35 | 123456789012345678901234567890123456789012...                               When I navigate to the list of diagnoses  0.001
+77   2018-04-08T17:27:12.745008  | Al | Minister | K35 | 123456789012345678901234567890123456789012...  | Al | Minister | K35 | 123456789012345678901234567890123456789012...  0.002
+83   2018-04-08T17:27:12.745008  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...                      When I navigate to the Document Office Visit page  0.001
+84   2018-04-08T17:27:12.745008  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...  0.002
+91   2018-04-08T17:27:12.745008  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...                      When I navigate to the Document Office Visit page  0.001
+92   2018-04-08T17:27:12.745008  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...  0.001
+99   2018-04-08T17:27:12.745008  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...                      When I navigate to the Document Office Visit page  0.001
+100  2018-04-08T17:27:12.745008  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...  0.002
+107  2018-04-08T17:27:12.745008  | Brynn | McClain | 05/01/2017 | 10/28/2017 | 8.2 | 24.7 | 15.4 | ...                      When I navigate to the Document Office Visit page  0.001
+108  2018-04-08T17:27:12.745008  | Brynn | McClain | 05/01/2017 | 10/28/2017 | 8.2 | 24.7 | 15.4 | ...  | Brynn | McClain | 05/01/2017 | 10/28/2017 | 8.2 | 24.7 | 15.4 | ...  0.002
+115  2018-04-08T17:27:12.745008  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...                      When I navigate to the Document Office Visit page  0.001
+116  2018-04-08T17:27:12.745008  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...  0.001
+122  2018-04-08T17:27:12.745008  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...                      When I navigate to the Document Office Visit page  0.001
+123  2018-04-08T17:27:12.745008  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...  0.002
+129  2018-04-08T17:27:12.745008  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...                      When I navigate to the Document Office Visit page  0.001
+130  2018-04-08T17:27:12.745008  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...  0.001
+136  2018-04-08T17:27:12.745008  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...                      When I navigate to the Document Office Visit page  0.001
+137  2018-04-08T17:27:12.745008  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...  0.001
+143  2018-04-08T17:27:12.745008  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page      0
+144  2018-04-08T17:27:12.745008  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  0.001
+151  2018-04-08T17:27:12.745008  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...                      When I navigate to the Document Office Visit page  0.001
+152  2018-04-08T17:27:12.745008  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...  0.001
+159  2018-04-08T17:27:12.745008  | Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...                      When I navigate to the Document Office Visit page  0.001
+160  2018-04-08T17:27:12.745008  | Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...  0.001
+166  2018-04-08T17:27:12.745008  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...                      When I navigate to the Document Office Visit page      0
+167  2018-04-08T17:27:12.745008  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...  0.001
+173  2018-04-08T17:27:12.745008  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...                      When I navigate to the Document Office Visit page      0
+174  2018-04-08T17:27:12.745008  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...  0.001
+180  2018-04-08T17:27:12.745008  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page      0
+181  2018-04-08T17:27:12.745008  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  0.001
+187  2018-04-08T17:27:12.745008  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page  0.001
+188  2018-04-08T17:27:12.745008  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  0.001
+194  2018-04-08T17:27:12.745008  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page  0.001
+195  2018-04-08T17:27:12.745008  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  0.002
+458  2018-04-08T17:27:12.745008            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.001
+459  2018-04-08T17:27:12.745008            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.001
+458  2018-04-08T17:31:10.013492            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.008
+459  2018-04-08T17:31:10.013492            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.008
+458  2018-04-08T17:36:00.589264            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.008
+459  2018-04-08T17:36:00.589264            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T17:40:50.180684            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.012
+459  2018-04-08T17:40:50.180684            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.012
+458  2018-04-08T17:45:39.233420            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.009
+459  2018-04-08T17:45:39.233420            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T17:50:27.792862            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.009
+459  2018-04-08T17:50:27.792862            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T17:55:16.546599            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.011
+459  2018-04-08T17:55:16.546599            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.011
+458  2018-04-08T18:00:25.390124            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.008
+459  2018-04-08T18:00:25.390124            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.008
+458  2018-04-08T18:05:12.893610            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.008
+459  2018-04-08T18:05:12.893610            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.008
+458  2018-04-08T18:10:16.050226            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.012
+459  2018-04-08T18:10:16.050226            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.012
+458  2018-04-08T18:15:10.168130            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.01
+459  2018-04-08T18:15:10.168130            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.01
+458  2018-04-08T18:20:02.843590            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.011
+459  2018-04-08T18:20:02.843590            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.011
+458  2018-04-08T18:24:50.282856            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.009
+459  2018-04-08T18:24:50.282856            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T18:29:51.908069            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.008
+459  2018-04-08T18:29:51.908069            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.008
+458  2018-04-08T18:35:03.172707            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.009
+459  2018-04-08T18:35:03.172707            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+
+2018-04-08 18:40:13,499 Flaky Test Cases:
+                                                                 classname                                                                   name  num_failing
+56                              | Al | Minister | K | Acute Appendicitis |                               When I navigate to the list of diagnoses            1
+57                              | Al | Minister | K | Acute Appendicitis |                             | Al | Minister | K | Acute Appendicitis |            1
+68   | Al | Minister | K35 | 123456789012345678901234567890123456789012...                               When I navigate to the list of diagnoses            1
+69   | Al | Minister | K35 | 123456789012345678901234567890123456789012...  | Al | Minister | K35 | 123456789012345678901234567890123456789012...            1
+83                      | Al | Minister | K35.55555 | Acute Appendicitis |                               When I navigate to the list of diagnoses            1
+84                      | Al | Minister | K35.55555 | Acute Appendicitis |                     | Al | Minister | K35.55555 | Acute Appendicitis |            1
+91   | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...                      When I navigate to the Document Office Visit page            1
+92   | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...            1
+98   | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...                      When I navigate to the Document Office Visit page            1
+99   | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...            1
+105  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...                      When I navigate to the Document Office Visit page            1
+106  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...            1
+113  | Brynn | McClain | 05/01/2017 | 10/28/2017 | 8.2 | 24.7 | 15.4 | ...                      When I navigate to the Document Office Visit page            1
+114  | Brynn | McClain | 05/01/2017 | 10/28/2017 | 8.2 | 24.7 | 15.4 | ...  | Brynn | McClain | 05/01/2017 | 10/28/2017 | 8.2 | 24.7 | 15.4 | ...            1
+121  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...                      When I navigate to the Document Office Visit page            1
+122  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...            1
+128  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...                      When I navigate to the Document Office Visit page            1
+129  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...            1
+135  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...                      When I navigate to the Document Office Visit page            1
+136  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...            1
+143  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...                      When I navigate to the Document Office Visit page            1
+144  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...            1
+150  | Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...                      When I navigate to the Document Office Visit page            1
+151  | Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...            1
+157  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...                      When I navigate to the Document Office Visit page            1
+158  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...            1
+164  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page            1
+165  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...            1
+171  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page            1
+172  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...            1
+186  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page            1
+187  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...            1
+207  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page            1
+208  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...            1
+214  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...                      When I navigate to the Document Office Visit page            1
+215  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...            1
+371  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...                      When I navigate to the Document Office Visit page            1
+372  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...            1
+

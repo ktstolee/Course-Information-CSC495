@@ -1,0 +1,129 @@
+2018-04-11 12:40:00,640 Found 461 total test cases
+2018-04-11 12:40:01,617 Build Stats:
+                           id            time
+0  2018-04-11T08:46:59.845931 00:07:11.293511
+0  2018-04-11T08:54:22.731713 00:06:51.467422
+0  2018-04-11T09:01:25.649314 00:06:50.836486
+0  2018-04-11T09:08:28.173082 00:06:35.389281
+0  2018-04-11T09:15:15.088366 00:06:35.087725
+0  2018-04-11T09:22:01.804946 00:06:36.927402
+0  2018-04-11T09:28:50.608004 00:08:30.873440
+0  2018-04-11T09:37:33.712554 00:06:36.594095
+0  2018-04-11T09:44:22.337079 00:06:41.027706
+0  2018-04-11T09:51:15.430848 00:08:02.753376
+0  2018-04-11T09:59:29.858438 00:08:10.332225
+0  2018-04-11T10:07:52.210064 00:08:07.741907
+0  2018-04-11T10:16:11.566420 00:09:00.142192
+0  2018-04-11T10:25:24.071695 00:08:11.234656
+0  2018-04-11T10:33:47.416996 00:08:12.715968
+0  2018-04-11T10:42:11.812761 00:08:07.547591
+0  2018-04-11T10:50:31.308661 00:08:01.147529
+0  2018-04-11T10:58:44.347604 00:08:04.763909
+0  2018-04-11T11:07:00.892787 00:08:02.363761
+0  2018-04-11T11:15:15.525067 00:06:36.494321
+0  2018-04-11T11:22:04.128599 00:07:34.084091
+0  2018-04-11T11:29:50.227109 00:06:39.563159
+0  2018-04-11T11:36:41.591492 00:07:37.463232
+0  2018-04-11T11:44:31.007286 00:07:36.293627
+0  2018-04-11T11:52:18.947613 00:07:50.819554
+0  2018-04-11T12:00:21.581423 00:08:12.070414
+0  2018-04-11T12:08:45.626116 00:06:53.812537
+0  2018-04-11T12:15:51.606242 00:08:17.528019
+0  2018-04-11T12:24:21.091274 00:07:51.693521
+0  2018-04-11T12:32:25.070444 00:07:23.767394
+
+2018-04-11 12:40:01,627 Average Build Time: 0 days 00:07:34.127668
+2018-04-11 12:40:01,628 Build Time Standard Deviation: 0 days 00:00:42.684973
+
+2018-04-11 12:40:01,641 Failing Test Cases:
+                      execution                                                              classname                                                                   name    time
+458  2018-04-11T08:46:59.845931            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.035
+459  2018-04-11T08:46:59.845931            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.035
+458  2018-04-11T08:54:22.731713            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.033
+459  2018-04-11T08:54:22.731713            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.033
+6    2018-04-11T09:01:25.649314                                                 Scenario: Add new user                                                 Scenario: Add new user  20.052
+458  2018-04-11T09:01:25.649314            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.007
+459  2018-04-11T09:01:25.649314            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.008
+348  2018-04-11T09:08:28.173082                                          Scenario: Add my demographics                                          Scenario: Add my demographics   0.023
+444  2018-04-11T09:08:28.173082                                          Scenario: Add my demographics                                And The admin can view new demographics   0.023
+458  2018-04-11T09:08:28.173082            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.001
+459  2018-04-11T09:08:28.173082            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.002
+458  2018-04-11T09:15:15.088366            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.029
+459  2018-04-11T09:15:15.088366            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.029
+458  2018-04-11T09:22:01.804946            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.035
+459  2018-04-11T09:22:01.804946            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.035
+126  2018-04-11T09:28:50.608004  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...  61.039
+366  2018-04-11T09:28:50.608004            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |  61.899
+458  2018-04-11T09:28:50.608004            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.009
+459  2018-04-11T09:28:50.608004            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |    0.01
+458  2018-04-11T09:37:33.712554            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.038
+459  2018-04-11T09:37:33.712554            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.039
+458  2018-04-11T09:44:22.337079            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.034
+459  2018-04-11T09:44:22.337079            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.034
+458  2018-04-11T09:51:15.430848            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.035
+459  2018-04-11T09:51:15.430848            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.035
+458  2018-04-11T09:59:29.858438            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.035
+459  2018-04-11T09:59:29.858438            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.035
+458  2018-04-11T10:07:52.210064            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.043
+459  2018-04-11T10:07:52.210064            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.044
+140  2018-04-11T10:16:11.566420  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  61.193
+458  2018-04-11T10:16:11.566420            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.012
+459  2018-04-11T10:16:11.566420            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.012
+458  2018-04-11T10:25:24.071695            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.036
+459  2018-04-11T10:25:24.071695            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.036
+458  2018-04-11T10:33:47.416996            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.035
+459  2018-04-11T10:33:47.416996            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.035
+458  2018-04-11T10:42:11.812761            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.035
+459  2018-04-11T10:42:11.812761            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.035
+458  2018-04-11T10:50:31.308661            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.033
+459  2018-04-11T10:50:31.308661            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.033
+458  2018-04-11T10:58:44.347604            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.033
+459  2018-04-11T10:58:44.347604            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.034
+458  2018-04-11T11:07:00.892787            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...    0.04
+459  2018-04-11T11:07:00.892787            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.041
+458  2018-04-11T11:15:15.525067            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.058
+459  2018-04-11T11:15:15.525067            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.059
+243  2018-04-11T11:22:04.128599  | Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...  | Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...  60.111
+458  2018-04-11T11:22:04.128599            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.006
+459  2018-04-11T11:22:04.128599            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.006
+458  2018-04-11T11:29:50.227109            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.032
+459  2018-04-11T11:29:50.227109            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.032
+314  2018-04-11T11:36:41.591492  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 12345 | 42.9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 12345 | 42.9 | 95 | 65...  60.997
+458  2018-04-11T11:36:41.591492            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.025
+459  2018-04-11T11:36:41.591492            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.025
+458  2018-04-11T11:44:31.007286            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.031
+459  2018-04-11T11:44:31.007286            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.031
+348  2018-04-11T11:52:18.947613                                          Scenario: Add my demographics                                          Scenario: Add my demographics  20.044
+458  2018-04-11T11:52:18.947613            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.001
+459  2018-04-11T11:52:18.947613            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.001
+458  2018-04-11T12:00:21.581423            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.041
+459  2018-04-11T12:00:21.581423            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.042
+458  2018-04-11T12:08:45.626116            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.033
+459  2018-04-11T12:08:45.626116            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.033
+68   2018-04-11T12:15:51.606242                     | Al | Minister | K35.55555 | Acute Appendicitis |                     | Al | Minister | K35.55555 | Acute Appendicitis |  20.021
+458  2018-04-11T12:15:51.606242            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...    0.02
+459  2018-04-11T12:15:51.606242            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |    0.02
+458  2018-04-11T12:24:21.091274            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.037
+459  2018-04-11T12:24:21.091274            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.038
+290  2018-04-11T12:32:25.070444  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  When I fill in information on the office visit for patients of age...   0.036
+291  2018-04-11T12:32:25.070444  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...   0.036
+297  2018-04-11T12:32:25.070444  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...  When I fill in information on the office visit for patients of age...   0.001
+298  2018-04-11T12:32:25.070444  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...   0.002
+458  2018-04-11T12:32:25.070444            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.007
+459  2018-04-11T12:32:25.070444            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.007
+
+2018-04-11 12:40:01,646 Flaky Test Cases:
+                                                                 classname                                                                   name  num_failing
+0                                            Scenario: Add my demographics                                And The admin can view new demographics            1
+4                                            Scenario: Add my demographics                                          Scenario: Add my demographics            2
+21                                                  Scenario: Add new user                                                 Scenario: Add new user            1
+84                      | Al | Minister | K35.55555 | Acute Appendicitis |                     | Al | Minister | K35.55555 | Acute Appendicitis |            1
+136  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...            1
+187  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...            1
+223  | Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...  | Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...            1
+237  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 12345 | 42.9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 12345 | 42.9 | 95 | 65...            1
+291  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  When I fill in information on the office visit for patients of age...            1
+294  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...            1
+298  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...  When I fill in information on the office visit for patients of age...            1
+301  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...            1
+326            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |            1

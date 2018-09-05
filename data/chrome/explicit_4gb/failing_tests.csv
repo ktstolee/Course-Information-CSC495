@@ -1,0 +1,13 @@
+execution,classname,name,time
+2018-04-10T00:12:01.563209,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",60.915
+2018-04-10T00:25:23.777497,"| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...","| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...",20.022
+2018-04-10T00:25:23.777497,"| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...","Then I see the list of my diagnoses",0.001
+2018-04-10T00:25:23.777497,"| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...","| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...",0.001
+2018-04-10T01:21:24.158362,"| lockoutUser | 111111 | 123456 |","| lockoutUser | 111111 | 123456 |",60.99
+2018-04-10T01:34:46.747801,"| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...","| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...",20.016
+2018-04-10T01:34:46.747801,"| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...","Then I see the list of my diagnoses",0
+2018-04-10T01:34:46.747801,"| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...","| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...",0.001
+2018-04-10T02:40:24.857280,"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","When I fill in information on the office visit for people 12 and o...",0.008
+2018-04-10T02:40:24.857280,"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...",0.009
+2018-04-10T02:40:24.857280,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...","When I fill in information on the office visit for people 12 and o...",0.002
+2018-04-10T02:40:24.857280,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...",0.002

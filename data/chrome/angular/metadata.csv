@@ -1,0 +1,2 @@
+processor_type,processor_cores,processor_clockrate_ghz,memory_gb,os
+AMD,2,1,4,Linux

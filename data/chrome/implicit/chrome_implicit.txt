@@ -1,0 +1,275 @@
+2018-04-02 09:45:45,383 Found 1 total reports
+2018-04-02 09:45:45,477 Found 461 total test cases
+2018-04-02 09:45:54,622 Build Stats:
+                           id            time
+0  2018-04-01T14:57:12.732917 00:37:34.313987
+0  2018-04-01T15:36:46.804597 00:36:59.541967
+0  2018-04-01T16:15:45.544617 01:09:03.343478
+0  2018-04-01T17:26:45.453338 00:34:54.176628
+0  2018-04-01T18:03:56.412122 00:34:50.349045
+0  2018-04-01T18:40:58.009819 00:34:07.937476
+0  2018-04-01T19:16:56.239272 00:34:17.898488
+0  2018-04-01T19:53:04.357823 00:34:05.859452
+0  2018-04-01T20:28:58.294469 00:34:24.036899
+0  2018-04-01T21:05:12.877665 00:34:11.768831
+0  2018-04-01T21:41:18.318991 00:34:21.322421
+0  2018-04-01T22:17:28.222261 00:34:34.869951
+0  2018-04-01T22:53:53.218449 00:34:27.845959
+0  2018-04-01T23:30:11.381743 00:33:57.411473
+0  2018-04-02T00:06:01.513833 00:36:08.543970
+0  2018-04-02T00:44:33.623147 00:33:38.541696
+0  2018-04-02T01:20:26.726653 00:33:45.303892
+0  2018-04-02T01:56:03.688102 00:34:02.000021
+0  2018-04-02T02:32:03.497678 00:33:53.246341
+0  2018-04-02T03:08:02.723356 00:35:02.190667
+0  2018-04-02T03:44:55.832422 00:33:40.089511
+0  2018-04-02T04:20:24.039286 00:34:31.124193
+0  2018-04-02T04:56:45.365567 00:34:03.634199
+0  2018-04-02T05:32:38.633684 00:33:54.086342
+0  2018-04-02T06:08:24.613430 00:34:25.678243
+0  2018-04-02T06:44:42.701622 00:34:09.813094
+0  2018-04-02T07:20:52.982279 00:34:44.603761
+0  2018-04-02T07:57:28.299998 00:34:12.118327
+0  2018-04-02T08:33:34.822752 00:34:17.868647
+0  2018-04-02T09:09:44.075944 00:34:11.552734
+
+2018-04-02 09:45:54,668 Average Build Time: 0 days 00:35:41.035723
+2018-04-02 09:45:54,701 Build Time Standard Deviation: 0 days 00:06:21.959792
+
+2018-04-02 09:45:54,839 Failing Test Cases:
+                      execution                                                              classname                                                                   name    time
+170  2018-04-01T14:57:12.732917  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...  20.153
+219  2018-04-01T14:57:12.732917  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  20.027
+429  2018-04-01T14:57:12.732917  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...   2.103
+459  2018-04-01T14:57:12.732917            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.004
+460  2018-04-01T14:57:12.732917            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.007
+191  2018-04-01T15:36:46.804597  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  20.086
+348  2018-04-01T15:36:46.804597                                          Scenario: Add my demographics                                          Scenario: Add my demographics   0.024
+441  2018-04-01T15:36:46.804597                                          Scenario: Add my demographics             When I navigate to the Personnel Edit My Demographics page   0.008
+459  2018-04-01T15:36:46.804597            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.004
+460  2018-04-01T15:36:46.804597            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.007
+227  2018-04-01T16:15:45.544617  | Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...  | Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...  20.088
+258  2018-04-01T16:15:45.544617  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | -42.9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | -42.9 | 95 | 65...  20.031
+332  2018-04-01T16:15:45.544617  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...  When I fill in information on the office visit for patients of age...   0.004
+333  2018-04-01T16:15:45.544617  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...   0.008
+338  2018-04-01T16:15:45.544617                                     Scenario: Document an Office Visit                         When I fill in information on the office visit   0.006
+339  2018-04-01T16:15:45.544617                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit   0.011
+351  2018-04-01T16:15:45.544617                                                 | Jim | Bean | 98765 |  When she selects the patient with first name: Jim and last name: Bean   0.003
+352  2018-04-01T16:15:45.544617                                                 | Jim | Bean | 98765 |                                                 | Jim | Bean | 98765 |   0.014
+358  2018-04-01T16:15:45.544617                                           | Jim | Bean | abc | 12345 |  When she selects the patient with first name: Jim and last name: Bean   0.006
+359  2018-04-01T16:15:45.544617                                           | Jim | Bean | abc | 12345 |                                           | Jim | Bean | abc | 12345 |   0.006
+368  2018-04-01T16:15:45.544617            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |  When she selects the patient with first name: Jim and last name: Bean   0.003
+370  2018-04-01T16:15:45.544617            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |   0.006
+427  2018-04-01T16:15:45.544617                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully       0
+428  2018-04-01T16:15:45.544617                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |       0
+446  2018-04-01T16:15:45.544617  | svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...  When I start documenting an office visit for the patient with name...   0.004
+447  2018-04-01T16:15:45.544617  | svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...  | svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...   0.007
+454  2018-04-01T16:15:45.544617     | jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |  Then I see a prescription for Quetiane Fumarate with a dosage of 1...   0.003
+455  2018-04-01T16:15:45.544617     | jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |     | jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |   0.007
+459  2018-04-01T16:15:45.544617            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.003
+460  2018-04-01T16:15:45.544617            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.006
+68   2018-04-01T17:26:45.453338                     | Al | Minister | K35.55555 | Acute Appendicitis |                     | Al | Minister | K35.55555 | Acute Appendicitis |    20.1
+88   2018-04-01T17:26:45.453338  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...  20.041
+140  2018-04-01T17:26:45.453338  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  20.038
+239  2018-04-01T17:26:45.453338  | Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...  When I fill in information on the office visit for patients of age...   0.004
+240  2018-04-01T17:26:45.453338  | Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...  | Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...   0.006
+459  2018-04-01T17:26:45.453338            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.011
+460  2018-04-01T17:26:45.453338            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.015
+293  2018-04-01T18:03:56.412122  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...  20.074
+348  2018-04-01T18:03:56.412122                                          Scenario: Add my demographics                                          Scenario: Add my demographics   0.023
+434  2018-04-01T18:03:56.412122  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...  20.017
+444  2018-04-01T18:03:56.412122                                          Scenario: Add my demographics                                And The admin can view new demographics   0.017
+459  2018-04-01T18:03:56.412122            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.004
+460  2018-04-01T18:03:56.412122            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.007
+78   2018-04-01T18:40:58.009819  | Al | Minister | K35 | 123456789012345678901234567890123456789012...                                        Then The diagnosis is not added   0.037
+79   2018-04-01T18:40:58.009819  | Al | Minister | K35 | 123456789012345678901234567890123456789012...  | Al | Minister | K35 | 123456789012345678901234567890123456789012...    0.04
+356  2018-04-01T18:40:58.009819                                           | Jim | Bean | abc | 12345 |                                           | Jim | Bean | abc | 12345 |  20.034
+459  2018-04-01T18:40:58.009819            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.004
+460  2018-04-01T18:40:58.009819            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.008
+348  2018-04-01T19:16:56.239272                                          Scenario: Add my demographics                                          Scenario: Add my demographics   0.085
+444  2018-04-01T19:16:56.239272                                          Scenario: Add my demographics                                And The admin can view new demographics   0.085
+459  2018-04-01T19:16:56.239272            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.004
+460  2018-04-01T19:16:56.239272            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.008
+13   2018-04-01T19:53:04.357823                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested  20.125
+356  2018-04-01T19:53:04.357823                                           | Jim | Bean | abc | 12345 |                                           | Jim | Bean | abc | 12345 |  20.016
+459  2018-04-01T19:53:04.357823            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.005
+460  2018-04-01T19:53:04.357823            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.009
+133  2018-04-01T20:28:58.294469  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...  20.082
+348  2018-04-01T20:28:58.294469                                          Scenario: Add my demographics                                          Scenario: Add my demographics   0.013
+444  2018-04-01T20:28:58.294469                                          Scenario: Add my demographics                                And The admin can view new demographics   0.007
+459  2018-04-01T20:28:58.294469            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.004
+460  2018-04-01T20:28:58.294469            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.008
+258  2018-04-01T21:05:12.877665  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | -42.9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | -42.9 | 95 | 65...    2.16
+348  2018-04-01T21:05:12.877665                                          Scenario: Add my demographics                                          Scenario: Add my demographics   0.015
+441  2018-04-01T21:05:12.877665                                          Scenario: Add my demographics             When I navigate to the Personnel Edit My Demographics page   0.009
+459  2018-04-01T21:05:12.877665            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.004
+460  2018-04-01T21:05:12.877665            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.007
+48   2018-04-01T21:41:18.318991                           | Al | Minister | K35 | Acute Appendicitis |                                               Then The code is deleted   0.059
+49   2018-04-01T21:41:18.318991                           | Al | Minister | K35 | Acute Appendicitis |                           | Al | Minister | K35 | Acute Appendicitis |    0.07
+177  2018-04-01T21:41:18.318991  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  20.031
+272  2018-04-01T21:41:18.318991  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...  20.036
+307  2018-04-01T21:41:18.318991  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.91 | 42.9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.91 | 42.9 | 95 | 65...   0.069
+339  2018-04-01T21:41:18.318991                                     Scenario: Document an Office Visit                       Then The office visit is documented successfully   0.007
+340  2018-04-01T21:41:18.318991                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit   0.012
+459  2018-04-01T21:41:18.318991            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.006
+460  2018-04-01T21:41:18.318991            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.019
+68   2018-04-01T22:17:28.222261                     | Al | Minister | K35.55555 | Acute Appendicitis |                     | Al | Minister | K35.55555 | Acute Appendicitis |   3.041
+148  2018-04-01T22:17:28.222261  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...  20.024
+339  2018-04-01T22:17:28.222261                                     Scenario: Document an Office Visit                       Then The office visit is documented successfully       0
+340  2018-04-01T22:17:28.222261                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit   0.009
+459  2018-04-01T22:17:28.222261            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.005
+460  2018-04-01T22:17:28.222261            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.015
+348  2018-04-01T22:53:53.218449                                          Scenario: Add my demographics                                          Scenario: Add my demographics  20.018
+429  2018-04-01T22:53:53.218449  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  20.113
+459  2018-04-01T22:53:53.218449            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.004
+460  2018-04-01T22:53:53.218449            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.008
+258  2018-04-01T23:30:11.381743  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | -42.9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | -42.9 | 95 | 65...  20.096
+459  2018-04-01T23:30:11.381743            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.004
+460  2018-04-01T23:30:11.381743            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.006
+20   2018-04-02T00:06:01.513833                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request  20.195
+459  2018-04-02T00:06:01.513833            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.023
+460  2018-04-02T00:06:01.513833            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.034
+54   2018-04-02T00:44:33.623147                            | Al | Minister | K3 | Acute Appendicitis |                                        Then The diagnosis is not added   0.049
+55   2018-04-02T00:44:33.623147                            | Al | Minister | K3 | Acute Appendicitis |                            | Al | Minister | K3 | Acute Appendicitis |    0.05
+140  2018-04-02T00:44:33.623147  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...   3.518
+348  2018-04-02T00:44:33.623147                                          Scenario: Add my demographics                                          Scenario: Add my demographics   0.012
+441  2018-04-02T00:44:33.623147                                          Scenario: Add my demographics             When I navigate to the Personnel Edit My Demographics page   0.007
+459  2018-04-02T00:44:33.623147            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.003
+460  2018-04-02T00:44:33.623147            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.009
+348  2018-04-02T01:20:26.726653                                          Scenario: Add my demographics                                          Scenario: Add my demographics   0.047
+441  2018-04-02T01:20:26.726653                                          Scenario: Add my demographics             When I navigate to the Personnel Edit My Demographics page    0.04
+459  2018-04-02T01:20:26.726653            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.028
+460  2018-04-02T01:20:26.726653            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.032
+78   2018-04-02T01:56:03.688102  | Al | Minister | K35 | 123456789012345678901234567890123456789012...                                        Then The diagnosis is not added   0.032
+79   2018-04-02T01:56:03.688102  | Al | Minister | K35 | 123456789012345678901234567890123456789012...  | Al | Minister | K35 | 123456789012345678901234567890123456789012...   0.032
+93   2018-04-02T01:56:03.688102  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...                       Then The office visit is documented successfully    0.01
+94   2018-04-02T01:56:03.688102  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...    0.01
+126  2018-04-02T01:56:03.688102  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...  20.031
+459  2018-04-02T01:56:03.688102            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.004
+460  2018-04-02T01:56:03.688102            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.012
+80   2018-04-02T02:32:03.497678  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...  20.071
+314  2018-04-02T02:32:03.497678  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 12345 | 42.9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 12345 | 42.9 | 95 | 65...  20.015
+459  2018-04-02T02:32:03.497678            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.004
+460  2018-04-02T02:32:03.497678            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.007
+459  2018-04-02T03:08:02.723356            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.074
+460  2018-04-02T03:08:02.723356            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.075
+348  2018-04-02T03:44:55.832422                                          Scenario: Add my demographics                                          Scenario: Add my demographics   0.016
+415  2018-04-02T03:44:55.832422                                              | fakeName | 111111 | 6 |                                              | fakeName | 111111 | 6 |  20.067
+429  2018-04-02T03:44:55.832422  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  20.022
+444  2018-04-02T03:44:55.832422                                          Scenario: Add my demographics                                And The admin can view new demographics    0.01
+459  2018-04-02T03:44:55.832422            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.013
+460  2018-04-02T03:44:55.832422            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.017
+101  2018-04-02T04:20:24.039286  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...                       Then The office visit is documented successfully   0.076
+102  2018-04-02T04:20:24.039286  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...    0.08
+232  2018-04-02T04:20:24.039286  | Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...                       Then The office visit is documented successfully   0.005
+233  2018-04-02T04:20:24.039286  | Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...  | Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...   0.012
+459  2018-04-02T04:20:24.039286            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system    0.01
+460  2018-04-02T04:20:24.039286            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.014
+459  2018-04-02T04:56:45.365567            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.163
+460  2018-04-02T04:56:45.365567            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.163
+85   2018-04-02T05:32:38.633684  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...                       Then The office visit is documented successfully   0.047
+86   2018-04-02T05:32:38.633684  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...   0.047
+348  2018-04-02T05:32:38.633684                                          Scenario: Add my demographics                                          Scenario: Add my demographics   0.012
+405  2018-04-02T05:32:38.633684  | lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...  | lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...  20.021
+444  2018-04-02T05:32:38.633684                                          Scenario: Add my demographics                                And The admin can view new demographics   0.007
+459  2018-04-02T05:32:38.633684            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.005
+460  2018-04-02T05:32:38.633684            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.027
+348  2018-04-02T06:08:24.613430                                          Scenario: Add my demographics                                          Scenario: Add my demographics   0.079
+444  2018-04-02T06:08:24.613430                                          Scenario: Add my demographics                                And The admin can view new demographics   0.076
+459  2018-04-02T06:08:24.613430            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.005
+460  2018-04-02T06:08:24.613430            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.009
+212  2018-04-02T06:44:42.701622  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  20.065
+348  2018-04-02T06:44:42.701622                                          Scenario: Add my demographics                                          Scenario: Add my demographics   0.012
+405  2018-04-02T06:44:42.701622  | lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...  | lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...  20.011
+444  2018-04-02T06:44:42.701622                                          Scenario: Add my demographics                                And The admin can view new demographics   0.007
+459  2018-04-02T06:44:42.701622            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.019
+460  2018-04-02T06:44:42.701622            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.029
+46   2018-04-02T07:20:52.982279                           | Al | Minister | K35 | Acute Appendicitis |                                      And The diagnosis info is correct   0.036
+47   2018-04-02T07:20:52.982279                           | Al | Minister | K35 | Acute Appendicitis |                           | Al | Minister | K35 | Acute Appendicitis |   0.036
+66   2018-04-02T07:20:52.982279                             | Al | Minister | K | Acute Appendicitis |                                        Then The diagnosis is not added   0.005
+67   2018-04-02T07:20:52.982279                             | Al | Minister | K | Acute Appendicitis |                             | Al | Minister | K | Acute Appendicitis |   0.005
+335  2018-04-02T07:20:52.982279                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  20.049
+348  2018-04-02T07:20:52.982279                                          Scenario: Add my demographics                                          Scenario: Add my demographics    0.01
+434  2018-04-02T07:20:52.982279  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...  20.047
+444  2018-04-02T07:20:52.982279                                          Scenario: Add my demographics                                And The admin can view new demographics   0.006
+459  2018-04-02T07:20:52.982279            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.006
+460  2018-04-02T07:20:52.982279            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.011
+153  2018-04-02T07:57:28.299998  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...                       Then The office visit is documented successfully   0.067
+154  2018-04-02T07:57:28.299998  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...   0.068
+356  2018-04-02T07:57:28.299998                                           | Jim | Bean | abc | 12345 |                                           | Jim | Bean | abc | 12345 |  20.018
+459  2018-04-02T07:57:28.299998            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.005
+460  2018-04-02T07:57:28.299998            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.008
+68   2018-04-02T08:33:34.822752                     | Al | Minister | K35.55555 | Acute Appendicitis |                     | Al | Minister | K35.55555 | Acute Appendicitis |  20.074
+112  2018-04-02T08:33:34.822752  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...  20.027
+459  2018-04-02T08:33:34.822752            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.005
+460  2018-04-02T08:33:34.822752            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.009
+307  2018-04-02T09:09:44.075944  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.91 | 42.9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.91 | 42.9 | 95 | 65...  20.079
+339  2018-04-02T09:09:44.075944                                     Scenario: Document an Office Visit                       Then The office visit is documented successfully   0.007
+340  2018-04-02T09:09:44.075944                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit   0.013
+459  2018-04-02T09:09:44.075944            | admin | 1234-5678-90 | Test Product | Strong antiseptic |         Then the drug Test Product is successfully added to the system   0.005
+460  2018-04-02T09:09:44.075944            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.009
+
+2018-04-02 09:45:54,893 Flaky Test Cases:
+                                                                 classname                                                                   name  num_failing
+0                                            Scenario: Add my demographics                                And The admin can view new demographics            8
+4                                            Scenario: Add my demographics                                          Scenario: Add my demographics           13
+12                                           Scenario: Add my demographics             When I navigate to the Personnel Edit My Demographics page            4
+30                                   Scenario: Approve appointment request                                  Scenario: Approve appointment request            1
+34                                      Scenario: Document an Office Visit                                     Scenario: Document an Office Visit            5
+35                                      Scenario: Document an Office Visit                       Then The office visit is documented successfully            3
+36                                      Scenario: Document an Office Visit                         When I fill in information on the office visit            1
+41                                   Scenario: Valid appointment requested                                  Scenario: Valid appointment requested            1
+53                              | Al | Minister | K | Acute Appendicitis |                                        Then The diagnosis is not added            1
+57                              | Al | Minister | K | Acute Appendicitis |                             | Al | Minister | K | Acute Appendicitis |            1
+59                             | Al | Minister | K3 | Acute Appendicitis |                                        Then The diagnosis is not added            1
+63                             | Al | Minister | K3 | Acute Appendicitis |                            | Al | Minister | K3 | Acute Appendicitis |            1
+65   | Al | Minister | K35 | 123456789012345678901234567890123456789012...                                        Then The diagnosis is not added            2
+69   | Al | Minister | K35 | 123456789012345678901234567890123456789012...  | Al | Minister | K35 | 123456789012345678901234567890123456789012...            2
+70                            | Al | Minister | K35 | Acute Appendicitis |                                      And The diagnosis info is correct            1
+72                            | Al | Minister | K35 | Acute Appendicitis |                                               Then The code is deleted            1
+78                            | Al | Minister | K35 | Acute Appendicitis |                           | Al | Minister | K35 | Acute Appendicitis |            2
+84                      | Al | Minister | K35.55555 | Acute Appendicitis |                     | Al | Minister | K35.55555 | Acute Appendicitis |            3
+88   | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...                       Then The office visit is documented successfully            1
+92   | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...            2
+99   | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...            1
+106  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...            1
+118  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...                       Then The office visit is documented successfully            1
+122  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...            1
+136  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...            1
+140  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...                       Then The office visit is documented successfully            1
+144  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...            2
+172  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...            1
+187  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...            2
+194  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...            1
+208  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...            1
+215  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...            1
+237  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 12345 | 42.9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 12345 | 42.9 | 95 | 65...            1
+244  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | -42.9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | -42.9 | 95 | 65...            3
+255  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...  When I fill in information on the office visit for patients of age...            1
+258  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...            1
+272  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...            1
+287  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...            1
+301  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...            1
+315  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.91 | 42.9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.91 | 42.9 | 95 | 65...            2
+325            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |  When she selects the patient with first name: Jim and last name: Bean            1
+326            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |            1
+332                                                 | Jim | Bean | 98765 |  When she selects the patient with first name: Jim and last name: Bean            1
+333                                                 | Jim | Bean | 98765 |                                                 | Jim | Bean | 98765 |            1
+341                                           | Jim | Bean | abc | 12345 |  When she selects the patient with first name: Jim and last name: Bean            1
+342                                           | Jim | Bean | abc | 12345 |                                           | Jim | Bean | abc | 12345 |            4
+347  | Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...  When I fill in information on the office visit for patients of age...            1
+350  | Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...  | Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...            1
+368  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...                       Then The office visit is documented successfully            1
+372  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...            2
+376  | Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...                       Then The office visit is documented successfully            1
+380  | Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...  | Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...            2
+390                                              | fakeName | 111111 | 6 |                                              | fakeName | 111111 | 6 |            1
+392     | jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |  Then I see a prescription for Quetiane Fumarate with a dosage of 1...            1
+394     | jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |     | jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |            1
+422  | lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...  | lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...            2
+424                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully            1
+427                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |            1
+432  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...            3
+437  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...            2
+443  | svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...  When I start documenting an office visit for the patient with name...            1
+444  | svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...  | svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...            1

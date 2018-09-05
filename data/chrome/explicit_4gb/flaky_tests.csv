@@ -1,0 +1,10 @@
+classname,name,num_failing
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...","When I fill in information on the office visit for people 12 and o...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",1
+"| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...","| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...",2
+"| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...","Then I see the list of my diagnoses",2
+"| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...","| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...",2
+"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","When I fill in information on the office visit for people 12 and o...",1
+"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...",1
+"| lockoutUser | 111111 | 123456 |","| lockoutUser | 111111 | 123456 |",1

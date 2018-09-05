@@ -1,0 +1,117 @@
+% CSC 712 Project Proposal
+% Eric Horton (ewhorton) and Kai Presler-Marshall (kpresle)
+
+
+% Set document class
+\documentclass[sigconf]{acmart-sansCopyright}
+
+
+% Packages
+\usepackage{booktabs} % For formal tables
+\usepackage{csquotes}
+\usepackage{lipsum}
+\usepackage{minted}
+
+\usepackage{listings} %For code in appendix
+\lstset
+{ %Formatting for code in appendix
+    language=Java,
+    basicstyle=\footnotesize,
+    numbers=left,
+    xleftmargin=5.0ex,
+    stepnumber=1,
+    showstringspaces=false,
+    tabsize=1,
+    breaklines=true,
+    breakatwhitespace=false,
+}
+
+
+% Set title
+\title{Wait Wait. No, Tell Me.\\Analyzing Selenium Configuration Effect on Test Flakiness}
+\keywords{Software Testing, Selenium, GUI Tests, Web Tests, Flaky Tests, Cucumber, Gherkin, BDD}
+
+
+% Authors
+\author{Kai Presler-Marshall}
+\affiliation{
+    \institution{North Carolina State University}
+    \city{Raleigh}
+    \state{NC}
+    \postcode{27695}
+}
+\email{kpresle@ncsu.edu}
+
+\author{Eric Horton}
+\affiliation{
+    \institution{North Carolina State University}
+    \city{Raleigh}
+    \state{NC}
+    \postcode{27695}
+}
+\email{ewhorton@ncsu.edu}
+
+\author{Sarah Heckman}
+\affiliation{
+    \institution{North Carolina State University}
+    \city{Raleigh}
+    \state{NC}
+    \postcode{27695}
+}
+\email{sarah_heckman@ncsu.edu}
+
+\author{Kathryn Stolee}
+\affiliation{
+    \institution{North Carolina State University}
+    \city{Raleigh}
+    \state{NC}
+    \postcode{27695}
+}
+\email{ktstolee@ncsu.edu}
+
+
+% Custom Macros
+\newcommand{\cn}{{\color{blue}[[ Citation Needed ]]}}
+\newcommand{\todo}[1]{{\color{red}\bfseries [[#1]]}}
+\newcommand\hilightbox[1]{
+    \vspace{0.2cm}
+    \noindent
+    \fcolorbox{gray!20}{gray!20}{
+        \parbox{0.92\columnwidth}
+        {#1}
+        \hspace*{0.5ex}
+    }
+    \vspace{0.2cm}
+}
+\def\itrust{iTrust2}
+
+
+% Begin
+\begin{document}
+
+    % TODO Repository and explanation (1 points): Explain the structure of your repository,
+    % including a link to the repo. This should have information on where to find your
+    % code and experimental artifacts. The repository should be kept up-to-date and be
+    % well structured.
+
+    % TODO Scope, clarity, readability (10 points): The scope of work completed needs to be
+    % sufficient for a class project. The report needs to clearly communicate your ideas
+    % and work.
+
+    \input{sections/abstract.tex}
+
+    \maketitle
+
+    \input{sections/introduction.tex}
+    \input{sections/motivation-and-rqs.tex}
+    \input{sections/related-work.tex}
+    \input{sections/background.tex}
+    \input{sections/methodology.tex}
+    \input{sections/results.tex}
+    \input{sections/discussion.tex}
+    \input{sections/conclusion.tex}
+
+    \bibliographystyle{ACM-Reference-Format}
+    \bibliography{bibliography.bib}
+
+\end{document}

@@ -1,0 +1,70 @@
+\section{Methodology} {
+
+    % TODO GQM (3 points): Include the GQM template(s) for your project. Also include any specific
+    % research question you address. Provide the reader with the background necessary to
+    % understand your work.
+
+    % TODO Evaluation (3 points): Describe your evaluation. Be sure to include information on
+    % the metrics you used, how to compute the metrics, and how you set up your experiments.
+
+    To address RQ1 and RQ2, we modified the current \itrust{} codebase and introduced a common
+    superclass for all test suites. This superclass provides a WebDriver factory method and
+    a method for performing waits. We then branched the codebase, implementing the WebDriver factory
+    and waiting method for every valid combination in the Cartesian product of driver and waits
+    under consideration.
+
+    To address RQ3 and RQ4, we procured two computers to perform tests on. The first is an Acer
+    netbook with a 1GHz dual-core AMD C60 CPU with 4GB DDR3 RAM provisioned with Ubuntu 17.10 
+    x64 (known hereafter as ``NB-Linux'').
+    It was deliberately selected for its poor performance as a worst-case scenario for hardware.
+    The second system is an HP Z420 workstation system with a 3.6GHz quad-core Intel Xeon
+    E5-1620 provisioned with Ubuntu 17.10 x64 (known hereafter as ``HP-Linux'') and Windows 10
+    x64 (known hereafter as ``HP-Windows'').  It was selected as a best-case scenario for hardware
+    and to evaluate the impact of operating system when hardware is controlled for.
+
+    Configurations were evaluated by running the Selenium test suite a total of 30 times, each
+    time resetting the database to a consistent starting state with some sample data. A large number of builds
+    per single evaluation increases the number of flaky test cases that we are likely to see,
+    as any single build is only moderately likely to see a flaky test fail. This also more
+    closely replicates the load scenario on our continuous integration infrastructure, which
+    sees heavy use by multiple groups of students.
+
+    After each build, the execution time and list of failing test cases was recorded. At the end
+    of each 30 build evaluation, flaky tests were determined as tests which had seen at least one
+    failure and at least one success.  A test which failed all thirty times was recurded as failing
+    but not as flaky.  Examples are seen in Figure ~\ref{fig:flakiness}.
+    
+    \begin{figure}
+        \includegraphics[width=\linewidth]{figures/flakiness.pdf}
+        \caption{
+            Four representative types of tests that were seen.  The first passes every run so is not considered flaky.  
+            The second, by failing two out of thirty times is flaky, as is the third which fails 29 of 30 times.  The fourth,
+            which failed every single time in one execution was not ``flaky'' because it never passed during that execution.
+        }
+        \label{fig:flakiness}
+    \end{figure}    
+
+    We then proceeded to run evaluations for each configuration on our procured systems, using
+    performance results on NB-Linux to inform our selection of run configurations on the HP
+    workstation. This was done to prune our search space under the rationale that any solution
+    sufficient for our use case must at least perform well on a potential student's personal hardware.
+
+    Evaluations on HP-Linux were additionally tested with 2, 4, 8, and 16GB RAM. Evaluations on
+    HP-Windows were run only at 8GB RAM as a comparison against the HP-Linux 8GB benchmark.
+
+    Our configuration options are summarized in Figure ~\ref{fig:config-options}.  We did not perform
+    a full five-way Cartesian product, as some options are invalid (for instance, HtmlUnit with Angular waits), others
+    were physically impossible (the NB-Linux system does not have user-upgradeable memory),
+    and others immediately demonstrated themselves to be unsuitable. Rows A and B correspond to Selenium
+    configuration and will guide section 6.1, while C and D are hardware configuration and will guide section 6.2, and 
+    E will guide section 6.3.
+
+    \begin{figure}
+        \includegraphics[width=\linewidth]{figures/config_options.png}
+        \caption{
+            The various factors that were configured and values that were tried across experiments.
+        }
+        \label{fig:config-options}
+    \end{figure}
+
+}

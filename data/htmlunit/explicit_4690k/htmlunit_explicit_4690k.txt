@@ -1,0 +1,673 @@
+2018-04-04 16:36:41,541 Build Stats:
+                           id            time
+0  2018-04-04T08_02_44.299638 00:04:56.122480
+0  2018-04-04T08_08_04.714803 00:06:22.686713
+0  2018-04-04T08_14_36.988512 00:04:53.733814
+0  2018-04-04T08_19_40.369488 00:06:25.262894
+0  2018-04-04T08_26_15.193777 00:04:52.393678
+0  2018-04-04T08_31_17.112897 00:04:46.561581
+0  2018-04-04T08_36_13.330076 00:04:16.334628
+0  2018-04-04T08_40_39.402923 00:04:58.391599
+0  2018-04-04T08_45_47.299167 00:04:45.449590
+0  2018-04-04T08_50_42.252647 00:04:56.180455
+0  2018-04-04T08_55_47.886771 00:05:10.352380
+0  2018-04-04T09_01_07.710355 00:04:55.722093
+0  2018-04-04T09_06_13.017479 00:05:05.146661
+0  2018-04-04T09_11_27.525557 00:04:56.529627
+0  2018-04-04T09_16_33.542656 00:04:44.253123
+0  2018-04-04T09_21_27.249077 00:04:49.234663
+0  2018-04-04T09_26_25.916525 00:06:14.656058
+0  2018-04-04T09_32_50.291755 00:05:04.484124
+0  2018-04-04T09_38_04.200158 00:04:50.877791
+0  2018-04-04T09_43_04.396899 00:04:47.817873
+0  2018-04-04T09_48_01.805613 00:04:48.659398
+0  2018-04-04T09_53_00.024316 00:04:47.381539
+0  2018-04-04T09_57_56.947398 00:04:46.289366
+0  2018-04-04T10_02_52.661675 00:04:51.142510
+0  2018-04-04T10_07_53.145685 00:04:46.621507
+0  2018-04-04T10_12_49.405784 00:04:45.562459
+0  2018-04-04T10_17_44.600087 00:04:45.639636
+0  2018-04-04T10_22_39.845206 00:04:48.967819
+0  2018-04-04T10_27_38.606593 00:04:40.445624
+0  2018-04-04T10_32_28.481016 00:04:46.359500
+0  2018-04-04T10_37_24.229247 00:04:45.436597
+0  2018-04-04T10_42_18.858467 00:04:40.705981
+0  2018-04-04T10_47_09.088159 00:04:57.260372
+0  2018-04-04T10_52_15.788477 00:05:04.061112
+0  2018-04-04T10_57_29.045822 00:04:55.402209
+0  2018-04-04T11_02_34.051580 00:06:29.030286
+0  2018-04-04T11_09_12.583304 00:04:54.412045
+0  2018-04-04T11_14_16.348721 00:05:02.986252
+0  2018-04-04T11_19_28.910033 00:04:50.821359
+0  2018-04-04T11_24_29.890885 00:04:48.937439
+0  2018-04-04T11_29_28.120505 00:04:51.993830
+0  2018-04-04T11_34_29.518879 00:04:48.249370
+0  2018-04-04T11_39_27.426170 00:04:51.073582
+0  2018-04-04T11_44_27.793994 00:04:44.954743
+0  2018-04-04T11_49_22.086738 00:04:51.333880
+0  2018-04-04T11_54_22.993258 00:04:53.458744
+0  2018-04-04T11_59_26.332763 00:04:45.587115
+0  2018-04-04T12_04_21.617261 00:04:52.108985
+0  2018-04-04T12_09_23.531220 00:04:48.462182
+0  2018-04-04T12_14_21.761809 00:04:47.196044
+0  2018-04-04T12_19_18.884602 00:04:50.093219
+0  2018-04-04T12_24_18.478166 00:04:46.288158
+0  2018-04-04T12_29_14.308839 00:04:58.682215
+0  2018-04-04T12_34_22.502653 00:04:47.399547
+0  2018-04-04T12_39_19.485247 00:04:53.119135
+0  2018-04-04T12_44_22.235194 00:04:49.534861
+0  2018-04-04T12_49_21.427470 00:04:54.947882
+0  2018-04-04T12_54_26.265581 00:05:00.303685
+0  2018-04-04T12_59_36.320290 00:04:49.888817
+0  2018-04-04T13_04_35.803769 00:04:54.323774
+0  2018-04-04T13_09_39.522882 00:04:06.872381
+0  2018-04-04T13_13_55.943014 00:04:47.728289
+0  2018-04-04T13_18_53.156987 00:04:50.020337
+0  2018-04-04T13_23_52.799425 00:04:52.299436
+0  2018-04-04T13_28_54.432261 00:04:49.357025
+0  2018-04-04T13_33_53.069213 00:05:10.440828
+0  2018-04-04T13_39_13.319070 00:04:43.891613
+0  2018-04-04T13_44_06.550153 00:04:47.699893
+0  2018-04-04T13_49_04.113559 00:06:23.170906
+0  2018-04-04T13_55_37.201822 00:04:47.985963
+0  2018-04-04T14_00_34.575935 00:04:53.423066
+0  2018-04-04T14_05_37.489667 00:04:44.184110
+0  2018-04-04T14_10_31.215078 00:04:45.927008
+0  2018-04-04T14_15_26.344024 00:04:57.513611
+0  2018-04-04T14_20_33.422421 00:04:47.150498
+0  2018-04-04T14_25_30.463317 00:04:50.812857
+0  2018-04-04T14_30_30.869252 00:04:53.961433
+0  2018-04-04T14_35_34.766597 00:06:17.972213
+0  2018-04-04T14_42_02.648542 00:04:46.124209
+0  2018-04-04T14_46_58.425838 00:04:47.947559
+0  2018-04-04T14_51_56.475847 00:04:48.037078
+0  2018-04-04T14_56_53.971383 00:06:18.919664
+0  2018-04-04T15_03_22.786949 00:04:52.646355
+0  2018-04-04T15_08_24.828671 00:04:46.683457
+0  2018-04-04T15_13_20.887054 00:04:46.131849
+0  2018-04-04T15_18_17.677816 00:04:51.218133
+0  2018-04-04T15_23_19.764577 00:06:13.444424
+0  2018-04-04T15_29_43.290498 00:04:53.147540
+0  2018-04-04T15_34_46.877649 00:04:53.554755
+0  2018-04-04T15_39_50.501906 00:04:47.231109
+0  2018-04-04T15_44_47.340387 00:04:48.448902
+0  2018-04-04T15_49_45.354948 00:04:36.481579
+0  2018-04-04T15_54_31.543134 00:05:06.425350
+0  2018-04-04T15_59_48.047276 00:04:47.198098
+0  2018-04-04T16_04_45.033787 00:05:10.776370
+0  2018-04-04T16_10_05.555275 00:04:47.896848
+0  2018-04-04T16_15_03.329651 00:06:18.650589
+0  2018-04-04T16_21_31.780088 00:04:56.734497
+0  2018-04-04T16_26_38.204624 00:04:55.728172
+0  2018-04-04T16_31_43.885306 00:04:47.290559
+
+2018-04-04 16:36:41,541 Average Build Time: 0 days 00:04:58.584431
+2018-04-04 16:36:41,541 Build Time Standard Deviation: 0 days 00:00:27.221846
+
+2018-04-04 16:36:41,572 Failing Test Cases:
+                      execution                                                              classname                                                                   name   time
+338  2018-04-04T08_02_44.299638                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T08_02_44.299638                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T08_02_44.299638            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T08_02_44.299638            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T08_08_04.714803                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T08_08_04.714803                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T08_08_04.714803            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T08_08_04.714803            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T08_14_36.988512                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.001
+339  2018-04-04T08_14_36.988512                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.001
+458  2018-04-04T08_14_36.988512            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T08_14_36.988512            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T08_19_40.369488                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.001
+339  2018-04-04T08_19_40.369488                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.001
+458  2018-04-04T08_19_40.369488            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T08_19_40.369488            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.003
+338  2018-04-04T08_26_15.193777                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T08_26_15.193777                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T08_26_15.193777                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T08_26_15.193777                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T08_26_15.193777            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T08_26_15.193777            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T08_31_17.112897                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T08_31_17.112897                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T08_31_17.112897            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T08_31_17.112897            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+122  2018-04-04T08_36_13.330076  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...                      When I navigate to the Document Office Visit page      0
+123  2018-04-04T08_36_13.330076  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...      0
+129  2018-04-04T08_36_13.330076  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...                      When I navigate to the Document Office Visit page      0
+130  2018-04-04T08_36_13.330076  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...      0
+136  2018-04-04T08_36_13.330076  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...                      When I navigate to the Document Office Visit page      0
+137  2018-04-04T08_36_13.330076  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...      0
+143  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page      0
+144  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...      0
+151  2018-04-04T08_36_13.330076  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...                      When I navigate to the Document Office Visit page      0
+152  2018-04-04T08_36_13.330076  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...      0
+159  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...                      When I navigate to the Document Office Visit page      0
+160  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...      0
+166  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...                      When I navigate to the Document Office Visit page      0
+167  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...      0
+173  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...                      When I navigate to the Document Office Visit page      0
+174  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...      0
+180  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page      0
+181  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...      0
+187  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page      0
+188  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...      0
+194  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page      0
+195  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...      0
+201  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page      0
+202  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...      0
+208  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page      0
+209  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...      0
+215  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page      0
+216  2018-04-04T08_36_13.330076  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...      0
+338  2018-04-04T08_36_13.330076                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T08_36_13.330076                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T08_36_13.330076                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T08_36_13.330076                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T08_36_13.330076            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T08_36_13.330076            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T08_40_39.402923                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T08_40_39.402923                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T08_40_39.402923                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T08_40_39.402923                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T08_40_39.402923            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T08_40_39.402923            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T08_45_47.299167                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.016
+339  2018-04-04T08_45_47.299167                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.016
+458  2018-04-04T08_45_47.299167            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T08_45_47.299167            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T08_50_42.252647                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T08_50_42.252647                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T08_50_42.252647            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T08_50_42.252647            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.003
+338  2018-04-04T08_55_47.886771                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T08_55_47.886771                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T08_55_47.886771            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T08_55_47.886771            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T09_01_07.710355                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T09_01_07.710355                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T09_01_07.710355                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T09_01_07.710355                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T09_01_07.710355            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T09_01_07.710355            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T09_06_13.017479                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T09_06_13.017479                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T09_06_13.017479                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T09_06_13.017479                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T09_06_13.017479            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T09_06_13.017479            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T09_11_27.525557                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.002
+339  2018-04-04T09_11_27.525557                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.002
+458  2018-04-04T09_11_27.525557            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T09_11_27.525557            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T09_16_33.542656                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T09_16_33.542656                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T09_16_33.542656            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T09_16_33.542656            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T09_21_27.249077                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T09_21_27.249077                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T09_21_27.249077            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T09_21_27.249077            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T09_26_25.916525                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T09_26_25.916525                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T09_26_25.916525                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T09_26_25.916525                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T09_26_25.916525            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T09_26_25.916525            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T09_32_50.291755                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T09_32_50.291755                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T09_32_50.291755            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T09_32_50.291755            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.003
+338  2018-04-04T09_38_04.200158                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.022
+339  2018-04-04T09_38_04.200158                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.022
+458  2018-04-04T09_38_04.200158            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T09_38_04.200158            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T09_43_04.396899                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.015
+339  2018-04-04T09_43_04.396899                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.015
+458  2018-04-04T09_43_04.396899            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T09_43_04.396899            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T09_48_01.805613                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T09_48_01.805613                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T09_48_01.805613                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T09_48_01.805613                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T09_48_01.805613            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T09_48_01.805613            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+39   2018-04-04T09_53_00.024316  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  And The 10/17/2017, hcp, Pneumonia, and Patient should avoid conta...  0.001
+40   2018-04-04T09_53_00.024316  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  0.004
+338  2018-04-04T09_53_00.024316                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T09_53_00.024316                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T09_53_00.024316            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T09_53_00.024316            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T09_57_56.947398                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.016
+339  2018-04-04T09_57_56.947398                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.016
+458  2018-04-04T09_57_56.947398            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T09_57_56.947398            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.003
+338  2018-04-04T10_02_52.661675                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T10_02_52.661675                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T10_02_52.661675                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T10_02_52.661675                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T10_02_52.661675            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T10_02_52.661675            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T10_07_53.145685                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T10_07_53.145685                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T10_07_53.145685            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T10_07_53.145685            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T10_12_49.405784                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T10_12_49.405784                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T10_12_49.405784            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T10_12_49.405784            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+39   2018-04-04T10_17_44.600087  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  And The 10/17/2017, hcp, Pneumonia, and Patient should avoid conta...  0.017
+40   2018-04-04T10_17_44.600087  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  0.017
+338  2018-04-04T10_17_44.600087                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.016
+339  2018-04-04T10_17_44.600087                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.016
+458  2018-04-04T10_17_44.600087            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T10_17_44.600087            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.003
+338  2018-04-04T10_22_39.845206                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T10_22_39.845206                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T10_22_39.845206            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T10_22_39.845206            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T10_27_38.606593                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.001
+339  2018-04-04T10_27_38.606593                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.001
+458  2018-04-04T10_27_38.606593            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T10_27_38.606593            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T10_32_28.481016                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T10_32_28.481016                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T10_32_28.481016            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T10_32_28.481016            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T10_37_24.229247                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T10_37_24.229247                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T10_37_24.229247            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T10_37_24.229247            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T10_42_18.858467                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T10_42_18.858467                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T10_42_18.858467            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T10_42_18.858467            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T10_47_09.088159                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T10_47_09.088159                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T10_47_09.088159                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully  0.001
+428  2018-04-04T10_47_09.088159                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |  0.001
+458  2018-04-04T10_47_09.088159            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T10_47_09.088159            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T10_52_15.788477                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T10_52_15.788477                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T10_52_15.788477                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T10_52_15.788477                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T10_52_15.788477            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T10_52_15.788477            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T10_57_29.045822                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T10_57_29.045822                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T10_57_29.045822                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T10_57_29.045822                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T10_57_29.045822            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T10_57_29.045822            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.003
+338  2018-04-04T11_02_34.051580                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T11_02_34.051580                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T11_02_34.051580            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T11_02_34.051580            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T11_09_12.583304                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.022
+339  2018-04-04T11_09_12.583304                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.022
+427  2018-04-04T11_09_12.583304                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T11_09_12.583304                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T11_09_12.583304            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T11_09_12.583304            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.003
+338  2018-04-04T11_14_16.348721                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T11_14_16.348721                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T11_14_16.348721            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T11_14_16.348721            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T11_19_28.910033                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.016
+339  2018-04-04T11_19_28.910033                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.016
+458  2018-04-04T11_19_28.910033            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T11_19_28.910033            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T11_24_29.890885                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T11_24_29.890885                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T11_24_29.890885            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T11_24_29.890885            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T11_29_28.120505                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T11_29_28.120505                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T11_29_28.120505                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully  0.001
+428  2018-04-04T11_29_28.120505                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |  0.001
+458  2018-04-04T11_29_28.120505            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T11_29_28.120505            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+39   2018-04-04T11_34_29.518879  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  And The 10/17/2017, hcp, Pneumonia, and Patient should avoid conta...  0.001
+40   2018-04-04T11_34_29.518879  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  0.001
+338  2018-04-04T11_34_29.518879                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T11_34_29.518879                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T11_34_29.518879            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T11_34_29.518879            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T11_39_27.426170                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T11_39_27.426170                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T11_39_27.426170            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T11_39_27.426170            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.003
+338  2018-04-04T11_44_27.793994                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T11_44_27.793994                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T11_44_27.793994            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T11_44_27.793994            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T11_49_22.086738                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T11_49_22.086738                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T11_49_22.086738            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T11_49_22.086738            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T11_54_22.993258                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T11_54_22.993258                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T11_54_22.993258            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T11_54_22.993258            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T11_59_26.332763                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T11_59_26.332763                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T11_59_26.332763            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T11_59_26.332763            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+39   2018-04-04T12_04_21.617261  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  And The 10/17/2017, hcp, Pneumonia, and Patient should avoid conta...  0.022
+40   2018-04-04T12_04_21.617261  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  0.022
+338  2018-04-04T12_04_21.617261                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T12_04_21.617261                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T12_04_21.617261            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T12_04_21.617261            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T12_09_23.531220                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T12_09_23.531220                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T12_09_23.531220            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T12_09_23.531220            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T12_14_21.761809                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.047
+339  2018-04-04T12_14_21.761809                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.048
+458  2018-04-04T12_14_21.761809            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T12_14_21.761809            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.003
+338  2018-04-04T12_19_18.884602                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T12_19_18.884602                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.038
+458  2018-04-04T12_19_18.884602            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T12_19_18.884602            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T12_24_18.478166                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T12_24_18.478166                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T12_24_18.478166            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.002
+459  2018-04-04T12_24_18.478166            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.002
+338  2018-04-04T12_29_14.308839                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T12_29_14.308839                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T12_29_14.308839                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T12_29_14.308839                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T12_29_14.308839            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T12_29_14.308839            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T12_34_22.502653                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T12_34_22.502653                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T12_34_22.502653            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T12_34_22.502653            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.003
+338  2018-04-04T12_39_19.485247                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T12_39_19.485247                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T12_39_19.485247            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T12_39_19.485247            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T12_44_22.235194                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T12_44_22.235194                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T12_44_22.235194            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T12_44_22.235194            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T12_49_21.427470                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T12_49_21.427470                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T12_49_21.427470                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T12_49_21.427470                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T12_49_21.427470            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T12_49_21.427470            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T12_54_26.265581                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T12_54_26.265581                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T12_54_26.265581                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully  0.001
+428  2018-04-04T12_54_26.265581                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |  0.002
+458  2018-04-04T12_54_26.265581            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T12_54_26.265581            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T12_59_36.320290                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T12_59_36.320290                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T12_59_36.320290            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T12_59_36.320290            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T13_04_35.803769                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T13_04_35.803769                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T13_04_35.803769            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T13_04_35.803769            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+122  2018-04-04T13_09_39.522882  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...                      When I navigate to the Document Office Visit page      0
+123  2018-04-04T13_09_39.522882  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...      0
+129  2018-04-04T13_09_39.522882  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...                      When I navigate to the Document Office Visit page      0
+130  2018-04-04T13_09_39.522882  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...      0
+136  2018-04-04T13_09_39.522882  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...                      When I navigate to the Document Office Visit page      0
+137  2018-04-04T13_09_39.522882  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...      0
+143  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page      0
+144  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...      0
+151  2018-04-04T13_09_39.522882  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...                      When I navigate to the Document Office Visit page      0
+152  2018-04-04T13_09_39.522882  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...      0
+159  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...                      When I navigate to the Document Office Visit page      0
+160  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...      0
+166  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...                      When I navigate to the Document Office Visit page      0
+167  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...      0
+173  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...                      When I navigate to the Document Office Visit page      0
+174  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...      0
+180  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page      0
+181  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...      0
+187  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page      0
+188  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...      0
+194  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page      0
+195  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...      0
+201  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page      0
+202  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...      0
+208  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page      0
+209  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...      0
+215  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page      0
+216  2018-04-04T13_09_39.522882  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...      0
+338  2018-04-04T13_09_39.522882                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T13_09_39.522882                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.001
+458  2018-04-04T13_09_39.522882            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T13_09_39.522882            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T13_13_55.943014                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T13_13_55.943014                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T13_13_55.943014                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T13_13_55.943014                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T13_13_55.943014            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T13_13_55.943014            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T13_18_53.156987                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.031
+339  2018-04-04T13_18_53.156987                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.031
+427  2018-04-04T13_18_53.156987                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T13_18_53.156987                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T13_18_53.156987            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T13_18_53.156987            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T13_23_52.799425                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.032
+339  2018-04-04T13_23_52.799425                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.032
+427  2018-04-04T13_23_52.799425                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T13_23_52.799425                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T13_23_52.799425            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T13_23_52.799425            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T13_28_54.432261                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.001
+339  2018-04-04T13_28_54.432261                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.001
+427  2018-04-04T13_28_54.432261                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T13_28_54.432261                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T13_28_54.432261            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T13_28_54.432261            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T13_33_53.069213                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T13_33_53.069213                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T13_33_53.069213                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T13_33_53.069213                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+432  2018-04-04T13_33_53.069213  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  Then My password is not updated because Confirmed new password mus...      0
+433  2018-04-04T13_33_53.069213  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...      0
+437  2018-04-04T13_33_53.069213  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...             Then My password is not updated because Incorrect password      0
+438  2018-04-04T13_33_53.069213  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...      0
+458  2018-04-04T13_33_53.069213            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T13_33_53.069213            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T13_39_13.319070                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T13_39_13.319070                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T13_39_13.319070            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T13_39_13.319070            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T13_44_06.550153                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T13_44_06.550153                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T13_44_06.550153            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T13_44_06.550153            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T13_49_04.113559                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.032
+339  2018-04-04T13_49_04.113559                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.032
+458  2018-04-04T13_49_04.113559            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T13_49_04.113559            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.003
+338  2018-04-04T13_55_37.201822                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.015
+339  2018-04-04T13_55_37.201822                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.015
+458  2018-04-04T13_55_37.201822            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T13_55_37.201822            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T14_00_34.575935                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T14_00_34.575935                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T14_00_34.575935                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T14_00_34.575935                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T14_00_34.575935            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T14_00_34.575935            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T14_05_37.489667                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T14_05_37.489667                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T14_05_37.489667            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T14_05_37.489667            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.006
+338  2018-04-04T14_10_31.215078                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.016
+339  2018-04-04T14_10_31.215078                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.016
+458  2018-04-04T14_10_31.215078            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T14_10_31.215078            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.003
+338  2018-04-04T14_15_26.344024                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T14_15_26.344024                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T14_15_26.344024            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T14_15_26.344024            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T14_20_33.422421                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T14_20_33.422421                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T14_20_33.422421            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T14_20_33.422421            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T14_25_30.463317                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T14_25_30.463317                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T14_25_30.463317            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T14_25_30.463317            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T14_30_30.869252                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.038
+339  2018-04-04T14_30_30.869252                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.038
+427  2018-04-04T14_30_30.869252                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T14_30_30.869252                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T14_30_30.869252            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T14_30_30.869252            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.003
+338  2018-04-04T14_35_34.766597                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T14_35_34.766597                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T14_35_34.766597            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T14_35_34.766597            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T14_42_02.648542                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T14_42_02.648542                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T14_42_02.648542            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T14_42_02.648542            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.003
+338  2018-04-04T14_46_58.425838                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T14_46_58.425838                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T14_46_58.425838            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T14_46_58.425838            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.004
+338  2018-04-04T14_51_56.475847                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.031
+339  2018-04-04T14_51_56.475847                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.031
+458  2018-04-04T14_51_56.475847            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T14_51_56.475847            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T14_56_53.971383                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T14_56_53.971383                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T14_56_53.971383            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T14_56_53.971383            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T15_03_22.786949                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T15_03_22.786949                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T15_03_22.786949            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T15_03_22.786949            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T15_08_24.828671                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T15_08_24.828671                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T15_08_24.828671                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T15_08_24.828671                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T15_08_24.828671            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T15_08_24.828671            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T15_13_20.887054                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T15_13_20.887054                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T15_13_20.887054            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.003
+459  2018-04-04T15_13_20.887054            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.003
+338  2018-04-04T15_18_17.677816                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T15_18_17.677816                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T15_18_17.677816                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully  0.001
+428  2018-04-04T15_18_17.677816                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |  0.002
+458  2018-04-04T15_18_17.677816            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T15_18_17.677816            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T15_23_19.764577                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T15_23_19.764577                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T15_23_19.764577            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T15_23_19.764577            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T15_29_43.290498                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.039
+339  2018-04-04T15_29_43.290498                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.039
+458  2018-04-04T15_29_43.290498            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.001
+459  2018-04-04T15_29_43.290498            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.003
+338  2018-04-04T15_34_46.877649                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T15_34_46.877649                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T15_34_46.877649                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully  0.001
+428  2018-04-04T15_34_46.877649                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |  0.001
+458  2018-04-04T15_34_46.877649            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.002
+459  2018-04-04T15_34_46.877649            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.002
+338  2018-04-04T15_39_50.501906                                     Scenario: Document an Office Visit                         When I fill in information on the office visit  0.016
+339  2018-04-04T15_39_50.501906                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.016
+458  2018-04-04T15_39_50.501906            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T15_39_50.501906            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T15_44_47.340387                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T15_44_47.340387                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T15_44_47.340387            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T15_44_47.340387            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T15_49_45.354948                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T15_49_45.354948                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T15_49_45.354948            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T15_49_45.354948            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T15_54_31.543134                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T15_54_31.543134                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T15_54_31.543134            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T15_54_31.543134            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T15_59_48.047276                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T15_59_48.047276                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T15_59_48.047276            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T15_59_48.047276            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T16_04_45.033787                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T16_04_45.033787                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T16_04_45.033787            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T16_04_45.033787            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T16_10_05.555275                                     Scenario: Document an Office Visit                         When I fill in information on the office visit   0.02
+339  2018-04-04T16_10_05.555275                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit   0.02
+427  2018-04-04T16_10_05.555275                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T16_10_05.555275                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T16_10_05.555275            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T16_10_05.555275            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T16_15_03.329651                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T16_15_03.329651                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T16_15_03.329651                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T16_15_03.329651                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T16_15_03.329651            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T16_15_03.329651            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T16_21_31.780088                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T16_21_31.780088                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T16_21_31.780088            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T16_21_31.780088            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T16_26_38.204624                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T16_26_38.204624                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+458  2018-04-04T16_26_38.204624            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T16_26_38.204624            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+338  2018-04-04T16_31_43.885306                                     Scenario: Document an Office Visit                         When I fill in information on the office visit      0
+339  2018-04-04T16_31_43.885306                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit      0
+427  2018-04-04T16_31_43.885306                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully      0
+428  2018-04-04T16_31_43.885306                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |      0
+458  2018-04-04T16_31_43.885306            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-04T16_31_43.885306            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+
+2018-04-04 16:36:41,572 Flaky Test Cases:
+                                                                 classname                                                                   name  num_failing
+109  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...                      When I navigate to the Document Office Visit page            2
+110  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...  | Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...            2
+132  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...                      When I navigate to the Document Office Visit page            2
+133  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...            2
+139  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...                      When I navigate to the Document Office Visit page            2
+140  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...  | Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...            2
+154  | Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...                      When I navigate to the Document Office Visit page            2
+155  | Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...            2
+161  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...                      When I navigate to the Document Office Visit page            2
+162  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...            2
+168  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page            2
+169  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...            2
+175  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page            2
+176  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...            2
+182  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page            2
+183  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...            2
+190  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page            2
+191  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...            2
+197  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page            2
+198  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...            2
+204  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page            2
+205  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...            2
+211  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...                      When I navigate to the Document Office Visit page            2
+212  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...            2
+218  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...                      When I navigate to the Document Office Visit page            2
+219  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...  | Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...            2
+363  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  And The 10/17/2017, hcp, Pneumonia, and Patient should avoid conta...            4
+368  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...            4
+375  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...                      When I navigate to the Document Office Visit page            2
+376  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...  | Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...            2
+428                                      | pwtestuser1 | 123456 | 654321 |                                Then My password is updated sucessfully           29
+431                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |           29
+433  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  Then My password is not updated because Confirmed new password mus...            1
+436  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...            1
+438  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...             Then My password is not updated because Incorrect password            1
+441  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...            1

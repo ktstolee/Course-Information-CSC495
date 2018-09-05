@@ -1,0 +1,37 @@
+\section{Evaluation Plan}\label{sec:evaluation-plan}{
+
+    To answer our research questions, we will perform an empirical analysis on existing Java
+    applications with Selenium being used within JUnit test cases. The current list of applications
+    is:
+
+  % TODO:
+  % - This needs to be updated to clarify we used only one project
+
+    \begin{enumerate}
+        \item \href{https://github.ncsu.edu/engr-csc326-staff/iTrust2-v2}{iTrust2-v2}
+        \item \href{https://github.ncsu.edu/kpresle/iTrust-v23/}{iTrust-v23}
+        \item Others sampled from Github as time permits
+    \end{enumerate}
+
+    We will start with iTrust2, moving on to other applications as time allows. The first step
+    will be to create a list of flaky tests based on CSC326 Jenkins build logs. We will then run
+    only these flaky tests and verify that they are still flaky in isolation. This is to reduce the
+    total time needed for each build, since we are not interested in the results of running the
+    non-flaky tests.
+
+    Before performing an analysis, we will create a test harness capable of scheduling and running
+    many repeated tests in parallel. This will either be using Jenkins CI, or a distributed cluster
+    manager like HashiCorp Nomad. As part of this process, we will branch the source application
+    and instrument different driver and wait combinations. We will consider several different
+    WebDrivers: the basic HTMLUnitDriver, PhantomJS, ChromeDriver, and FirefoxDriver. We consider
+    waiting using Java's \texttt{Thread::sleep}, Selenium explicit waits for the presence of
+    elements, and Selenium explicit wait for Angular requests to finish. Each valid combination
+    from the Cartesian product of drivers and waits will be evaluated.
+
+    We will then run experiments on the test harness, recording two metrics for comparison. The
+    first is number of flaky tests, where a flaky test is measured as one which has both passing
+    and failing executions for repeated runs. Second are performance metrics. Namely, how long does
+    the build take to complete and how much memory is consumed while doing so? Results will be
+    collected and reported as part of the project report.
+
+}

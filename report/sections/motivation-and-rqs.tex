@@ -1,0 +1,77 @@
+\section{Motivation and Research Questions}{
+
+    Our primary motivation is the development of a more stable teaching application for NCSU's
+    undergraduate software engineering course, which heavily relies on running Selenium tests
+    through a Jenkins continuous integration server as part of the course grading process.
+
+    While test flakiness is an issue that exists in industry~\cite{herzigARM}, the issue of flaky
+    tests is a particularly vexing issue for undergraduate students who are not experienced enough
+    to determine if a test is failing because of a bug that they have introduced or due to environmental contexts out of their control.
+    Additionally, with the continuous integration component of project grades, students are
+    concerned that they will be punished for something they cannot control.  While there are
+    band-aid solutions such as rebooting the Jenkins executors or migrating students to a different executor,
+    their success is debatable, they serve as a burden upon the teaching staff and are reactive rather
+    than proactive.
+
+    We now consider a Java method \texttt{fillHospitalFields}, extracted from \itrust{}, which
+    both demonstrates the use of Selenium for testing and serves as our motivating example.
+
+    \begin{lstlisting}
+public void fillHospitalFields (String hospitalName) {
+    final WebElement name = driver.findElement( By.id( "name" ) );
+    name.clear();
+    name.sendKeys( hospitalName );
+
+    final WebElement address = driver.findElement( By.id( "address" ) );
+    address.clear();
+    address.sendKeys( "121 Canada Road" );
+
+    final WebElement state = driver.findElement( By.id( "state" ) );
+    final Select dropdown = new Select( state );
+    dropdown.selectByVisibleText( "CA" );
+
+    final WebElement zip = driver.findElement( By.id( "zip" ) );
+    zip.clear();
+    zip.sendKeys( "00912" );
+
+    driver.findElement( By.className( "btn" ) ).click();
+}
+    \end{lstlisting}
+
+    The method starts with the implicit assumption that the browser is currently on
+    the page for creating a new hospital object, which is put to the test as soon as the
+    test starts to interact with elements. It then asks Selenium to find and fill the
+    input fields for name, address, state, and zipcode. Finally, it instructs Selenium
+    to click the submit button and trigger a form submission. \texttt{fillHospitalFields}
+    is a subroutine in a test case which verifies that submitting the form results
+    in a new hospital record being registered with the system.
+
+    In this example, Selenium may fail to execute because it cannot find the elements
+    it looks for. Such a failure could be caused by several factors. The wrong page could
+    have been loaded by the test case, the locator could be bad, or there could be a bug
+    in the page that prevents it from displaying. However, it is also possible that the
+    browser simply hasn't finished loading the page yet, and Selenium has checked, and failed,
+    too early.
+
+    It is undecidable how long to wait for, and Selenium has no way of knowing if the UI will
+    ever be ready~\cite{percivalSeleniumWait}. This leaves it to developers to tell Selenium
+    how long to wait for, and developers often forget to account for the time a page will take
+    to load~\cite{pujariWaits}.
+
+    Fortunately, Selenium provides several methods developers can use to tell it to wait for
+    an element to appear. We feel that these choices, along with the array of drivers supported
+    and the choice of possible underlying infrastructure, naturally lead to the following research
+    questions about test performance and flakiness:
+
+    \begin{description}
+        \item[RQ1] What is the impact of WebDriver choice?
+        \item[RQ2] Which wait methods are the most stable?
+        \item[RQ3] What is the impact of hardware (CPU and RAM)?
+        \item[RQ4] What effect does the host OS have?
+    \end{description}
+
+    In this paper, we perform analysis of Selenium configuration with several different hardware
+    and software setups that attempt to answer these research questions and find the optimal
+    configuration for \itrust{}.
+
+}

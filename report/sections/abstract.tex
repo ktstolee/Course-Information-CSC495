@@ -1,0 +1,21 @@
+\begin{abstract}
+
+    % Abstract (2 points): A structured abstract is encouraged with the information:
+    % Background, Aims, Method, Results, and Conclusions. All this should take up no more
+    % than the first column of the first page (1-2 paragraphs).
+
+    North Carolina State University's undergraduate software engineering class uses the teaching
+    application \itrust{}, an electronic health record (EHR) system with an extensive suite of
+    UI tests using Selenium WebDriver. Students frequently report that tests pass when run once,
+    yet inexplicably fail when run repeatedly or when run on the course's continuous
+    integration infrastructure.  The goal of this work is to unveil the source of the flaky tests and fix it.
+
+    We analyze configurations of Selenium using different underlying web browsers and timeout
+    strategies (waits) for both performance and test stability. We then extend our results by
+    considering underlying hardware, operating system, and design patterns. We find that HtmlUnit
+    with explicit waits provides the best performance and flakiness on slow hardware when
+    additional configuration is not permissible. When given more resources, Google Chrome
+    with Angular waits is even more stable than HtmlUnit, especially if managed as a singleton.  The 
+    benefits from running Chrome as a singleton are sufficient enough to make even marginal hardware vaiable.
+
+\end{abstract}

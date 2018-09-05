@@ -1,0 +1,101 @@
+2018-04-08 22:50:28,781 Build Stats:
+                           id            time
+0  2018-04-08T20:21:17.267392 00:05:21.748013
+0  2018-04-08T20:26:49.424344 00:04:45.596921
+0  2018-04-08T20:31:44.100412 00:04:50.002768
+0  2018-04-08T20:36:43.841537 00:04:45.266391
+0  2018-04-08T20:41:38.164619 00:04:49.247529
+0  2018-04-08T20:46:36.705053 00:04:41.959637
+0  2018-04-08T20:51:28.115038 00:04:49.830010
+0  2018-04-08T20:56:27.501033 00:04:48.209238
+0  2018-04-08T21:01:24.901289 00:04:44.705912
+0  2018-04-08T21:06:18.781133 00:04:42.104428
+0  2018-04-08T21:11:10.240686 00:04:43.018270
+0  2018-04-08T21:16:02.702050 00:04:42.848114
+0  2018-04-08T21:20:55.172747 00:04:43.195678
+0  2018-04-08T21:25:48.061695 00:04:45.656313
+0  2018-04-08T21:30:43.330856 00:04:42.091290
+0  2018-04-08T21:35:34.984769 00:04:42.703590
+0  2018-04-08T21:40:27.040746 00:04:49.701748
+0  2018-04-08T21:45:26.101638 00:05:02.793867
+0  2018-04-08T21:50:38.133219 00:04:47.608561
+0  2018-04-08T21:55:34.959860 00:05:08.341719
+0  2018-04-08T22:00:53.066353 00:04:50.613012
+0  2018-04-08T22:05:53.316441 00:04:46.892165
+0  2018-04-08T22:10:49.487899 00:04:48.259126
+0  2018-04-08T22:15:47.113900 00:04:44.745391
+0  2018-04-08T22:20:41.312122 00:04:47.155702
+0  2018-04-08T22:25:37.798563 00:04:44.865195
+0  2018-04-08T22:30:31.741907 00:04:49.652030
+0  2018-04-08T22:35:30.799416 00:04:45.899630
+0  2018-04-08T22:40:25.943055 00:04:59.752328
+0  2018-04-08T22:45:34.694171 00:04:44.555625
+
+2018-04-08 22:50:28,783 Average Build Time: 0 days 00:04:48.967340
+2018-04-08 22:50:28,783 Build Time Standard Deviation: 0 days 00:00:08.670454
+
+2018-04-08 22:50:28,791 Failing Test Cases:
+                      execution                                                    classname                                                                   name   time
+458  2018-04-08T20:21:17.267392  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.01
+459  2018-04-08T20:21:17.267392  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.011
+458  2018-04-08T20:26:49.424344  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.009
+459  2018-04-08T20:26:49.424344  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T20:31:44.100412  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.012
+459  2018-04-08T20:31:44.100412  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.012
+458  2018-04-08T20:36:43.841537  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.011
+459  2018-04-08T20:36:43.841537  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.011
+458  2018-04-08T20:41:38.164619  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.009
+459  2018-04-08T20:41:38.164619  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T20:46:36.705053  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.011
+459  2018-04-08T20:46:36.705053  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.011
+458  2018-04-08T20:51:28.115038  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.011
+459  2018-04-08T20:51:28.115038  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.011
+458  2018-04-08T20:56:27.501033  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.008
+459  2018-04-08T20:56:27.501033  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T21:01:24.901289  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.008
+459  2018-04-08T21:01:24.901289  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.008
+458  2018-04-08T21:06:18.781133  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.011
+459  2018-04-08T21:06:18.781133  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.011
+458  2018-04-08T21:11:10.240686  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.01
+459  2018-04-08T21:11:10.240686  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.01
+458  2018-04-08T21:16:02.702050  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.01
+459  2018-04-08T21:16:02.702050  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.011
+458  2018-04-08T21:20:55.172747  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.008
+459  2018-04-08T21:20:55.172747  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.008
+458  2018-04-08T21:25:48.061695  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.009
+459  2018-04-08T21:25:48.061695  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T21:30:43.330856  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.008
+459  2018-04-08T21:30:43.330856  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.008
+458  2018-04-08T21:35:34.984769  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.009
+459  2018-04-08T21:35:34.984769  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T21:40:27.040746  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.009
+459  2018-04-08T21:40:27.040746  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T21:45:26.101638  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.008
+459  2018-04-08T21:45:26.101638  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.008
+458  2018-04-08T21:50:38.133219  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.009
+459  2018-04-08T21:50:38.133219  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T21:55:34.959860  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.007
+459  2018-04-08T21:55:34.959860  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.007
+458  2018-04-08T22:00:53.066353  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.01
+459  2018-04-08T22:00:53.066353  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.01
+458  2018-04-08T22:05:53.316441  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.008
+459  2018-04-08T22:05:53.316441  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.008
+458  2018-04-08T22:10:49.487899  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.009
+459  2018-04-08T22:10:49.487899  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.009
+458  2018-04-08T22:15:47.113900  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.011
+459  2018-04-08T22:15:47.113900  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.011
+458  2018-04-08T22:20:41.312122  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.011
+459  2018-04-08T22:20:41.312122  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.011
+458  2018-04-08T22:25:37.798563  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...   0.01
+459  2018-04-08T22:25:37.798563  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |   0.01
+458  2018-04-08T22:30:31.741907  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.011
+459  2018-04-08T22:30:31.741907  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.011
+458  2018-04-08T22:35:30.799416  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.008
+459  2018-04-08T22:35:30.799416  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.008
+458  2018-04-08T22:40:25.943055  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.007
+459  2018-04-08T22:40:25.943055  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.007
+458  2018-04-08T22:45:34.694171  | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.007
+459  2018-04-08T22:45:34.694171  | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.007
+
+2018-04-08 22:50:28,792 No flaky test cases.
+

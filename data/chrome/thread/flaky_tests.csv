@@ -1,0 +1,53 @@
+classname,name,num_failing
+"Scenario: Add my demographics","And The admin can view new demographics",3
+"Scenario: Add my demographics","Scenario: Add my demographics",10
+"Scenario: Add my demographics","When I navigate to the Personnel Edit My Demographics page",5
+"Scenario: Document an Office Visit","Scenario: Document an Office Visit",1
+"Scenario: Document an Office Visit","Then The office visit is documented successfully",1
+"| Al | Minister | 35A | Acute Appendicitis |","Then The diagnosis is not added",1
+"| Al | Minister | 35A | Acute Appendicitis |","| Al | Minister | 35A | Acute Appendicitis |",1
+"| Al | Minister | K3 | Acute Appendicitis |","| Al | Minister | K3 | Acute Appendicitis |",1
+"| Al | Minister | K35 | Acute Appendicitis |","And The diagnosis info is correct",2
+"| Al | Minister | K35 | Acute Appendicitis |","| Al | Minister | K35 | Acute Appendicitis |",3
+"| Al | Minister | K35.55555 | Acute Appendicitis |","Then The diagnosis is not added",2
+"| Al | Minister | K35.55555 | Acute Appendicitis |","| Al | Minister | K35.55555 | Acute Appendicitis |",3
+"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...","Then The office visit is documented successfully",2
+"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...","| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...",2
+"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...","| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...",1
+"| Brynn | McClain | 05/01/2017 | 10/28/2017 | 8.2 | 24.7 | 15.4 | ...","Then The office visit is documented successfully",2
+"| Brynn | McClain | 05/01/2017 | 10/28/2017 | 8.2 | 24.7 | 15.4 | ...","| Brynn | McClain | 05/01/2017 | 10/28/2017 | 8.2 | 24.7 | 15.4 | ...",2
+"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...",1
+"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...",2
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","Then The office visit is documented successfully",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",1
+"| Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...","| Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | -37.9 | 42.9 | 95 | 65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | -37.9 | 42.9 | 95 | 65...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 12345 | 42.9 | 95 | 65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 12345 | 42.9 | 95 | 65...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | -42.9 | 95 | 65...","When I fill in information on the office visit for patients of age...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | -42.9 | 95 | 65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | -42.9 | 95 | 65...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 1234 | 95 | 65 ...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 1234 | 95 | 65 ...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","Then The office visit is documented successfully",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...",1
+"| Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |","| Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |",1
+"| Jim | Bean | abc | 12345 |","| Jim | Bean | abc | 12345 |",1
+"| Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...","| Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...",2
+"| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...","| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...",1
+"| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...","Then I see the list of my diagnoses",1
+"| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...","| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...",1
+"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","Then The office visit is documented successfully",1
+"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...",2
+"| Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...","| Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...",2
+"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",5
+"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",6
+"| lockoutUser | 111111 | 123456 |","| lockoutUser | 111111 | 123456 |",1
+"| pwtestuser1 | 123456 | 654321 |","Then My password is updated sucessfully",1
+"| pwtestuser1 | 123456 | 654321 |","| pwtestuser1 | 123456 | 654321 |",1
+"| pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...","| pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...",1

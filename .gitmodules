@@ -1,0 +1,3 @@
+[submodule "artifacts/iTrust2-v2"]
+	path = artifacts/iTrust2-v2
+	url = git@github.ncsu.edu:ewhorton/712-Artifacts-iTrust2.git

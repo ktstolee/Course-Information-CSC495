@@ -1,0 +1,63 @@
+% CSC 712 Project Proposal
+% Eric Horton (ewhorton) and Kai Presler-Marshall (kpresle)
+
+
+% Set document class
+\documentclass[sigconf]{acmart-sansCopyright}
+
+
+% Packages
+\usepackage{booktabs} % For formal tables
+\usepackage{csquotes}
+\usepackage{lipsum}
+
+
+% Set title
+\title{CSC 712 Project Proposal}
+\keywords{Software Testing, Selenium, GUI Tests, Web Tests, Flaky Tests, Cucumber, Gherkin, BDD}
+
+
+% Authors
+\author{Eric Horton}
+\affiliation{
+    \institution{North Carolina State University}
+    \city{Raleigh}
+    \state{NC}
+    \postcode{27695}
+}
+\email{ewhorton@ncsu.edu}
+
+\author{Kai Presler-Marshall}
+\affiliation{
+    \institution{North Carolina State University}
+    \city{Raleigh}
+    \state{NC}
+    \postcode{27695}
+}
+\email{kpresle@ncsu.edu}
+
+
+% Custom Macros
+\newcommand{\cn}{{\color{blue}[[ Citation Needed ]]}}
+\newcommand{\todo}[1]{{\color{red}\bfseries [[#1]]}}
+
+
+% Begin
+\begin{document}
+
+    % TODO Remove this later. nocite allows compilation on empty template.
+    \nocite{gaoSITAR}
+
+
+    \input{sections/abstract.tex}
+
+    \maketitle
+
+    \input{sections/proposed-work.tex}
+    \input{sections/evaluation-plan.tex}
+    \input{sections/timeline.tex}
+
+    \bibliographystyle{ACM-Reference-Format}
+    \bibliography{bibliography.bib}
+
+\end{document}

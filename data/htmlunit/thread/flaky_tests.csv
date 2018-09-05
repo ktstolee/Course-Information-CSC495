@@ -1,0 +1,33 @@
+classname,name,num_failing
+"Scenario: Add new hospital","Scenario: Add new hospital",2
+"Scenario: Add new hospital","When I navigate to the Add Hospital page",2
+"Scenario: Add new user","Scenario: Add new user",2
+"Scenario: Add new user","When I navigate to the Add User page",2
+"Scenario: Approve appointment request","And I navigate to the View Requests page",2
+"Scenario: Approve appointment request","Scenario: Approve appointment request",2
+"Scenario: Valid appointment requested","Scenario: Valid appointment requested",2
+"Scenario: Valid appointment requested","When I navigate to the Request Appointment page",2
+"| Al | Minister | K35 | Acute Appendicitis |","And The diagnosis info is correct",1
+"| Al | Minister | K35 | Acute Appendicitis |","| Al | Minister | K35 | Acute Appendicitis |",1
+"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...","When I fill in information on the office visit for an infant with ...",1
+"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...","| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...",1
+"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...","When I fill in information on the office visit for an infant with ...",1
+"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...",1
+"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...","When I fill in information on the office visit for an infant with ...",1
+"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...","When I fill in information on the office visit for patients of age...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | -95 | 65...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...","When I fill in information on the office visit for patients of age...",2
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...",2
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","When I fill in information on the office visit for patients of age...",2
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...",2
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","When I fill in information on the office visit for patients of age...",2
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...",2
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...","When I fill in information on the office visit for patients of age...",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 9544 | 6...",1
+"| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...","Given The required diagnosis facilities exist",1
+"| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...","| Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...",1
+"| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...","And The 10/17/2017, hcp, Pneumonia, and Patient should avoid conta...",1
+"| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...","| Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...",1
+"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",4
+"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",4

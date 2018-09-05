@@ -1,0 +1,556 @@
+2018-04-20 13:34:21,678 Found 462 total test cases
+2018-04-20 13:34:22,072 Build Stats:
+                           id            time
+0  2018-04-20T10_51_27.865058 00:04:11.401681
+0  2018-04-20T10_55_47.908708 00:04:08.709061
+0  2018-04-20T11_00_05.255726 00:04:10.154368
+0  2018-04-20T11_04_23.859551 00:04:08.588213
+0  2018-04-20T11_08_41.150393 00:04:11.791724
+0  2018-04-20T11_13_01.998186 00:04:10.767492
+0  2018-04-20T11_17_21.425193 00:04:09.323670
+0  2018-04-20T11_21_39.566799 00:04:12.375778
+0  2018-04-20T11_26_00.693334 00:04:08.136496
+0  2018-04-20T11_30_17.451246 00:04:45.052271
+0  2018-04-20T11_35_11.144482 00:05:07.055636
+0  2018-04-20T11_40_27.058160 00:04:14.362587
+0  2018-04-20T11_44_50.215621 00:04:11.731575
+0  2018-04-20T11_49_10.909517 00:04:11.693470
+0  2018-04-20T11_53_31.382320 00:04:12.694110
+0  2018-04-20T11_57_53.218728 00:04:06.731275
+0  2018-04-20T12_02_08.697760 00:04:06.670114
+0  2018-04-20T12_06_24.914245 00:04:09.966865
+0  2018-04-20T12_10_44.051483 00:04:08.313489
+0  2018-04-20T12_15_01.945437 00:04:11.967686
+0  2018-04-20T12_19_23.179249 00:04:07.328351
+0  2018-04-20T12_23_39.972757 00:04:08.425259
+0  2018-04-20T12_27_57.750373 00:04:05.551143
+0  2018-04-20T12_32_12.863428 00:40:00.030070
+0  2018-04-20T13_12_22.329076 00:00:21.772368
+0  2018-04-20T13_12_47.297436 00:04:08.481940
+0  2018-04-20T13_17_04.944735 00:04:06.548814
+0  2018-04-20T13_21_20.595740 00:04:09.281567
+0  2018-04-20T13_25_39.210112 00:04:12.649995
+0  2018-04-20T13_30_01.198934 00:04:10.746935
+
+2018-04-20 13:34:22,077 Average Build Time: 0 days 00:05:16.943466
+2018-04-20 13:34:22,077 Build Time Standard Deviation: 0 days 00:06:35.879192
+
+2018-04-20 13:34:22,106 Failing Test Cases:
+                      execution                                                              classname                                                                   name   time
+3    2018-04-20T10_51_27.865058                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T10_51_27.865058                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T10_51_27.865058                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T10_51_27.865058                                                 Scenario: Add new user                                                 Scenario: Add new user      0
+16   2018-04-20T10_51_27.865058                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T10_51_27.865058                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T10_51_27.865058                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T10_51_27.865058                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T10_51_27.865058                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T10_51_27.865058                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T10_51_27.865058                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T10_51_27.865058                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T10_51_27.865058            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T10_51_27.865058            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T10_51_27.865058                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.367
+3    2018-04-20T10_55_47.908708                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T10_55_47.908708                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T10_55_47.908708                                                 Scenario: Add new user                         When I fill in the values in the Add User form  0.001
+10   2018-04-20T10_55_47.908708                                                 Scenario: Add new user                                                 Scenario: Add new user  0.001
+16   2018-04-20T10_55_47.908708                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T10_55_47.908708                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested  0.001
+25   2018-04-20T10_55_47.908708                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T10_55_47.908708                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T10_55_47.908708                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T10_55_47.908708                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T10_55_47.908708                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T10_55_47.908708                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T10_55_47.908708            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T10_55_47.908708            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T10_55_47.908708                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.369
+3    2018-04-20T11_00_05.255726                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T11_00_05.255726                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T11_00_05.255726                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T11_00_05.255726                                                 Scenario: Add new user                                                 Scenario: Add new user      0
+16   2018-04-20T11_00_05.255726                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T11_00_05.255726                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T11_00_05.255726                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T11_00_05.255726                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T11_00_05.255726                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T11_00_05.255726                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T11_00_05.255726                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T11_00_05.255726                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T11_00_05.255726            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T11_00_05.255726            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T11_00_05.255726                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.373
+3    2018-04-20T11_04_23.859551                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form      0
+4    2018-04-20T11_04_23.859551                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T11_04_23.859551                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T11_04_23.859551                                                 Scenario: Add new user                                                 Scenario: Add new user      0
+16   2018-04-20T11_04_23.859551                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T11_04_23.859551                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T11_04_23.859551                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T11_04_23.859551                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T11_04_23.859551                                          Scenario: Add my demographics                               When I fill in new, updated demographics  0.001
+345  2018-04-20T11_04_23.859551                                          Scenario: Add my demographics                                          Scenario: Add my demographics  0.001
+346  2018-04-20T11_04_23.859551                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T11_04_23.859551                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T11_04_23.859551            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T11_04_23.859551            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T11_04_23.859551                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.389
+3    2018-04-20T11_08_41.150393                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T11_08_41.150393                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T11_08_41.150393                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T11_08_41.150393                                                 Scenario: Add new user                                                 Scenario: Add new user      0
+16   2018-04-20T11_08_41.150393                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T11_08_41.150393                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested  0.001
+25   2018-04-20T11_08_41.150393                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T11_08_41.150393                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T11_08_41.150393                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T11_08_41.150393                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T11_08_41.150393                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T11_08_41.150393                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T11_08_41.150393            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T11_08_41.150393            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T11_08_41.150393                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.372
+3    2018-04-20T11_13_01.998186                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T11_13_01.998186                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.002
+9    2018-04-20T11_13_01.998186                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T11_13_01.998186                                                 Scenario: Add new user                                                 Scenario: Add new user  0.001
+16   2018-04-20T11_13_01.998186                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T11_13_01.998186                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T11_13_01.998186                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T11_13_01.998186                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T11_13_01.998186                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T11_13_01.998186                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T11_13_01.998186                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T11_13_01.998186                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T11_13_01.998186            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T11_13_01.998186            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T11_13_01.998186                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.359
+3    2018-04-20T11_17_21.425193                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form      0
+4    2018-04-20T11_17_21.425193                                             Scenario: Add new hospital                                             Scenario: Add new hospital      0
+9    2018-04-20T11_17_21.425193                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T11_17_21.425193                                                 Scenario: Add new user                                                 Scenario: Add new user      0
+16   2018-04-20T11_17_21.425193                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T11_17_21.425193                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T11_17_21.425193                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events  0.001
+26   2018-04-20T11_17_21.425193                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request  0.001
+344  2018-04-20T11_17_21.425193                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T11_17_21.425193                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T11_17_21.425193                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T11_17_21.425193                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T11_17_21.425193            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T11_17_21.425193            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.001
+461  2018-04-20T11_17_21.425193                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.316
+3    2018-04-20T11_21_39.566799                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T11_21_39.566799                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T11_21_39.566799                                                 Scenario: Add new user                         When I fill in the values in the Add User form  0.001
+10   2018-04-20T11_21_39.566799                                                 Scenario: Add new user                                                 Scenario: Add new user  0.001
+16   2018-04-20T11_21_39.566799                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T11_21_39.566799                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested  0.001
+25   2018-04-20T11_21_39.566799                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T11_21_39.566799                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+333  2018-04-20T11_21_39.566799  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...                                Then The office visit is not documented      0
+334  2018-04-20T11_21_39.566799  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...      0
+344  2018-04-20T11_21_39.566799                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T11_21_39.566799                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T11_21_39.566799                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T11_21_39.566799                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T11_21_39.566799            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T11_21_39.566799            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T11_21_39.566799                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner   0.37
+3    2018-04-20T11_26_00.693334                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form      0
+4    2018-04-20T11_26_00.693334                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T11_26_00.693334                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T11_26_00.693334                                                 Scenario: Add new user                                                 Scenario: Add new user      0
+16   2018-04-20T11_26_00.693334                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T11_26_00.693334                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T11_26_00.693334                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T11_26_00.693334                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T11_26_00.693334                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T11_26_00.693334                                          Scenario: Add my demographics                                          Scenario: Add my demographics  0.001
+346  2018-04-20T11_26_00.693334                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T11_26_00.693334                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T11_26_00.693334            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T11_26_00.693334            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T11_26_00.693334                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.375
+3    2018-04-20T11_30_17.451246                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T11_30_17.451246                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T11_30_17.451246                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T11_30_17.451246                                                 Scenario: Add new user                                                 Scenario: Add new user  0.001
+16   2018-04-20T11_30_17.451246                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T11_30_17.451246                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T11_30_17.451246                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T11_30_17.451246                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T11_30_17.451246                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T11_30_17.451246                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T11_30_17.451246                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T11_30_17.451246                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T11_30_17.451246            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T11_30_17.451246            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T11_30_17.451246                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.357
+3    2018-04-20T11_35_11.144482                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T11_35_11.144482                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T11_35_11.144482                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T11_35_11.144482                                                 Scenario: Add new user                                                 Scenario: Add new user      0
+16   2018-04-20T11_35_11.144482                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T11_35_11.144482                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T11_35_11.144482                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T11_35_11.144482                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+31   2018-04-20T11_35_11.144482  | Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...  When I fill in information on the office visit with date: 10/17/20...      0
+32   2018-04-20T11_35_11.144482  | Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...  | Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...      0
+39   2018-04-20T11_35_11.144482  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  And The 10/17/2017, hcp, Pneumonia, and Patient should avoid conta...      0
+40   2018-04-20T11_35_11.144482  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...      0
+344  2018-04-20T11_35_11.144482                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T11_35_11.144482                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T11_35_11.144482                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T11_35_11.144482                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T11_35_11.144482            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T11_35_11.144482            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T11_35_11.144482                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.357
+3    2018-04-20T11_40_27.058160                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T11_40_27.058160                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T11_40_27.058160                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T11_40_27.058160                                                 Scenario: Add new user                                                 Scenario: Add new user      0
+16   2018-04-20T11_40_27.058160                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T11_40_27.058160                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T11_40_27.058160                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T11_40_27.058160                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T11_40_27.058160                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T11_40_27.058160                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T11_40_27.058160                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T11_40_27.058160                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T11_40_27.058160            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T11_40_27.058160            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T11_40_27.058160                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.355
+3    2018-04-20T11_44_50.215621                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T11_44_50.215621                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T11_44_50.215621                                                 Scenario: Add new user                         When I fill in the values in the Add User form  0.001
+10   2018-04-20T11_44_50.215621                                                 Scenario: Add new user                                                 Scenario: Add new user  0.002
+16   2018-04-20T11_44_50.215621                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T11_44_50.215621                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T11_44_50.215621                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T11_44_50.215621                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T11_44_50.215621                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T11_44_50.215621                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T11_44_50.215621                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T11_44_50.215621                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T11_44_50.215621            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T11_44_50.215621            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T11_44_50.215621                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.375
+3    2018-04-20T11_49_10.909517                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T11_49_10.909517                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T11_49_10.909517                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T11_49_10.909517                                                 Scenario: Add new user                                                 Scenario: Add new user  0.001
+16   2018-04-20T11_49_10.909517                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T11_49_10.909517                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T11_49_10.909517                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T11_49_10.909517                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T11_49_10.909517                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T11_49_10.909517                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T11_49_10.909517                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T11_49_10.909517                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T11_49_10.909517            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T11_49_10.909517            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T11_49_10.909517                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.358
+3    2018-04-20T11_53_31.382320                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T11_53_31.382320                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T11_53_31.382320                                                 Scenario: Add new user                         When I fill in the values in the Add User form  0.001
+10   2018-04-20T11_53_31.382320                                                 Scenario: Add new user                                                 Scenario: Add new user  0.001
+16   2018-04-20T11_53_31.382320                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T11_53_31.382320                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested  0.001
+25   2018-04-20T11_53_31.382320                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T11_53_31.382320                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+333  2018-04-20T11_53_31.382320  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...                                Then The office visit is not documented      0
+334  2018-04-20T11_53_31.382320  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...      0
+344  2018-04-20T11_53_31.382320                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T11_53_31.382320                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T11_53_31.382320                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T11_53_31.382320                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T11_53_31.382320            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T11_53_31.382320            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T11_53_31.382320                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.378
+3    2018-04-20T11_57_53.218728                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T11_57_53.218728                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T11_57_53.218728                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T11_57_53.218728                                                 Scenario: Add new user                                                 Scenario: Add new user      0
+16   2018-04-20T11_57_53.218728                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields  0.001
+17   2018-04-20T11_57_53.218728                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested  0.001
+25   2018-04-20T11_57_53.218728                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T11_57_53.218728                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T11_57_53.218728                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T11_57_53.218728                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T11_57_53.218728                                          Scenario: Add my demographics                                          Scenario: Add my demographics  0.001
+442  2018-04-20T11_57_53.218728                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics  0.001
+458  2018-04-20T11_57_53.218728            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T11_57_53.218728            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T11_57_53.218728                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.375
+3    2018-04-20T12_02_08.697760                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T12_02_08.697760                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T12_02_08.697760                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T12_02_08.697760                                                 Scenario: Add new user                                                 Scenario: Add new user  0.001
+16   2018-04-20T12_02_08.697760                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields  0.001
+17   2018-04-20T12_02_08.697760                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested  0.001
+25   2018-04-20T12_02_08.697760                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T12_02_08.697760                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T12_02_08.697760                                          Scenario: Add my demographics                               When I fill in new, updated demographics  0.001
+345  2018-04-20T12_02_08.697760                                          Scenario: Add my demographics                                          Scenario: Add my demographics  0.001
+346  2018-04-20T12_02_08.697760                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T12_02_08.697760                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T12_02_08.697760            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T12_02_08.697760            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T12_02_08.697760                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.386
+3    2018-04-20T12_06_24.914245                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T12_06_24.914245                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.002
+9    2018-04-20T12_06_24.914245                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T12_06_24.914245                                                 Scenario: Add new user                                                 Scenario: Add new user  0.001
+16   2018-04-20T12_06_24.914245                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T12_06_24.914245                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T12_06_24.914245                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T12_06_24.914245                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T12_06_24.914245                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T12_06_24.914245                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T12_06_24.914245                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T12_06_24.914245                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T12_06_24.914245            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T12_06_24.914245            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T12_06_24.914245                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.375
+3    2018-04-20T12_10_44.051483                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form      0
+4    2018-04-20T12_10_44.051483                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T12_10_44.051483                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T12_10_44.051483                                                 Scenario: Add new user                                                 Scenario: Add new user      0
+16   2018-04-20T12_10_44.051483                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T12_10_44.051483                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested  0.001
+25   2018-04-20T12_10_44.051483                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events  0.001
+26   2018-04-20T12_10_44.051483                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request  0.001
+344  2018-04-20T12_10_44.051483                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T12_10_44.051483                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T12_10_44.051483                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T12_10_44.051483                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T12_10_44.051483            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T12_10_44.051483            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T12_10_44.051483                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.381
+3    2018-04-20T12_15_01.945437                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T12_15_01.945437                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T12_15_01.945437                                                 Scenario: Add new user                         When I fill in the values in the Add User form  0.001
+10   2018-04-20T12_15_01.945437                                                 Scenario: Add new user                                                 Scenario: Add new user  0.001
+16   2018-04-20T12_15_01.945437                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields  0.001
+17   2018-04-20T12_15_01.945437                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested  0.001
+25   2018-04-20T12_15_01.945437                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events  0.001
+26   2018-04-20T12_15_01.945437                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request  0.001
+344  2018-04-20T12_15_01.945437                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T12_15_01.945437                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T12_15_01.945437                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T12_15_01.945437                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T12_15_01.945437            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T12_15_01.945437            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.001
+461  2018-04-20T12_15_01.945437                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.366
+3    2018-04-20T12_19_23.179249                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T12_19_23.179249                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.002
+9    2018-04-20T12_19_23.179249                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T12_19_23.179249                                                 Scenario: Add new user                                                 Scenario: Add new user      0
+16   2018-04-20T12_19_23.179249                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields  0.001
+17   2018-04-20T12_19_23.179249                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested  0.001
+25   2018-04-20T12_19_23.179249                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T12_19_23.179249                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T12_19_23.179249                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T12_19_23.179249                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T12_19_23.179249                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T12_19_23.179249                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T12_19_23.179249            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T12_19_23.179249            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T12_19_23.179249                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.373
+3    2018-04-20T12_23_39.972757                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T12_23_39.972757                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T12_23_39.972757                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T12_23_39.972757                                                 Scenario: Add new user                                                 Scenario: Add new user  0.001
+16   2018-04-20T12_23_39.972757                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T12_23_39.972757                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T12_23_39.972757                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T12_23_39.972757                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T12_23_39.972757                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T12_23_39.972757                                          Scenario: Add my demographics                                          Scenario: Add my demographics  0.001
+346  2018-04-20T12_23_39.972757                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T12_23_39.972757                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T12_23_39.972757            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T12_23_39.972757            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T12_23_39.972757                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.371
+3    2018-04-20T12_27_57.750373                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T12_27_57.750373                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T12_27_57.750373                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T12_27_57.750373                                                 Scenario: Add new user                                                 Scenario: Add new user  0.001
+16   2018-04-20T12_27_57.750373                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields  0.001
+17   2018-04-20T12_27_57.750373                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested  0.001
+25   2018-04-20T12_27_57.750373                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T12_27_57.750373                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T12_27_57.750373                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T12_27_57.750373                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T12_27_57.750373                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T12_27_57.750373                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T12_27_57.750373            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...  0.001
+459  2018-04-20T12_27_57.750373            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.001
+461  2018-04-20T12_27_57.750373                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner   0.37
+3    2018-04-20T13_12_22.329076                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.002
+4    2018-04-20T13_12_22.329076                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.003
+9    2018-04-20T13_12_22.329076                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T13_12_22.329076                                                 Scenario: Add new user                                                 Scenario: Add new user      0
+16   2018-04-20T13_12_22.329076                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields  0.001
+17   2018-04-20T13_12_22.329076                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested  0.001
+25   2018-04-20T13_12_22.329076                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events  0.001
+26   2018-04-20T13_12_22.329076                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request  0.001
+333  2018-04-20T13_12_22.329076  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...                                Then The office visit is not documented      0
+334  2018-04-20T13_12_22.329076  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...  0.001
+336  2018-04-20T13_12_22.329076                                     Scenario: Document an Office Visit                                      When I log in to iTrust2 as a HCP  0.003
+337  2018-04-20T13_12_22.329076                                     Scenario: Document an Office Visit                                     Scenario: Document an Office Visit  0.005
+342  2018-04-20T13_12_22.329076                                          Scenario: Add my demographics                                             When I log in as a patient      0
+343  2018-04-20T13_12_22.329076                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+344  2018-04-20T13_12_22.329076                                          Scenario: Add my demographics                                          Scenario: Add my demographics  0.006
+345  2018-04-20T13_12_22.329076                                          Scenario: Add my demographics                                          Scenario: Add my demographics  0.011
+346  2018-04-20T13_12_22.329076                                          Scenario: Add my demographics                                          Scenario: Add my demographics  0.017
+352  2018-04-20T13_12_22.329076                                                 | Jim | Bean | 98765 |          And Dr Shelly Vang has logged in and chosen to edit a patient  0.003
+353  2018-04-20T13_12_22.329076                                                 | Jim | Bean | 98765 |                                                 | Jim | Bean | 98765 |  0.005
+358  2018-04-20T13_12_22.329076                                           | Jim | Bean | abc | 12345 |                                         Given the required users exist      0
+359  2018-04-20T13_12_22.329076                                           | Jim | Bean | abc | 12345 |                                           | Jim | Bean | abc | 12345 |      0
+360  2018-04-20T13_12_22.329076                                           | Jim | Bean | abc | 12345 |                                           | Jim | Bean | abc | 12345 |  0.005
+369  2018-04-20T13_12_22.329076            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |  0.011
+370  2018-04-20T13_12_22.329076            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |  0.016
+371  2018-04-20T13_12_22.329076            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |  0.023
+383  2018-04-20T13_12_22.329076                                      | lockoutUser | 111111 | 123456 |                                      | lockoutUser | 111111 | 123456 |  0.005
+384  2018-04-20T13_12_22.329076                                      | lockoutUser | 111111 | 123456 |                                      | lockoutUser | 111111 | 123456 |   0.01
+385  2018-04-20T13_12_22.329076                                      | lockoutUser | 111111 | 123456 |                                      | lockoutUser | 111111 | 123456 |  0.017
+396  2018-04-20T13_12_22.329076                   | lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |                   | lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |  0.005
+397  2018-04-20T13_12_22.329076                   | lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |                   | lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |  0.009
+398  2018-04-20T13_12_22.329076                   | lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |                   | lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |  0.016
+414  2018-04-20T13_12_22.329076  | lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...  | lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...  0.006
+415  2018-04-20T13_12_22.329076  | lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...  | lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...  0.019
+416  2018-04-20T13_12_22.329076  | lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...  | lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...  0.027
+426  2018-04-20T13_12_22.329076                                              | fakeName | 111111 | 6 |                                              | fakeName | 111111 | 6 |  0.006
+427  2018-04-20T13_12_22.329076                                              | fakeName | 111111 | 6 |                                              | fakeName | 111111 | 6 |  0.011
+428  2018-04-20T13_12_22.329076                                              | fakeName | 111111 | 6 |                                              | fakeName | 111111 | 6 |  0.018
+437  2018-04-20T13_12_22.329076                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |  0.005
+438  2018-04-20T13_12_22.329076                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |  0.011
+439  2018-04-20T13_12_22.329076                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |  0.016
+444  2018-04-20T13_12_22.329076  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  0.005
+445  2018-04-20T13_12_22.329076  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  0.009
+446  2018-04-20T13_12_22.329076  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  0.014
+451  2018-04-20T13_12_22.329076  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...  0.005
+452  2018-04-20T13_12_22.329076  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...   0.01
+453  2018-04-20T13_12_22.329076  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...  0.015
+464  2018-04-20T13_12_22.329076  | svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...  | svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...  0.006
+465  2018-04-20T13_12_22.329076  | svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...  | svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...  0.011
+466  2018-04-20T13_12_22.329076  | svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...  | svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...  0.017
+473  2018-04-20T13_12_22.329076     | jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |     | jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |  0.004
+474  2018-04-20T13_12_22.329076     | jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |     | jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |  0.008
+475  2018-04-20T13_12_22.329076     | jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |     | jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |  0.012
+479  2018-04-20T13_12_22.329076            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.004
+480  2018-04-20T13_12_22.329076            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.008
+481  2018-04-20T13_12_22.329076            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.013
+486  2018-04-20T13_12_22.329076                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.951
+3    2018-04-20T13_12_47.297436                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T13_12_47.297436                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T13_12_47.297436                                                 Scenario: Add new user                         When I fill in the values in the Add User form  0.001
+10   2018-04-20T13_12_47.297436                                                 Scenario: Add new user                                                 Scenario: Add new user  0.001
+16   2018-04-20T13_12_47.297436                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T13_12_47.297436                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T13_12_47.297436                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events  0.001
+26   2018-04-20T13_12_47.297436                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request  0.001
+344  2018-04-20T13_12_47.297436                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T13_12_47.297436                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T13_12_47.297436                                          Scenario: Add my demographics                                          Scenario: Add my demographics  0.001
+442  2018-04-20T13_12_47.297436                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T13_12_47.297436            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T13_12_47.297436            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T13_12_47.297436                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.378
+3    2018-04-20T13_17_04.944735                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T13_17_04.944735                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T13_17_04.944735                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T13_17_04.944735                                                 Scenario: Add new user                                                 Scenario: Add new user      0
+16   2018-04-20T13_17_04.944735                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T13_17_04.944735                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T13_17_04.944735                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T13_17_04.944735                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T13_17_04.944735                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T13_17_04.944735                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T13_17_04.944735                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T13_17_04.944735                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T13_17_04.944735            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T13_17_04.944735            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T13_17_04.944735                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.392
+3    2018-04-20T13_21_20.595740                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T13_21_20.595740                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.002
+9    2018-04-20T13_21_20.595740                                                 Scenario: Add new user                         When I fill in the values in the Add User form  0.001
+10   2018-04-20T13_21_20.595740                                                 Scenario: Add new user                                                 Scenario: Add new user  0.001
+16   2018-04-20T13_21_20.595740                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T13_21_20.595740                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T13_21_20.595740                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T13_21_20.595740                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+333  2018-04-20T13_21_20.595740  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...                                Then The office visit is not documented      0
+334  2018-04-20T13_21_20.595740  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...      0
+344  2018-04-20T13_21_20.595740                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T13_21_20.595740                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T13_21_20.595740                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T13_21_20.595740                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T13_21_20.595740            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T13_21_20.595740            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T13_21_20.595740                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.374
+3    2018-04-20T13_25_39.210112                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T13_25_39.210112                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.001
+9    2018-04-20T13_25_39.210112                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T13_25_39.210112                                                 Scenario: Add new user                                                 Scenario: Add new user  0.001
+16   2018-04-20T13_25_39.210112                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields  0.001
+17   2018-04-20T13_25_39.210112                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested  0.001
+25   2018-04-20T13_25_39.210112                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T13_25_39.210112                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+344  2018-04-20T13_25_39.210112                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T13_25_39.210112                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T13_25_39.210112                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T13_25_39.210112                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T13_25_39.210112            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T13_25_39.210112            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |      0
+461  2018-04-20T13_25_39.210112                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.372
+3    2018-04-20T13_30_01.198934                                             Scenario: Add new hospital                     When I fill in the values in the Add Hospital form  0.001
+4    2018-04-20T13_30_01.198934                                             Scenario: Add new hospital                                             Scenario: Add new hospital  0.003
+9    2018-04-20T13_30_01.198934                                                 Scenario: Add new user                         When I fill in the values in the Add User form      0
+10   2018-04-20T13_30_01.198934                                                 Scenario: Add new user                                                 Scenario: Add new user      0
+16   2018-04-20T13_30_01.198934                                  Scenario: Valid appointment requested                When I fill in values in the Appointment Request Fields      0
+17   2018-04-20T13_30_01.198934                                  Scenario: Valid appointment requested                                  Scenario: Valid appointment requested      0
+25   2018-04-20T13_30_01.198934                                  Scenario: Approve appointment request                  And The appointment is in the list of upcoming events      0
+26   2018-04-20T13_30_01.198934                                  Scenario: Approve appointment request                                  Scenario: Approve appointment request      0
+333  2018-04-20T13_30_01.198934  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...                                Then The office visit is not documented      0
+334  2018-04-20T13_30_01.198934  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...      0
+344  2018-04-20T13_30_01.198934                                          Scenario: Add my demographics                               When I fill in new, updated demographics      0
+345  2018-04-20T13_30_01.198934                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+346  2018-04-20T13_30_01.198934                                          Scenario: Add my demographics                                          Scenario: Add my demographics      0
+442  2018-04-20T13_30_01.198934                                          Scenario: Add my demographics                     When I fill in new, updated personnel demographics      0
+458  2018-04-20T13_30_01.198934            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...      0
+459  2018-04-20T13_30_01.198934            | admin | 1234-5678-90 | Test Product | Strong antiseptic |            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  0.001
+461  2018-04-20T13_30_01.198934                                 edu.ncsu.csc.itrust2.cucumber.ITRunner                                 edu.ncsu.csc.itrust2.cucumber.ITRunner  0.385
+
+2018-04-20 13:34:22,117 Flaky Test Cases:
+                                                                 classname                                                                   name  num_failing
+7                                            Scenario: Add my demographics                               When I fill in new, updated demographics           28
+8                                            Scenario: Add my demographics                     When I fill in new, updated personnel demographics           28
+9                                            Scenario: Add my demographics                                             When I log in as a patient            1
+34                                      Scenario: Document an Office Visit                                     Scenario: Document an Office Visit            1
+37                                      Scenario: Document an Office Visit                                      When I log in to iTrust2 as a HCP            1
+255  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...                                Then The office visit is not documented            5
+259  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...  | Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...            5
+327            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |            | Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |            3
+328                                                 | Jim | Bean | 98765 |          And Dr Shelly Vang has logged in and chosen to edit a patient            1
+334                                                 | Jim | Bean | 98765 |                                                 | Jim | Bean | 98765 |            1
+338                                           | Jim | Bean | abc | 12345 |                                         Given the required users exist            1
+343                                           | Jim | Bean | abc | 12345 |                                           | Jim | Bean | abc | 12345 |            2
+355  | Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...  When I fill in information on the office visit with date: 10/17/20...            1
+358  | Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...  | Nellie | Sanderson | 04/24/1993 | 10/17/2017 | 125 | 62.3 | 110 ...            1
+360  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  And The 10/17/2017, hcp, Pneumonia, and Patient should avoid conta...            1
+365  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...  | Nellie | Sanderson | 04/24/1993 | hcp | 10/17/2017 | Pneumonia |...            1
+382            | admin | 1234-5678-90 | Test Product | Strong antiseptic |  And submit the values for NDC 1234-5678-90, name Test Product, and...           28
+391                                              | fakeName | 111111 | 6 |                                              | fakeName | 111111 | 6 |            3
+395     | jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |     | jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |            3
+403                                      | lockoutUser | 111111 | 123456 |                                      | lockoutUser | 111111 | 123456 |            3
+413                   | lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |                   | lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |            3
+423  | lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...  | lockoutUser | 111111 | 123456 | lockoutUser2 | 111111 | 123456 |...            3
+428                                      | pwtestuser1 | 123456 | 654321 |                                      | pwtestuser1 | 123456 | 654321 |            3
+433  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...  | pwtestuser2 | 123456 | 123456 | 654321 | different | Confirmed n...            3
+438  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...  | pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...            3
+445  | svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...  | svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...            3

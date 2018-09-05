@@ -1,0 +1,33 @@
+classname,name,num_failing
+"Scenario: Add my demographics","Scenario: Add my demographics",1
+"Scenario: Add my demographics","When I navigate to the Edit My Demographics page",1
+"Scenario: Document an Office Visit","Scenario: Document an Office Visit",1
+"Scenario: Document an Office Visit","When I navigate to the Document Office Visit page",1
+"| Al | Minister | K | Acute Appendicitis |","Then The diagnosis is not added",1
+"| Al | Minister | K | Acute Appendicitis |","| Al | Minister | K | Acute Appendicitis |",1
+"| Al | Minister | K3 | Acute Appendicitis |","Then The diagnosis is not added",1
+"| Al | Minister | K3 | Acute Appendicitis |","| Al | Minister | K3 | Acute Appendicitis |",1
+"| Al | Minister | K35 | Acute Appendicitis |","Then The diagnosis is added sucessfully",1
+"| Al | Minister | K35 | Acute Appendicitis |","| Al | Minister | K35 | Acute Appendicitis |",1
+"| Al | Minister | K35.55555 | Acute Appendicitis |","Then The diagnosis is not added",1
+"| Al | Minister | K35.55555 | Acute Appendicitis |","| Al | Minister | K35.55555 | Acute Appendicitis |",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...","When I fill in information on the office visit for people 12 and o...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | -124.3 | 62.3 | 110 ...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...","When I fill in information on the office visit for people 12 and o...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | -62.3 | 110 ...",1
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","When I fill in information on the office visit for people 12 and o...",2
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",2
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...","When I fill in information on the office visit for people 12 and o...",2
+"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...",2
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...","When I navigate to the Document Office Visit page",1
+"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42..9 | 95 | 65...",1
+"| Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |","And Dr Shelly Vang has logged in and chosen to edit a patient",1
+"| Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |","| Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |",1
+"| Jim | Bean | 98765 |","And Dr Shelly Vang has logged in and chosen to edit a patient",1
+"| Jim | Bean | 98765 |","| Jim | Bean | 98765 |",1
+"| Jim | Bean | abc | 12345 |","And Dr Shelly Vang has logged in and chosen to edit a patient",1
+"| Jim | Bean | abc | 12345 |","| Jim | Bean | abc | 12345 |",1
+"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","Then the drug Test Product is successfully added to the system",20
+"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",20
+"| lockoutUser | 111111 | 123456 |","Given The user lockoutUser with password 123456 and the current ma...",1
+"| lockoutUser | 111111 | 123456 |","| lockoutUser | 111111 | 123456 |",1

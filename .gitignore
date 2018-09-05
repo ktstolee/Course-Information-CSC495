@@ -1,0 +1,27 @@
+*.class
+*.log
+
+# Paper files
+*.aux
+*.bbl
+*.blg
+*.cut
+*.log
+*.out
+*.vtc
+*.pyg
+*.pdf
+!**/figures/*.pdf
+_minted-report/
+
+# IDE
+.idea/
+*.iml
+.ropeproject/
+
+# Python
+*.pyc
+__pycache__
+
+# Log files
+log/

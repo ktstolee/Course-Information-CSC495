@@ -1,0 +1,76 @@
+\section{Background}{
+
+    % TODO Background (4 points): If you are introducing a new analysis, detail the algorithm.
+    % If you are modifying existing tools, introduce the tools and the modifications. If
+    % you are working with a dataset, explain it here. Provide screenshots, figures, tables,
+    % and examples as necessary.
+
+    We now describe all Selenium configuration options and test artifacts used in our evaluation.
+
+    A WebDriver is a class implementing the Selenium interface \texttt{WebDriver}. Each driver
+    provides a control interface for a single web browser. All WebDrivers in this study are named
+    for the web browser that they control. For example, ChromeDriver is the WebDriver implementation
+    for the web browser Google Chrome. Because WebDrivers have a 1:1 mapping with their browsers,
+    we refer to the driver and the browser interchangeably in the context of Selenium tests.
+
+    We use the drivers for Chrome, Firefox, PhantomJS, and HtmlUnit in this study. The default
+    configuration is used for HtmlUnit and PhantomJS. Chrome and Firefox are run in headless
+    mode, with Chrome additionally specifying the options \texttt{window-size = 1200x600} and
+    \texttt{blink-settings = imagesEnabled = false}, both of which were selected to improve performance.
+
+    Drivers for Microsoft Edge, Microsoft Internet Explorer, and Apple Safari were excluded due
+    to considerations for compatibility. These browsers are not supported by every major
+    operating system and our goal is to find a solution which runs well on student machines and
+    our continuous integration system, which uses CentOS. The driver for Opera was not
+    considered because Opera uses the same \texttt{Blink} rendering engine and \texttt{V8}
+    Javascript engine as Google Chrome~\cite{operaDoc}.
+
+    Several waiting strategies are considered. The first we refer to as \emph{No Wait}. This is
+    not a built in waiting strategy in Selenium, but rather an acknowledgment of the default
+    behavior of immediately failing when an element is not found. \emph{No Wait} informs
+    a baseline against which to compare other wait strategies. The other trivial waiting strategy
+    is \emph{Thread Wait}, in which we call \texttt{Thread::sleep}.  This approach merely
+    pauses thread execution for a fixed period of time to give the WebDriver
+    a chance to finish processing and load all elements.  It is a naive approach because
+    there is no consideration of how long is actually necessary for the element to be ready
+    and thus it can often wait until well after the element is actually visible.
+
+    \emph{Explicit Wait} is a Selenium construct that tells the driver to wait for an explicit
+    amount of time until some condition has been satisfied. Explicit waits are supported by all
+    drivers. We use explicit waits to verify the presence of elements. For example:
+
+    \begin{minted}[autogobble,breaklines]{java}
+        WebDriverWait wait = new WebDriverWait( driver, 2 );
+        wait.until( ExpectedConditions.visibilityOfElementLocated( By.name( "notes" ) ) );
+    \end{minted}
+
+    \emph{Angular Wait} is a Selenium construct that tells the driver to wait until the Angular
+    web framework has completed all requests. It is only supported by the Chrome driver, and
+    can be used as follows.
+
+    \begin{minted}[autogobble,breaklines]{java}
+        new NgWebDriver( (ChromeDriver) driver ).waitForAngularRequestsToFinish();
+    \end{minted}
+
+    Unlike the Explicit Wait above, Angular waits do not wait for a specific element to appear:
+    rather they wait until \textit{all} dynamic requests are finished.  This has the potential to
+    work better if the locator that would be passed to an Explicit Wait is overly general and
+    thus would locate an element before the page is truly ready.
+
+    We refer to a single execution of an application's test suite as a \textit{build}. A group of multiple builds
+    used to assess a configuration is referred to as an \textit{evaluation}.
+
+    We refer to the choice of driver and the waiting strategy it employs as WebDriver configuration.
+    We refer to choice of CPU, RAM, and operating system as system configuration. When considering
+    both WebDriver and system configuration, we say Selenium configuration, or just configuration
+    if it is not ambiguous.
+
+    Finally, we focus our testing on \itrust~\footnote{https://github.ncsu.edu/engr-csc326-staff/iTrust2-v2}.
+    \itrust{} is a web application developed and maintained for the NCSU CSC 326 software engineering
+    class. At 461 Selenium-based test cases written using the Cucumber Behavior-Driven-Development
+    framework, it is a well tested system with high coverage. The backend is written in Java
+    with Spring Framework, and the front end is written with AngularJS. All Selenium test cases can be run
+    through Maven with \texttt{mvn verify -DskipSurefireTests} (an option we added to skip unit tests, which
+    improves performance without compromising the Selenium tests.). 
+
+}

@@ -1,0 +1,184 @@
+\section{Results}{
+
+    % TODO Results (4 points): Present results and explain the outcome of your evaluation.
+
+    The results from our study can be grouped into two broad categories: one which considers the
+    impact of WebDriver configurations upon test results, and one which considers the impact of
+    system configuration upon test results.  The first corresponds to RQ1 and RQ2, while the second
+    corresponds to RQ3 and RQ4. We now discuss each group individually.
+
+    \subsection{WebDriver Configuration}{
+
+        In this section, we report on what configurations of the Selenium WebDriver result in the 
+        best results.  This corresponds to varying rows A and B of ~\ref{fig:config-options}.  RQ1, 
+        the impact of WebDriver choice, was the only question that could not be fully evaluated.
+        Initial testing on Firefox and PhantomJS demonstrated them to be too slow to be of any
+        practical value. A single execution for Firefox took slightly over four hours, and one for
+        PhantomJS took five hours.  This performance was so poor that there was no value in further
+        testing as runtime made them unusable.  We therefore have limited performance and flakiness results
+        for both browsers. The evaluations could have been completed given enough time, but the
+        performance makes them unsuitable for use in a continuous integration environment where 
+        resources are limited and timeliness of the build is paramount.
+
+        Of the remaining two web browsers, different results were seen across the two systems
+        tested. HtmlUnit, the least featured but lightest driver used, experienced less flaky
+        tests overall than Chrome on NB-Linux. Chrome, in contrast, performed better on faster
+        systems. We posit that the slower system simply did not have the resources to run Chrome
+        adequately and the faster system allowed Chrome's advanced capabilities to produce a more stable
+        environment. These results are shown in Figure~\ref{fig:chrome-vs-htmlunit}.  The Y-axis reports
+        the number of distinct tests that were flaky (as defined in Section 4) 
+
+        \begin{figure}
+            \includegraphics[width=\linewidth]{figures/chrome_vs_htmlunit_flakiness.pdf}
+            \caption{
+                Number of unique test cases detected as being flaky for all waiting strategies
+                with Chrome and HtmlUnit. Evaluations were run on NB-Linux.
+                No result is reported for HtmlUnit and Angular waits because the driver does
+                not support Angular waits.
+            }
+            \label{fig:chrome-vs-htmlunit}
+        \end{figure}
+
+        RQ2 addresses the impact of waiting strategy on performance and test flakiness. We evaluated
+        waiting strategy for Chrome and HtmlUnit by running both browsers with all supported waits
+        on NB-Linux. Figure~\ref{fig:chrome-vs-htmlunit} presents the number of flaky tests
+        seen in each evaluation.
+
+        We see little variation in the number of flaky tests for HtmlUnit across waiting strategy.
+        For Chrome, the baseline \emph{no wait} strategy had the most flaky tests. All other waiting
+        strategies improved upon test stability, with explicit waits seeing the largest gain.
+
+    }
+
+    \subsection{System Configuration}{
+
+        Student project executions provided anecdotal evidence that slower hardware would result
+        in more unstable builds. We consider three types of system configuration: the processor
+        in use, the amount of RAM, and the operating system managing test processes. We now
+        present results for each individually.
+
+        \subsubsection{Increasing CPU}\label{sec:increasing-cpu}{
+
+            Evaluations of Chrome and HtmlUnit on NB-Linux and HP-Linux found that the average build
+            time significantly decreased when moving to faster hardware (configuration D2 vs D1),
+            regardless of the browser and wait approach used. Flakiness results, presented in 
+            Figure~\ref{fig:netbook-vs-hp},
+            also improved. The only outlier here was HtmlUnit, which actually got
+            \textit{worse} on a more powerful system.  However, given the results shown in
+            Section~\ref{sec:increasing-ram}, we consider the HtmlUnit driver to be particularly
+            flaky, as other evaluations see extreme variation.
+
+            \begin{figure}
+                \includegraphics[width=\linewidth]{figures/netbook_vs_hp_flakiness.pdf}
+                \caption{
+                    Number of flaky tests for Chrome with explicit and Angular waits and HtmlUnit
+                    with explicit waits for NB-Linux and HP-Linux systems (fixed 4GB memory,
+                    increasing CPU performance).
+                }
+                \label{fig:netbook-vs-hp}
+            \end{figure}
+
+        }
+
+        \subsubsection{Increasing RAM}\label{sec:increasing-ram}{
+
+            Test suite stability also increased when controlling for CPU and varying the amount of RAM,
+            particularly, and most consistently, for Chrome.  Chrome saw test failures decrease at every
+            level from 2GB to 8GB RAM (row C in ~\ref{fig:config-options}, before increasing again at 16GB.
+            These results are shown in
+            Figure~\ref{fig:failures-by-memory}.  We consider it unsurprising that extra RAM plays a
+            significant role: Java and Chrome are both notorious for their RAM usage~\cite{altonChrome}
+            and the system monitor reported swap space usage even at 4GB RAM.  Extra testing is required
+            to understand the impact of additional CPU cores on performance or flakiness.
+
+            HtmlUnit was the only browser to perform, on average, \textit{worse} with extra RAM. As previously mentioned,
+            it is the most lightweight browser tested and does not require significant resources.
+            In this case, the excess RAM seemingly provided no benefit. However, our evaluations do show
+            the number of flaky tests varied wildly, suggesting that HtmlUnit may not give consistent
+            results on repeated runs, even with sufficient hardware.
+
+            \begin{figure}
+                \includegraphics[width=\linewidth]{figures/failures_by_memory_level.pdf}
+                \caption{
+                    Total number of test case failures for all builds in evaluations of Chrome with
+                    explicit and Angular waits and HtmlUnit with explicit. All evaluations were run
+                    on the HP-Linux platform (D2/E2).
+                }
+                \label{fig:failures-by-memory}
+            \end{figure}
+
+        }
+
+        \subsubsection{Host Operating System}{
+
+            RQ3 specifically considers hardware. However, all results are presented for systems
+            running Linux. We now turn to RQ4 to generalize to a more diverse set of platforms.
+            While the primary goal was to improve the experience on the continuous integration server
+            used for automated feedback and grading projects, a secondary goal was to give students
+            a more stable testing environment for their local development.
+
+            Section~\ref{sec:increasing-cpu} indicated that Chrome on a system with sufficient CPU
+            and RAM was the most stable configuration for Linux. However, an attempt to replicate
+            this on Windows was unsuccessful. Our evaluations found $1923$ failing test executions on
+            Windows (E1) vs $12$ on Linux (E2) with other factors held constant (A4/B2/C3/D2),
+            and a build time of 44 minutes vs 6.
+
+        }
+
+    }
+
+    \subsection{Restarts}{
+
+        We now extend our results with an investigation not initially in our research questions,
+        but which arose as RQ4 as our experiment progressed.
+        While performance testing Chrome configurations on Windows (E1), we noticed that, although
+        performance suffered compared to Linux (E2), the reason was not initially clear. Profiling
+        revealed that the test process was not CPU-bound, nor bound on disk I/O. Instead, it was
+        generating considerable network traffic and appeared to be I/O bound there.
+
+        An investigation into \itrust{} revealed that several libraries, including Angular and Bootstrap, are
+        loaded from a remote CDN. We hypothesized that the cost of loading these in a new driver
+        instance every test, combined with the cost of starting and stopping Chrome, was a
+        primary factor in the poor performance.
+
+        We then modified the test suite to share a singleton Chrome instance across all tests
+        rather than closing and re-launching the browser between every test. To ensure a
+        consistent starting environment, we introduced a method that would log out of the \itrust{}
+        web portal if a user was logged in and verified it was run before every test.
+
+        Figure~\ref{fig:restart-or-no} shows average build time when running with and without
+        restarts on each of our systems (C2/D1/E2, C3/D2/E1, C3/D2/E2). Our results show a decrease in build time for every
+        system under test. Even HP-Linux, which already saw the best performance, improved by
+        $49\%$.
+
+        HP-Windows saw worse absolute performance, even with the changes, but a much larger proportional
+        improvement.  Execution time was reduced from 44 to 5 minutes on Windows,
+        an improvement of $89\%$.  Both platforms saw no flaky or failing tests in this
+        configuration.
+
+         \begin{figure}
+            \includegraphics[width=\linewidth]{figures/restart_vs_no_build_time.pdf}
+            \caption{
+                Average build time, in seconds, of Chrome with Angular waits on each of the three
+                systems under test. Evaluations \textbf{Without Restart} used a single instance of
+                a WebDriver across all tests in a build. Evaluations \textbf{With Restart} created
+                a new WebDriver instance before every test.
+            }
+            \label{fig:restart-or-no}
+        \end{figure}
+
+        Perhaps most surprisingly, we discovered that this configuration is sufficient to compensate
+        for even drastic hardware deficiencies. To extrapolate from the very promising results on both
+        HP-Linux and HP-Windows, we wanted to see if the improvement was sufficient to overcome poor
+        hardware.  To evaluate this, we ran our modified configuration on NB-Linux from before, using
+        Chrome and Angular waits without restarting the browser between tests.  Similar to the faster
+        Linux system, we saw a $46\%$ reduction in test execution time (from 35 to 19  minutes).
+
+        Most remarkably, all of the original flaky tests were eliminated on every platform,
+        from the 1GHz NB-Linux system to HP-Windows. Each Angular configuration without restarts completed an evaluation 
+        without a single test failure.  Results here unfortunately did not generalize to other WebDrivers, where performance
+        and stability still remained inadequete.
+
+    }
+
+}

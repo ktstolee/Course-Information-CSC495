@@ -1,0 +1,191 @@
+execution,classname,name,time
+2018-03-31T18:25:23.521398,"Scenario: Approve appointment request","And I approve the Appointment Request",0.043
+2018-03-31T18:25:23.521398,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.046
+2018-03-31T18:25:23.521398,"| pwtestuser1 | 123456 | 654321 |","| pwtestuser1 | 123456 | 654321 |",20.045
+2018-03-31T18:25:23.521398,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.004
+2018-03-31T18:25:23.521398,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.011
+2018-03-31T19:04:03.277098,"Scenario: Approve appointment request","And I approve the Appointment Request",0.123
+2018-03-31T19:04:03.277098,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.142
+2018-03-31T19:04:03.277098,"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 22.3 | 1999...",20.036
+2018-03-31T19:04:03.277098,"| Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...","| Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...",20.035
+2018-03-31T19:04:03.277098,"| lockoutUser | 111111 | 123456 |","| lockoutUser | 111111 | 123456 |",20.026
+2018-03-31T19:04:03.277098,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.004
+2018-03-31T19:04:03.277098,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.008
+2018-03-31T19:43:35.522263,"Scenario: Approve appointment request","And I approve the Appointment Request",0.042
+2018-03-31T19:43:35.522263,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.049
+2018-03-31T19:43:35.522263,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.005
+2018-03-31T19:43:35.522263,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.008
+2018-03-31T20:22:49.585337,"Scenario: Approve appointment request","And I approve the Appointment Request",0.041
+2018-03-31T20:22:49.585337,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.044
+2018-03-31T20:22:49.585337,"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...","| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...",20.033
+2018-03-31T20:22:49.585337,"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...",20.033
+2018-03-31T20:22:49.585337,"| Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |","| Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |",2.09
+2018-03-31T20:22:49.585337,"| lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |","| lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |",20.025
+2018-03-31T20:22:49.585337,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.004
+2018-03-31T20:22:49.585337,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.006
+2018-03-31T21:01:41.534178,"Scenario: Approve appointment request","And I approve the Appointment Request",0.04
+2018-03-31T21:01:41.534178,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.047
+2018-03-31T21:01:41.534178,"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...","| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...",20.032
+2018-03-31T21:01:41.534178,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",20.03
+2018-03-31T21:41:02.808617,"Scenario: Approve appointment request","And I approve the Appointment Request",0.05
+2018-03-31T21:41:02.808617,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.053
+2018-03-31T21:41:02.808617,"Scenario: Add my demographics","Scenario: Add my demographics",0.014
+2018-03-31T21:41:02.808617,"Scenario: Add my demographics","And The admin can view new demographics",0.008
+2018-03-31T21:41:02.808617,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.001
+2018-03-31T21:41:02.808617,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.004
+2018-03-31T22:20:04.433954,"Scenario: Approve appointment request","And I approve the Appointment Request",0.048
+2018-03-31T22:20:04.433954,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.055
+2018-03-31T22:20:04.433954,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",20.035
+2018-03-31T22:20:04.433954,"| Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...","| Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...",20.023
+2018-03-31T22:20:04.433954,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.004
+2018-03-31T22:20:04.433954,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.007
+2018-03-31T22:58:59.883048,"Scenario: Approve appointment request","And I approve the Appointment Request",0.04
+2018-03-31T22:58:59.883048,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.043
+2018-03-31T22:58:59.883048,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.005
+2018-03-31T22:58:59.883048,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.008
+2018-03-31T23:38:07.185364,"Scenario: Approve appointment request","And I approve the Appointment Request",0.088
+2018-03-31T23:38:07.185364,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.091
+2018-03-31T23:38:07.185364,"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...","Then The office visit is documented successfully",0.023
+2018-03-31T23:38:07.185364,"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | 34.7 | 19.4...",0.028
+2018-03-31T23:38:07.185364,"Scenario: Add my demographics","Scenario: Add my demographics",20.032
+2018-03-31T23:38:07.185364,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.004
+2018-03-31T23:38:07.185364,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.008
+2018-04-01T00:17:32.543301,"Scenario: Approve appointment request","And I approve the Appointment Request",0.041
+2018-04-01T00:17:32.543301,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.048
+2018-04-01T00:17:32.543301,"Scenario: Document an Office Visit","Scenario: Document an Office Visit",20.034
+2018-04-01T00:17:32.543301,"Scenario: Add my demographics","Scenario: Add my demographics",0.017
+2018-04-01T00:17:32.543301,"| Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |","| Jim | Bean | 35678 | Nellie | Sanderson | 34567 | 12345 |",20.025
+2018-04-01T00:17:32.543301,"Scenario: Add my demographics","When I navigate to the Personnel Edit My Demographics page",0.012
+2018-04-01T00:17:32.543301,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.004
+2018-04-01T00:17:32.543301,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.008
+2018-04-01T00:56:51.153118,"Scenario: Approve appointment request","And I approve the Appointment Request",0.04
+2018-04-01T00:56:51.153118,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.046
+2018-04-01T00:56:51.153118,"Scenario: Add my demographics","Scenario: Add my demographics",0.013
+2018-04-01T00:56:51.153118,"| Jim | Bean | abc | 12345 |","| Jim | Bean | abc | 12345 |",20.006
+2018-04-01T00:56:51.153118,"Scenario: Add my demographics","When I navigate to the Personnel Edit My Demographics page",0.007
+2018-04-01T00:56:51.153118,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.004
+2018-04-01T00:56:51.153118,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.008
+2018-04-01T01:35:50.557863,"Scenario: Approve appointment request","And I approve the Appointment Request",0.049
+2018-04-01T01:35:50.557863,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.062
+2018-04-01T01:35:50.557863,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",20.022
+2018-04-01T02:15:02.488837,"Scenario: Approve appointment request","And I approve the Appointment Request",0.089
+2018-04-01T02:15:02.488837,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.098
+2018-04-01T02:15:02.488837,"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | -42.9 | 95 | 65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | -42.9 | 95 | 65...",20.052
+2018-04-01T02:15:02.488837,"Scenario: Add my demographics","Scenario: Add my demographics",0.012
+2018-04-01T02:15:02.488837,"Scenario: Add my demographics","And The admin can view new demographics",0.006
+2018-04-01T02:15:02.488837,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.003
+2018-04-01T02:15:02.488837,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.006
+2018-04-01T02:54:12.238634,"Scenario: Approve appointment request","And I approve the Appointment Request",0.04
+2018-04-01T02:54:12.238634,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.043
+2018-04-01T02:54:12.238634,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.005
+2018-04-01T02:54:12.238634,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.008
+2018-04-01T03:33:25.940308,"Scenario: Approve appointment request","And I approve the Appointment Request",0.044
+2018-04-01T03:33:25.940308,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.051
+2018-04-01T03:33:25.940308,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.005
+2018-04-01T03:33:25.940308,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.008
+2018-04-01T04:12:15.561481,"Scenario: Approve appointment request","And I approve the Appointment Request",0.041
+2018-04-01T04:12:15.561481,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.048
+2018-04-01T04:12:15.561481,"Scenario: Add my demographics","Scenario: Add my demographics",0.015
+2018-04-01T04:12:15.561481,"Scenario: Add my demographics","And The admin can view new demographics",0.008
+2018-04-01T04:12:15.561481,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.004
+2018-04-01T04:12:15.561481,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.008
+2018-04-01T04:51:21.788275,"Scenario: Approve appointment request","And I approve the Appointment Request",0.054
+2018-04-01T04:51:21.788275,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.057
+2018-04-01T04:51:21.788275,"Scenario: Add my demographics","Scenario: Add my demographics",20.017
+2018-04-01T04:51:21.788275,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.004
+2018-04-01T04:51:21.788275,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.007
+2018-04-01T05:30:20.882788,"Scenario: Approve appointment request","And I approve the Appointment Request",0.045
+2018-04-01T05:30:20.882788,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.052
+2018-04-01T05:30:20.882788,"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.95 | 95 | 65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.95 | 95 | 65...",20.025
+2018-04-01T05:30:20.882788,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.005
+2018-04-01T05:30:20.882788,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.008
+2018-04-01T06:09:29.695233,"Scenario: Approve appointment request","And I approve the Appointment Request",0.044
+2018-04-01T06:09:29.695233,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.047
+2018-04-01T06:09:29.695233,"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...","| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.55 | 22.3 | 16.1 ...",2.297
+2018-04-01T06:09:29.695233,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 110 |...",20.027
+2018-04-01T06:09:29.695233,"Scenario: Document an Office Visit","Scenario: Document an Office Visit",20.028
+2018-04-01T06:09:29.695233,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.004
+2018-04-01T06:09:29.695233,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.008
+2018-04-01T06:48:29.602723,"Scenario: Approve appointment request","And I approve the Appointment Request",0.04
+2018-04-01T06:48:29.602723,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.047
+2018-04-01T06:48:29.602723,"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 15.2 | 30 | 19 | 2...",20.04
+2018-04-01T06:48:29.602723,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.005
+2018-04-01T06:48:29.602723,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.008
+2018-04-01T07:27:43.386041,"Scenario: Approve appointment request","And I approve the Appointment Request",0.056
+2018-04-01T07:27:43.386041,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.059
+2018-04-01T07:27:43.386041,"Scenario: Add my demographics","Scenario: Add my demographics",0.013
+2018-04-01T07:27:43.386041,"Scenario: Add my demographics","When I navigate to the Personnel Edit My Demographics page",0.007
+2018-04-01T07:27:43.386041,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.002
+2018-04-01T07:27:43.386041,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.005
+2018-04-01T08:06:23.708892,"Scenario: Approve appointment request","And I approve the Appointment Request",0.04
+2018-04-01T08:06:23.708892,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.047
+2018-04-01T08:06:23.708892,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.007
+2018-04-01T08:06:23.708892,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.01
+2018-04-01T08:45:26.909691,"Scenario: Approve appointment request","And I approve the Appointment Request",0.04
+2018-04-01T08:45:26.909691,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.047
+2018-04-01T08:45:26.909691,"| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...","| Caldwell | Hudson | 09/29/2015 | 10/28/2017 | 30.2 | -1 | 19.4 |...",20.044
+2018-04-01T08:45:26.909691,"| Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...","| Kat | Shuler | 04/06/2008 | 04/06/2017 | 87.2 | 55.4 | 90 | 70 |...",2.139
+2018-04-01T08:45:26.909691,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.005
+2018-04-01T08:45:26.909691,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.011
+2018-04-01T09:24:16.626353,"Scenario: Approve appointment request","And I approve the Appointment Request",0.048
+2018-04-01T09:24:16.626353,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.051
+2018-04-01T09:24:16.626353,"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","Then The office visit is documented successfully",0.005
+2018-04-01T09:24:16.626353,"| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...","| Thane | Ross | 01/03/1993 | 10/25/2017 | 210.1 | 73.1 | 160 | 10...",0.01
+2018-04-01T09:24:16.626353,"| Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...","Then The office visit is documented successfully",0.011
+2018-04-01T09:24:16.626353,"| Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...","| Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...",0.016
+2018-04-01T09:24:16.626353,"| Jim | Bean | abc | 12345 |","| Jim | Bean | abc | 12345 |",20.024
+2018-04-01T09:24:16.626353,"| svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...","| svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...",20.026
+2018-04-01T09:24:16.626353,"| jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |","Then I see a prescription for Quetiane Fumarate with a dosage of 1...",0.004
+2018-04-01T09:24:16.626353,"| jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |","| jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |",0.008
+2018-04-01T09:24:16.626353,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.003
+2018-04-01T09:24:16.626353,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.009
+2018-04-01T10:03:59.583219,"Scenario: Approve appointment request","And I approve the Appointment Request",0.065
+2018-04-01T10:03:59.583219,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.071
+2018-04-01T10:03:59.583219,"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...",20.037
+2018-04-01T10:03:59.583219,"| Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...","Then The office visit is documented successfully",0.005
+2018-04-01T10:03:59.583219,"| Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...","| Timothy | Dorsett | 02/29/2012 | 11/16/2017 | 46.9 | 47.7 | 110 ...",0.008
+2018-04-01T10:03:59.583219,"Scenario: Add my demographics","Scenario: Add my demographics",0.015
+2018-04-01T10:03:59.583219,"Scenario: Add my demographics","And The admin can view new demographics",0.01
+2018-04-01T10:03:59.583219,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.004
+2018-04-01T10:03:59.583219,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.008
+2018-04-01T10:43:56.145577,"Scenario: Approve appointment request","And I approve the Appointment Request",0.089
+2018-04-01T10:43:56.145577,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.098
+2018-04-01T10:43:56.145577,"| Al | Minister | 35A | Acute Appendicitis |","| Al | Minister | 35A | Acute Appendicitis |",20.027
+2018-04-01T10:43:56.145577,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.009
+2018-04-01T10:43:56.145577,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.01
+2018-04-01T11:24:03.892095,"Scenario: Approve appointment request","And I approve the Appointment Request",0.04
+2018-04-01T11:24:03.892095,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.045
+2018-04-01T11:24:03.892095,"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...","Then The office visit is documented successfully",0.005
+2018-04-01T11:24:03.892095,"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...","| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...",0.013
+2018-04-01T11:24:03.892095,"| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...","| Daria | Griffin | 10/25/1997 | 10/25/2017 | 124.3 | 62.3 | 1110 ...",20.027
+2018-04-01T11:24:03.892095,"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | -65...",20.03
+2018-04-01T11:24:03.892095,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.004
+2018-04-01T11:24:03.892095,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.008
+2018-04-01T12:04:26.762848,"Scenario: Approve appointment request","And I approve the Appointment Request",0.043
+2018-04-01T12:04:26.762848,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.046
+2018-04-01T12:04:26.762848,"| Al | Minister | K3 | Acute Appendicitis |","| Al | Minister | K3 | Acute Appendicitis |",20.059
+2018-04-01T12:04:26.762848,"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...","Then The office visit is documented successfully",0.008
+2018-04-01T12:04:26.762848,"| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...","| Brynn | McClain | 05/01/2017 | 10/01/2017 | 16.5 | 22.3 | 16.1 |...",0.014
+2018-04-01T12:04:26.762848,"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 42.9 | 95 | 65 ...",20.037
+2018-04-01T12:04:26.762848,"| pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...","| pwtestuser2 | 123456 | wrong | 654321 | 654321 | Incorrect passw...",20.021
+2018-04-01T12:04:26.762848,"| svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...","| svang | Jim | Bean | 04/12/1995 | 12/15/2017 | General Hospital ...",20.022
+2018-04-01T12:04:26.762848,"| jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |","Then I see a prescription for Quetiane Fumarate with a dosage of 1...",0.002
+2018-04-01T12:04:26.762848,"| jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |","| jbean | Quetiane Fumarate | 100 | 12/15/2017 | 12/14/2018 | 12 |",0.004
+2018-04-01T12:04:26.762848,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.004
+2018-04-01T12:04:26.762848,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.008
+2018-04-01T12:44:45.139582,"Scenario: Approve appointment request","And I approve the Appointment Request",0.08
+2018-04-01T12:44:45.139582,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.082
+2018-04-01T12:44:45.139582,"| Al | Minister | K35.55555 | Acute Appendicitis |","| Al | Minister | K35.55555 | Acute Appendicitis |",20.046
+2018-04-01T12:44:45.139582,"| Al | Minister | K35 | 123456789012345678901234567890123456789012...","Then The diagnosis is not added",0.003
+2018-04-01T12:44:45.139582,"| Al | Minister | K35 | 123456789012345678901234567890123456789012...","| Al | Minister | K35 | 123456789012345678901234567890123456789012...",0.006
+2018-04-01T12:44:45.139582,"| Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...","Then The office visit is documented successfully",0.003
+2018-04-01T12:44:45.139582,"| Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...","| Doris | Belmont | 12/31/2000 | 12/30/2012 | 100.3 | 57.3 | 105 |...",0.006
+2018-04-01T12:44:45.139582,"| lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |","| lockoutUser | 111111 | 123456 | hcp | 123456 | 3 |",20.023
+2018-04-01T12:44:45.139582,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.004
+2018-04-01T12:44:45.139582,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.007
+2018-04-01T13:23:43.659043,"Scenario: Approve appointment request","And I approve the Appointment Request",0.053
+2018-04-01T13:23:43.659043,"Scenario: Approve appointment request","Scenario: Approve appointment request",0.057
+2018-04-01T13:23:43.659043,"| Al | Minister | K35 | 123456789012345678901234567890123456789012...","| Al | Minister | K35 | 123456789012345678901234567890123456789012...",20.051
+2018-04-01T13:23:43.659043,"| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 1234 | 95 | 65 ...","| Fulton | Gray | 10/10/2012 | 10/13/2017 | 37.9 | 1234 | 95 | 65 ...",20.048
+2018-04-01T13:23:43.659043,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","And submit the values for NDC 1234-5678-90,name Test Product,and...",0.004
+2018-04-01T13:23:43.659043,"| admin | 1234-5678-90 | Test Product | Strong antiseptic |","| admin | 1234-5678-90 | Test Product | Strong antiseptic |",0.009
